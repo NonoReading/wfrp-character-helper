@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SCHEMA_WFRP5.xsd
+  Strict validation schema for DATABASE/WFRP5/*.Xml.
+  Same method and same shared types as SCHEMA_WFRP4.xsd
+  (see SCHEMA_COMMON.xsd). Covers ONLY the blocks confirmed present in WFRP5:
+  DATA_TALENT, DATA_TALENT_SPECIALIZATION, DATA_SPELL (+ optional CULTE, specific to
+  WFRP5), DATA_SPELL_TALENT, DATA_CAREER, DATA_ARMOR, DATA_ARMOR_SIMP, DATA_ARMOR_BONUS,
+  DATA_WEAPON, DATA_WEAPON_BONUS, DATA_CRAFTMANSHIP, DATA_SKILL, DATA_SKILL_SPECIALIZATION,
+  DATA_SKILL_COST, DATA_ATTRIBUT_COST, DATA_ATTRIBUT, DATA_SPECIE, DATA_RACE,
+  DATA_RANDOM_SPECIE, DATA_RANDOM_TALENT, DATA_NATION, DATA_TRAPPING, DATA_LABEL,
+  DATA_CORRUPTION_* (6 blocks, types in SCHEMA_COMMON.xsd).
+
+  Usage : xmllint (no-out flag) (schema flag) SCHEMA_WFRP5.xsd "DATABASE/WFRP5/BOOK_XXX.Xml"
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+  <xs:include schemaLocation="SCHEMA_COMMON.xsd"/>
+
+  <!-- ===================== DATA_BOOK (root) ===================== -->
+  <!--
+    DISCLAIMER: minOccurs="0" for consistency with SCHEMA_WFRP4.xsd (the DISCLAIMER debt
+    is documented in GABARIT_LIVRE_XML.md; no WFRP5 book lacked one,
+    but the same tolerance is kept so the two schemas do not diverge needlessly).
+  -->
+  <xs:element name="DATA_BOOK">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="CODE_BOOK" type="PlainString"/>
+        <xs:element name="BOOK" type="PlainString"/>
+        <xs:element name="BOOKNAME" type="PlainString" minOccurs="0"/>
+        <xs:element name="language" type="PlainString"/>
+        <xs:element name="VERSION" type="PlainString"/>
+        <xs:element name="OFFICIAL" type="PlainString"/>
+        <xs:element name="COMPLETE" type="PlainString"/>
+        <xs:element name="DISCLAIMER" type="PlainString" minOccurs="0"/>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DATA_LABEL" type="DataLabelType"/>
+          <xs:element name="DATA_TALENT" type="DataTalentType"/>
+          <xs:element name="DATA_TALENT_SPECIALIZATION" type="DataTalentSpecializationType"/>
+          <xs:element name="DATA_SPELL" type="DataSpellType"/>
+          <xs:element name="DATA_SPELL_TALENT" type="DataSpellTalentType"/>
+          <xs:element name="DATA_CONDITION" type="DataConditionType"/>
+          <xs:element name="DATA_CAREER" type="DataCareerType"/>
+          <xs:element name="DATA_ARMOR" type="DataArmorType"/>
+          <xs:element name="DATA_ARMOR_SIMP" type="DataArmorSimpType"/>
+          <xs:element name="DATA_ARMOR_BONUS" type="DataArmorBonusType"/>
+          <xs:element name="DATA_WEAPON" type="DataWeaponType"/>
+          <xs:element name="DATA_WEAPON_BONUS" type="DataWeaponBonusType"/>
+          <xs:element name="DATA_CRAFTMANSHIP" type="DataCraftmanshipType"/>
+          <xs:element name="DATA_SKILL" type="DataSkillType"/>
+          <xs:element name="DATA_SKILL_SPECIALIZATION" type="DataSkillSpecializationType"/>
+          <xs:element name="DATA_SKILL_COST" type="DataCostType"/>
+          <xs:element name="DATA_ATTRIBUT_COST" type="DataCostType"/>
+          <xs:element name="DATA_ATTRIBUT" type="DataAttributType"/>
+          <xs:element name="DATA_SPECIE" type="DataSpecieType"/>
+          <xs:element name="DATA_RACE" type="DataRaceType"/>
+          <xs:element name="DATA_RANDOM_SPECIE" type="DataRandomSpecieType"/>
+          <xs:element name="DATA_RANDOM_TALENT" type="DataRandomTalentType"/>
+          <xs:element name="DATA_NATION" type="DataNationType"/>
+          <xs:element name="DATA_TRAPPING" type="DataTrappingType"/>
+          <xs:element name="DATA_CORRUPTION_MENTAL" type="DataCorruptionMentalType"/>
+          <xs:element name="DATA_CORRUPTION_PHYSICAL" type="DataCorruptionPhysicalType"/>
+          <xs:element name="DATA_CORRUPTION_MENTAL_CHANCE" type="DataCorruptionMentalChanceType"/>
+          <xs:element name="DATA_CORRUPTION_PHYSICAL_CHANCE" type="DataCorruptionPhysicalChanceType"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_MENTAL" type="DataCorruptionTableMentalType"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_PHYSICAL" type="DataCorruptionTablePhysicalType"/>
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

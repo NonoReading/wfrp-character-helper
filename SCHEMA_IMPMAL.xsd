@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SCHEMA_IMPMAL.xsd
+  Strict validation schema for DATABASE/IMPMAL/*.Xml (Imperium Maledictum).
+  Same shared types as SCHEMA_WFRP5.xsd (SCHEMA_COMMON.xsd). Covers ONLY the blocks
+  used so far (first trial); add a block here when the book needs it.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+  <xs:include schemaLocation="SCHEMA_COMMON.xsd"/>
+
+  <!-- DATA_SPECIE_TRAIT : meme structure que SCHEMA_WFRP4.xsd (un choix parmi N groupes de talents). -->
+  <xs:complexType name="SpecieTraitOptionType">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Talent" type="PlainString" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="SpecieTraitType">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Option" type="SpecieTraitOptionType" maxOccurs="unbounded"/>
+      <xs:element name="Page" type="PlainString" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataSpecieTraitType">
+    <xs:sequence>
+      <xs:element name="SpecieTrait" type="SpecieTraitType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:element name="DATA_BOOK">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="CODE_BOOK" type="PlainString"/>
+        <xs:element name="BOOK" type="PlainString"/>
+        <xs:element name="BOOKNAME" type="PlainString" minOccurs="0"/>
+        <xs:element name="language" type="PlainString"/>
+        <xs:element name="VERSION" type="PlainString"/>
+        <xs:element name="OFFICIAL" type="PlainString"/>
+        <xs:element name="COMPLETE" type="PlainString"/>
+        <xs:element name="DISCLAIMER" type="PlainString" minOccurs="0"/>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DATA_LABEL" type="DataLabelType"/>
+          <xs:element name="DATA_ATTRIBUT" type="DataAttributType"/>
+          <xs:element name="DATA_ATTRIBUT_COST" type="DataCostType"/>
+          <xs:element name="DATA_SKILL_COST" type="DataCostType"/>
+          <xs:element name="DATA_SKILL" type="DataSkillType"/>
+          <xs:element name="DATA_SKILL_SPECIALIZATION" type="DataSkillSpecializationType"/>
+          <xs:element name="DATA_TALENT" type="DataTalentType"/>
+          <xs:element name="DATA_TALENT_SPECIALIZATION" type="DataTalentSpecializationType"/>
+          <xs:element name="DATA_SPECIE_TRAIT" type="DataSpecieTraitType"/>
+          <xs:element name="DATA_RACE" type="DataRaceType"/>
+          <xs:element name="DATA_SPECIE" type="DataSpecieType"/>
+          <xs:element name="DATA_RANDOM_SPECIE" type="DataRandomSpecieType"/>
+          <xs:element name="DATA_CAREER" type="DataCareerType"/>
+          <xs:element name="DATA_TRAPPING" type="DataTrappingType"/>
+          <xs:element name="DATA_WEAPON" type="DataWeaponType"/>
+          <xs:element name="DATA_WEAPON_BONUS" type="DataWeaponBonusType"/>
+          <xs:element name="DATA_ARMOR_BONUS" type="DataArmorBonusType"/>
+          <xs:element name="DATA_ARMOR" type="DataArmorType"/>
+          <xs:element name="DATA_SPELL" type="DataSpellType"/>
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

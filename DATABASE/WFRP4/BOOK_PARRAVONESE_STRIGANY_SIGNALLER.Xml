@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"PARRA"</CODE_BOOK>
+<BOOK>"BOOK PARRAVONESE STRIGANY SIGNALLER"</BOOK>
+<BOOKNAME>"PARRAVONESE STRIGANY SIGNALLER"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"Fan-made supplement Variant Humans for WFRP 4e (Parravonese, Strigany, and Signaller Career). The PDF names no author and no publisher."</DISCLAIMER>
+  <DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="PARRA-BOOK PARRAVONESE STRIGANY SIGNALLER">"Parravonese, Strigany and Signaller"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="PARRA-BOOK PARRAVONESE STRIGANY SIGNALLER">"Parravonese, Strigany et Signaleur"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_LANGUAGE__STRIGANY">
+<Description language="ENGLISH">"Language (Strigany)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>124</Page>
+</Skill>
+  <Skill id="RULES-COMP_LORE__PARRAVON">
+<Description language="ENGLISH">"Lore (Parravon)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>126</Page>
+</Skill>
+  <Skill id="RULES-COMP_TRADE__SIGNALLER">
+<Description language="ENGLISH">"Trade (Signaller)"</Description>
+<Generique>"RULES-COMP_TRADE__*"</Generique>
+<Page>128</Page>
+</Skill>
+<Skill id="RULES-COMP_SECRET_SIGNS__SEMAPHORE_CIPHER">
+<Description language="ENGLISH">"Secret Signs (Semaphore Cipher)"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+<Page>129</Page>
+</Skill>
+  </DATA_SKILL_SPECIALIZATION>
+<DATA_TALENT>
+<Talent id="PARRA-T_BLOOD_OF_STRYGOS">
+<Description language="ENGLISH">"Blood of Strygos"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>1</Page>
+</Talent>
+  </DATA_TALENT>
+<DATA_SPECIE>
+  <Specie id="PARRA-RACE_HPARR">
+<Description language="ENGLISH">"Humans (Parravonese)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+  <Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"2"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"1"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"1xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"3"</Attribut>
+<Attribut name="RULES-ATTR_Move">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_ANIMAL_CARE"</Skill>
+  <Skill>"RULES-COMP_CLIMB"</Skill>
+  <Skill>"RULES-COMP_COOL"</Skill>
+  <Skill>"RULES-COMP_GOSSIP"</Skill>
+  <Skill>"RULES-COMP_LEADERSHIP"</Skill>
+  <Skill>"RULES-COMP_INTUITION"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__BRETONNIAN"</Skill>
+  <Skill>"RULES-COMP_LORE__HERALDRY"</Skill>
+  <Skill>"RULES-COMP_LORE__PARRAVON"</Skill>
+  <Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+  <Skill>"RULES-COMP_RIDE__*"</Skill>
+  <Skill>"RULES-COMP_RANGED__BOW"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_DOOMED"</Talent>
+  <Talent>"RULES-T_NOBLE_BLOOD/RULES-T_BENEATH_NOTICE"</Talent>
+  <Talent>"RULES-T_SEASONED_TRAVELLER"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  </SUBCHAPTER_TALENT>
+  <SUBCHAPTER_CAREER>
+<Career name="RULES-WORK_APOTHECARY">"1"</Career>
+  <Career name="RULES-WORK_LAWYER">"1"</Career>
+  <Career name="RULES-WORK_NUN">"1"</Career>
+  <Career name="RULES-WORK_PHYSICIAN">"1"</Career>
+  <Career name="RULES-WORK_PRIEST">"1"</Career>
+  <Career name="RULES-WORK_SCHOLAR">"1"</Career>
+  <Career name="RULES-WORK_WIZARD">"1"</Career>
+  <Career name="RULES-WORK_AGITATOR">"3"</Career>
+  <Career name="RULES-WORK_ARTISAN">"3"</Career>
+  <Career name="RULES-WORK_BEGGAR">"2"</Career>
+  <Career name="RULES-WORK_INVESTIGATOR">"1"</Career>
+  <Career name="RULES-WORK_MERCHANT">"2"</Career>
+  <Career name="RULES-WORK_RAT_CATCHER">"1"</Career>
+  <Career name="RULES-WORK_TOWNSMAN">"1"</Career>
+  <Career name="RULES-WORK_WATCHMAN">"1"</Career>
+  <Career name="RULES-WORK_ADVISOR">"1"</Career>
+  <Career name="RULES-WORK_ARTIST">"1"</Career>
+  <Career name="RULES-WORK_DUELLIST">"1"</Career>
+  <Career name="RULES-WORK_ENVOY">"4"</Career>
+  <Career name="RULES-WORK_NOBLE">"3"</Career>
+  <Career name="RULES-WORK_SERVANT">"3"</Career>
+  <Career name="RULES-WORK_SPY">"3"</Career>
+  <Career name="RULES-WORK_WARDEN">"2"</Career>
+  <Career name="RULES-WORK_BAILIFF">"3"</Career>
+  <Career name="RULES-WORK_HEDGE_WITCH">"1"</Career>
+  <Career name="RULES-WORK_HERBALIST">"1"</Career>
+  <Career name="RULES-WORK_HUNTER">"2"</Career>
+  <Career name="RULES-WORK_MINER">"2"</Career>
+  <Career name="RULES-WORK_MYSTIC">"1"</Career>
+  <Career name="RULES-WORK_SCOUT">"1"</Career>
+  <Career name="RULES-WORK_VILLAGER">"6"</Career>
+  <Career name="RULES-WORK_BOUNTY_HUNTER">"1"</Career>
+  <Career name="RULES-WORK_COACHMAN">"1"</Career>
+  <Career name="RULES-WORK_ENTERTAINER">"2"</Career>
+  <Career name="RULES-WORK_MESSENGER">"1"</Career>
+  <Career name="RULES-WORK_PEDLAR">"2"</Career>
+  <Career name="RULES-WORK_ROAD_WARDEN">"1"</Career>
+  <Career name="RULES-WORK_BOATMAN">"2"</Career>
+  <Career name="RULES-WORK_HUFFER">"2"</Career>
+  <Career name="RULES-WORK_RIVERWARDEN">"1"</Career>
+  <Career name="RULES-WORK_RIVERWOMAN">"2"</Career>
+  <Career name="RULES-WORK_SMUGGLER">"1"</Career>
+  <Career name="RULES-WORK_STEVEDORE">"1"</Career>
+  <Career name="RULES-WORK_WRECKER">"1"</Career>
+  <Career name="RULES-WORK_BAWD">"2"</Career>
+  <Career name="RULES-WORK_CHARLATAN">"1"</Career>
+  <Career name="RULES-WORK_FENCE">"1"</Career>
+  <Career name="RULES-WORK_GRAVE_ROBBER">"1"</Career>
+  <Career name="RULES-WORK_OUTLAW">"5"</Career>
+  <Career name="RULES-WORK_RACKETEER">"1"</Career>
+  <Career name="RULES-WORK_THIEF">"2"</Career>
+  <Career name="RULES-WORK_WITCH">"1"</Career>
+  <Career name="RULES-WORK_CAVALRYMAN">"1"</Career>
+  <Career name="RULES-WORK_GUARD">"1"</Career>
+  <Career name="RULES-WORK_KNIGHT">"7"</Career>
+  <Career name="RULES-WORK_PIT_FIGHTER">"1"</Career>
+  <Career name="RULES-WORK_PROTAGONIST">"1"</Career>
+  <Career name="RULES-WORK_SOLDIER">"1"</Career>
+  </SUBCHAPTER_CAREER>
+<Page>1</Page>
+</Specie>
+<Specie id="PARRA-RACE_HSTRI">
+<Description language="ENGLISH">"Humans (Strigany)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+  <Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"2"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"1"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"1xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"3"</Attribut>
+<Attribut name="RULES-ATTR_Move">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_ANIMAL_CARE"</Skill>
+  <Skill>"RULES-COMP_CHARM"</Skill>
+  <Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+  <Skill>"RULES-COMP_DRIVE"</Skill>
+  <Skill>"RULES-COMP_EVALUATE"</Skill>
+  <Skill>"RULES-COMP_GOSSIP"</Skill>
+  <Skill>"RULES-COMP_HAGGLE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__STRIGANY"</Skill>
+  <Skill>"RULES-COMP_LORE__REIKLAND"</Skill>
+  <Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+  <Skill>"RULES-COMP_ROW"</Skill>
+  <Skill>"RULES-COMP_SWIM"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_DOOMED"</Talent>
+  <Talent>"RULES-T_SEASONED_TRAVELLER"</Talent>
+  <Talent>"RULES-T_ROVER"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  <Talent>"PARRA-T_BLOOD_OF_STRYGOS"</Talent>
+  </SUBCHAPTER_TALENT>
+  <SUBCHAPTER_CAREER>
+<Career name="RULES-WORK_APOTHECARY">"3"</Career>
+  <Career name="RULES-WORK_LAWYER">"1"</Career>
+  <Career name="RULES-WORK_NUN">"1"</Career>
+  <Career name="RULES-WORK_PHYSICIAN">"1"</Career>
+  <Career name="RULES-WORK_PRIEST">"1"</Career>
+  <Career name="RULES-WORK_SCHOLAR">"1"</Career>
+  <Career name="RULES-WORK_WIZARD">"1"</Career>
+  <Career name="RULES-WORK_AGITATOR">"2"</Career>
+  <Career name="RULES-WORK_ARTISAN">"2"</Career>
+  <Career name="RULES-WORK_BEGGAR">"2"</Career>
+  <Career name="RULES-WORK_INVESTIGATOR">"1"</Career>
+  <Career name="RULES-WORK_MERCHANT">"2"</Career>
+  <Career name="RULES-WORK_RAT_CATCHER">"1"</Career>
+  <Career name="RULES-WORK_TOWNSMAN">"1"</Career>
+  <Career name="RULES-WORK_WATCHMAN">"1"</Career>
+  <Career name="RULES-WORK_ADVISOR">"1"</Career>
+  <Career name="RULES-WORK_ARTIST">"2"</Career>
+  <Career name="RULES-WORK_DUELLIST">"1"</Career>
+  <Career name="RULES-WORK_ENVOY">"1"</Career>
+  <Career name="RULES-WORK_SERVANT">"1"</Career>
+  <Career name="RULES-WORK_SPY">"1"</Career>
+  <Career name="RULES-WORK_WARDEN">"1"</Career>
+  <Career name="RULES-WORK_BAILIFF">"1"</Career>
+  <Career name="RULES-WORK_HEDGE_WITCH">"2"</Career>
+  <Career name="RULES-WORK_HERBALIST">"4"</Career>
+  <Career name="RULES-WORK_HUNTER">"2"</Career>
+  <Career name="RULES-WORK_MINER">"1"</Career>
+  <Career name="RULES-WORK_MYSTIC">"5"</Career>
+  <Career name="RULES-WORK_SCOUT">"3"</Career>
+  <Career name="RULES-WORK_VILLAGER">"2"</Career>
+  <Career name="RULES-WORK_BOUNTY_HUNTER">"1"</Career>
+  <Career name="RULES-WORK_COACHMAN">"1"</Career>
+  <Career name="RULES-WORK_ENTERTAINER">"4"</Career>
+  <Career name="RULES-WORK_FLAGELLANT">"1"</Career>
+  <Career name="RULES-WORK_MESSENGER">"1"</Career>
+  <Career name="RULES-WORK_PEDLAR">"3"</Career>
+  <Career name="RULES-WORK_ROAD_WARDEN">"1"</Career>
+  <Career name="RULES-WORK_BOATMAN">"2"</Career>
+  <Career name="RULES-WORK_HUFFER">"2"</Career>
+  <Career name="RULES-WORK_RIVERWARDEN">"1"</Career>
+  <Career name="RULES-WORK_RIVERWOMAN">"3"</Career>
+  <Career name="RULES-WORK_SMUGGLER">"3"</Career>
+  <Career name="RULES-WORK_STEVEDORE">"3"</Career>
+  <Career name="RULES-WORK_WRECKER">"2"</Career>
+  <Career name="RULES-WORK_BAWD">"2"</Career>
+  <Career name="RULES-WORK_CHARLATAN">"3"</Career>
+  <Career name="RULES-WORK_FENCE">"2"</Career>
+  <Career name="RULES-WORK_GRAVE_ROBBER">"1"</Career>
+  <Career name="RULES-WORK_OUTLAW">"2"</Career>
+  <Career name="RULES-WORK_RACKETEER">"2"</Career>
+  <Career name="RULES-WORK_THIEF">"2"</Career>
+  <Career name="RULES-WORK_WITCH">"1"</Career>
+  <Career name="RULES-WORK_CAVALRYMAN">"2"</Career>
+  <Career name="RULES-WORK_GUARD">"1"</Career>
+  <Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+  <Career name="RULES-WORK_PROTAGONIST">"2"</Career>
+  <Career name="RULES-WORK_SOLDIER">"1"</Career>
+  </SUBCHAPTER_CAREER>
+<Page>1</Page>
+</Specie>
+</DATA_SPECIE>
+<DATA_CAREER>
+<Career id="PARRA-WORK_SIGNALLER">
+<Description language="ENGLISH">"Signaller"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_TRADE__SIGNALLER"</Skill>
+  <Class>"RULES-CLASS_RANG"</Class>
+  <SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Spotter"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Operator"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Chief Signalling Officer"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Branch Captain"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+  <SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"3"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__SEMAPHORE_CIPHER">"1"</Skill>
+  <Skill name="RULES-COMP_TRADE__SIGNALLER">"1"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_CARE">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__PIGEON">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__CROSSBOW">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__BATTLE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__ENGINEERING">"3"</Skill>
+  <Skill name="RULES-COMP_RANGED__BLACKPOWDER">"3"</Skill>
+  <Skill name="RULES-COMP_TRADE__ENGINEER">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ACUTE_SENSE__VUE">"1"</Talent>
+  <Talent name="RULES-T_CATFALL">"1"</Talent>
+  <Talent name="RULES-T_SPEEDREADER">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="RULES-T_AMBIDEXTROUS">"2"</Talent>
+  <Talent name="RULES-T_NIGHT_VISION">"2"</Talent>
+  <Talent name="RULES-T_NIMBLE_FINGERED">"2"</Talent>
+  <Talent name="RULES-T_TOWER_OF_MEMORIES">"2"</Talent>
+  <Talent name="RULES-T_DICEMAN">"3"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__SOLD">"3"</Talent>
+  <Talent name="RULES-T_SUPER_NUMERATE">"3"</Talent>
+  <Talent name="RULES-T_TINKER">"3"</Talent>
+  <Talent name="RULES-T_LINGUISTICS">"4"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"4"</Talent>
+  <Talent name="RULES-T_SCHEMER">"4"</Talent>
+  <Talent name="RULES-T_MASTER_TRADESMAN__INGE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-TRAP_TELESCOPE">"1"</Item>
+  <Item name="RULES-TRAP_ROPE_10_YARDS">"1"</Item>
+  <Item name="RULES-TRAP_UNIFORM">"1"</Item>
+  <Item name="RULES-PROJ_CROSSBOW">"2"</Item>
+  <Item name="RULES-MUNI_BOLT">"2"</Item>
+  <Item name="RULES-TRAP_DECK_OF_CARDS/RULES-TRAP_DICE">"2"</Item>
+  <Item name="RULES-TRAP_WRITING_KIT">"2"</Item>
+  <Item name="RULES-TRAP_BOOK_CRYPTOGRAPHY">"3"</Item>
+  <Item name="PARRA-TRAP_SIGNAL_TOWER">"3"</Item>
+  <Item name="PARRA-TRAP_SYMBOL_OF_RANK">"3"</Item>
+  <Item name="RULES-TRAP_TRADE_TOOLS">"3"</Item>
+  <Item name="RULES-TRAP_UNIFORM (Q)">"4"</Item>
+  <Item name="PARRA-TRAP_SIGNAL_TOWER_LINE">"4"</Item>
+  <Item name="PARRA-TRAP_SYMBOL_OF_RANK">"4"</Item>
+  <Item name="RULES-TRAP_MAP">"4"</Item>
+  </SUBCHAPTER_ITEM>
+<Page>2</Page>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="PARRA-WORK_SIGNALLER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="PARRA-WORK_SIGNALLER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HALFLING"</Specie>
+<Career name="PARRA-WORK_SIGNALLER">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+<DATA_TRAPPING>
+  <Trapping id="PARRA-TRAP_SIGNAL_TOWER">
+<Description language="ENGLISH">"Signal Tower"</Description>
+<Theme>"RULES-LAB_193"</Theme>
+<Encumbrance>"0"</Encumbrance>
+<Page>2</Page>
+</Trapping>
+<Trapping id="PARRA-TRAP_SIGNAL_TOWER_LINE">
+<Description language="ENGLISH">"Signal Tower Line"</Description>
+<Theme>"RULES-LAB_193"</Theme>
+<Encumbrance>"0"</Encumbrance>
+<Page>2</Page>
+</Trapping>
+<Trapping id="PARRA-TRAP_SYMBOL_OF_RANK">
+<Description language="ENGLISH">"Symbol of Rank"</Description>
+<Theme>"RULES-LAB_193"</Theme>
+<Encumbrance>"0"</Encumbrance>
+<Page>2</Page>
+</Trapping>
+</DATA_TRAPPING>
+</DATA_BOOK>

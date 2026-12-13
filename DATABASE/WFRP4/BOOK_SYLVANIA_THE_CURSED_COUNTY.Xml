@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"SYLVA"</CODE_BOOK>
+<BOOK>"BOOK SYLVANIA THE CURSED COUNTY"</BOOK>
+<BOOKNAME>"SYLVANIA THE CURSED COUNTY"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior permission of the publishers. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited 2026. Warhammer Fantasy Roleplay 5th Edition, the Warhammer Fantasy Roleplay 5th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="SYLVA-BOOK SYLVANIA THE CURSED COUNTY">"Sylvania - The Cursed County"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="SYLVA-BOOK SYLVANIA THE CURSED COUNTY">"Sylvania - The Cursed County"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_WEAPON>
+<Weapon id="SYLVA-PROJ_CATECHIST_HEAVY_CROSSBOW">
+<Description language="ENGLISH">"Catechist Heavy Crossbow"</Description>
+<Skill>"RULES-COMP_RANGED__CROSSBOW"</Skill>
+<Damage>"+9"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"60"</Reach>
+<Price>"10CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-WEAPB_PENETRATING,RULES-WEAPB_RELOAD 2"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>40</Page>
+</Weapon>
+<Weapon id="SYLVA-COMB_CATECHIST_STAKE">
+<Description language="ENGLISH">"Catechist Stake"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"RULES-WEAPR_PERSO"</Reach>
+<Price>"2PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_IMPALE,RULES-WEAPB_DAMAGING"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>40</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_TRAPPING>
+<Trapping id="SYLVA-TRAP_ALE_PINT_SYLVANIA">
+<Description language="ENGLISH">"Ale, pint (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"5SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_ALE_KEG_SYLVANIA">
+<Description language="ENGLISH">"Ale, keg (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"5PA"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_MEAL_SYLVANIA">
+<Description language="ENGLISH">"Meal (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"1PA 6SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_RATIONS_1_DAY_SYLVANIA">
+<Description language="ENGLISH">"Rations, 1 day (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"3PA 1SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_ROOM_COMMON_NIGHT_SYLVANIA">
+<Description language="ENGLISH">"Room, common/night (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"15SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_ROOM_PRIVATE_NIGHT_SYLVANIA">
+<Description language="ENGLISH">"Room, private/night (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"1PA 10SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_SPIRITS_BOTTLE_SYLVANIA">
+<Description language="ENGLISH">"Spirits, bottle (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"2PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_SPIRITS_DRINK_SYLVANIA">
+<Description language="ENGLISH">"Spirits, drink (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"6SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_STABLES_NIGHT_SYLVANIA">
+<Description language="ENGLISH">"Stables/night (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"1PA 3SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_WINE_BOTTLE_SYLVANIA">
+<Description language="ENGLISH">"Wine, bottle (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"1PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_WINE_DRINK_SYLVANIA">
+<Description language="ENGLISH">"Wine, drink (Sylvania)"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"6SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>20</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_FEN_MOSS_POULTICE">
+<Description language="ENGLISH">"Fen Moss Poultice"</Description>
+<Theme>"RULES-LAB_198"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"10PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_GARLIC_ROPES">
+<Description language="ENGLISH">"Garlic Ropes"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"2PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_GRAVEROOT">
+<Description language="ENGLISH">"Graveroot"</Description>
+<Theme>"RULES-LAB_198"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"4PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_HIGH_QUALITY_SWORD">
+<Description language="ENGLISH">"High Quality Sword"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_UNIQUE"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_MORR_OIL">
+<Description language="ENGLISH">"Morr Oil"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_NIGHTWATCH_CANDLE">
+<Description language="ENGLISH">"Nightwatch Candle"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"1PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_SCROLL_CASE_WITH_MAP_OF_DRAKENHOF_CASTLE">
+<Description language="ENGLISH">"Scroll Case with Map of Drakenhof Castle"</Description>
+<Theme>"RULES-LAB_194"</Theme>
+<Availability>"RULES-DISPO_UNIQUE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_SYLVANIAN_PANPIPES">
+<Description language="ENGLISH">"Sylvanian Panpipes"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_STAND_DRAUGHT">
+<Description language="ENGLISH">"Stand Draught"</Description>
+<Theme>"RULES-LAB_198"</Theme>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_WALDENLOAF">
+<Description language="ENGLISH">"Waldenloaf"</Description>
+<Theme>"RULES-LAB_192"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"2PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_PUNT">
+<Description language="ENGLISH">"Punt"</Description>
+<Theme>"RULES-LAB_261"</Theme>
+<Price>"4CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Carries>"40"</Carries>
+<BoatProfile>"2;-;3 (1);-;12;30;10"</BoatProfile>
+<Page>21</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_FLAT_BOTTOMED_BARGE">
+<Description language="ENGLISH">"Flat Bottomed Barge"</Description>
+<Theme>"RULES-LAB_261"</Theme>
+<Price>"335CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Carries>"400"</Carries>
+<BoatProfile>"4;3 (3);3 (4);-;25;45;75"</BoatProfile>
+<Page>21</Page>
+</Trapping>
+<Trapping id="SYLVA-TRAP_STRIGANI_NARROWBOAT">
+<Description language="ENGLISH">"Strigani Narrowboat"</Description>
+<Theme>"RULES-LAB_261"</Theme>
+<Price>"825CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Carries>"500"</Carries>
+<BoatProfile>"4;4 (3);4 (4);+2 SL;30;45;90"</BoatProfile>
+<AnimalTraits>"Smoothing"</AnimalTraits>
+<Page>21</Page>
+</Trapping>
+</DATA_TRAPPING>
+</DATA_BOOK>

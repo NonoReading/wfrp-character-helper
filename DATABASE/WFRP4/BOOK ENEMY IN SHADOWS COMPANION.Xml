@@ -1,0 +1,616 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ENEMY"</CODE_BOOK>
+<BOOK>"BOOK ENEMY IN SHADOWS COMPANION"</BOOK>
+<BOOKNAME>"ENEMY IN SHADOWS COMPANION"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2020. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="ENEMY-BOOK ENEMY IN SHADOWS COMPANION">"Enemy In Shadows Companion"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="ENEMY-BOOK ENEMY IN SHADOWS COMPANION">"Enemy In Shadows Companion"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_TALENT>
+<Talent id="ENEMY-T_DISCIPLE_OF_CHANGE">
+<Description language="ENGLISH">"Disciple of Change"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>75</Page>
+</Talent>
+<Talent id="ENEMY-T_DOUBLE_LIFE">
+<Description language="ENGLISH">"Double Life"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>75</Page>
+</Talent>
+<Talent id="ENEMY-T_TZEENTCH_S_BLESSING">
+<Description language="ENGLISH">"Tzeentch’s Blessing"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>75</Page>
+</Talent>
+<Talent id="ENEMY-T_SUFFUSED_WITH_MAGIC">
+<Description language="ENGLISH">"Suffused with Magic"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>79</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_CAREER>
+<Career id="ENEMY-WORK_CULT_MAGUS_OF_TZEENTCH">
+<Description language="ENGLISH">"Cult Magus of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_LANGUAGE__MAGICK"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Cult Acolyte"</Description>
+<Salary>"TIERS_BRASS 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Cult Magus"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Chosen of Tzeentch"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Master Magus"</Description>
+<Salary>"TIERS_GOLD 2"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"4"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"3"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHANNELLING__DHAR">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__ACTING">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__MAGICK">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__TZEENTCH">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__CULTIST">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__URBAN">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"2"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"3"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__DARK_TONGUE">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BENEATH_NOTICE">"1"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"1"</Talent>
+  <Talent name="ENEMY-T_TZEENTCH_S_BLESSING">"1"</Talent>
+  <Talent name="RULES-T_MAGICAL_SENSE">"1"</Talent>
+  <Talent name="RULES-T_PETTY_MAGIC">"1"</Talent>
+  <Talent name="RULES-T_CAT_TONGUED">"2"</Talent>
+  <Talent name="RULES-T_CHAOS_MAGIC__TZEENTCH">"2"</Talent>
+  <Talent name="ENEMY-T_DOUBLE_LIFE">"2"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"2"</Talent>
+  <Talent name="RULES-T_ARCANE_MAGIC__DEMON">"3"</Talent>
+  <Talent name="ENEMY-T_DISCIPLE_OF_CHANGE">"3"</Talent>
+  <Talent name="RULES-T_MASTER_OF_DISGUISE">"3"</Talent>
+  <Talent name="RULES-T_MASTER_ORATOR">"3"</Talent>
+  <Talent name="RULES-T_COMMANDING_PRESENCE">"4"</Talent>
+  <Talent name="RULES-T_FRIGHTENING">"4"</Talent>
+  <Talent name="RULES-T_IMPASSIONED_ZEAL">"4"</Talent>
+  <Talent name="RULES-T_SAVANT__TZEENTCH">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Cult Insignia">"1"</Item>
+<Item name="Ritual Vestments">"1"</Item>
+<Item name="Secret Tattoo">"1"</Item>
+<Item name="Chaos Grimoire">"2"</Item>
+<Item name="Ritual Vestments (Q)">"2"</Item>
+<Item name="Schemes">"2"</Item>
+<Item name="Cell of Cultists">"3"</Item>
+<Item name="Magic Item">"3"</Item>
+<Item name="Sacrificial Dagger">"3"</Item>
+<Item name="Chaos Cult">"4"</Item>
+<Item name="Terrible Destiny">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>77</Page>
+</Career>
+</DATA_CAREER>
+<DATA_SPELL>
+<Sort id="ENEMY-CHAOS_BLAST_OF_CORRUPTION">
+<Description language="ENGLISH">"Blast of Corruption"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>79</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_BOLT_OF_CORRUPTION">
+<Description language="ENGLISH">"Bolt of Corruption"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>79</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_DAEMONIC_MIEN">
+<Description language="ENGLISH">"Daemonic Mien"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_Fel) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>79</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_FOUL_MESSENGER">
+<Description language="ENGLISH">"Foul Messenger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_Fel) miles"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>80</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_JOYOUS_ASPECT">
+<Description language="ENGLISH">"Joyous Aspect"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_Fel) Rounds+"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>80</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_OBSESSION">
+<Description language="ENGLISH">"Obsession"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"SL days"</Duration>
+<Range>"(BATTR_I) miles"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>80</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_POWER_OF_CHAOS">
+<Description language="ENGLISH">"Power of Chaos"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_Fel)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>80</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_REND_AETHYR">
+<Description language="ENGLISH">"Rend Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"16"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>80</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_SLAVE_TO_DARKNESS">
+<Description language="ENGLISH">"Slave to Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Special"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>81</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_THE_PURPLE_HAND">
+<Description language="ENGLISH">"The Purple Hand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Varies"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__*"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>81</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_BLUE_FIRE_OF_TZEENTCH">
+<Description language="ENGLISH">"Blue Fire of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>82</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_BOLT_OF_CHANGE">
+<Description language="ENGLISH">"Bolt of Change"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>82</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_BOON_OF_TZEENTCH">
+<Description language="ENGLISH">"Boon of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_I) days"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>81</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_CURSE_OF_TZEENTCH">
+<Description language="ENGLISH">"Curse of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Varies"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>82</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_THE_FLICKERING_FLAMES_OF_FICKLE_FATE">
+<Description language="ENGLISH">"The Flickering Flames of Fickle Fate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>82</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_MASTER_OF_FORTUNE">
+<Description language="ENGLISH">"Master of Fortune"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) days"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>82</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_MINDFIRE">
+<Description language="ENGLISH">"Mindfire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_PINK_FIRE_OF_TZEENTCH">
+<Description language="ENGLISH">"Pink Fire of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_SENSE_THE_SKEIN">
+<Description language="ENGLISH">"Sense the Skein"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"1 Round"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_TRANSFORMATION_OF_TZEENTCH">
+<Description language="ENGLISH">"Transformation of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_I)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_TZEENTCH_S_FIRESTORM">
+<Description language="ENGLISH">"Tzeentch’s Firestorm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_I)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_Int)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_TZEENTCH_S_GOLDEN_AURA">
+<Description language="ENGLISH">"Tzeentch’s Golden Aura"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+<Sort id="ENEMY-CHAOS_WORD_OF_TZEENTCH">
+<Description language="ENGLISH">"Word of Tzeentch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_Int) Rounds"</Duration>
+<Range>"(BATTR_S)m"</Range>
+<Talent>"RULES-T_CHAOS_MAGIC__TZEENTCH"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Chaos Magic"</TypSpell>
+<Page>83</Page>
+</Sort>
+</DATA_SPELL>
+<DATA_TRAPPING>
+<Trapping id="ENEMY-TRAP_CHICKEN">
+<Description language="ENGLISH">"Chicken"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"5PA"</Price>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_SHEEP">
+<Description language="ENGLISH">"Sheep"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"3SB"</Price>
+<Carries>"2"</Carries>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_PIG">
+<Description language="ENGLISH">"Pig"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"4SB"</Price>
+<Carries>"3"</Carries>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_DOG">
+<Description language="ENGLISH">"Dog"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"2CO"</Price>
+<Carries>"8"</Carries>
+<AnimalProfile>"4 25 0 20 20 35 30 0 15 10 25 7"</AnimalProfile>
+<AnimalTraits>"Skittish, Trained (Broken, Drive), Stride, Weapon +5"</AnimalTraits>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_PONY">
+<Description language="ENGLISH">"Pony"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"10CO"</Price>
+<Carries>"14"</Carries>
+<AnimalProfile>"4 25 0 30 45 20 30 0 10 10 10 12"</AnimalProfile>
+<AnimalTraits>"Skittish, Stride (Quadruped), Trained (Drive or Mount), Weapon +6"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_DONKEY_OR_MULE">
+<Description language="ENGLISH">"Donkey or Mule"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"5CO"</Price>
+<Carries>"14"</Carries>
+<AnimalProfile>"4 25 0 30 45 20 30 0 10 10 10 12"</AnimalProfile>
+<AnimalTraits>"Skittish, Stride (Quadruped), Trained (Drive or Mount), Weapon +6"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_DRAUGHT_HORSE">
+<Description language="ENGLISH">"Draught Horse"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"4CO"</Price>
+<Carries>"20"</Carries>
+<AnimalProfile>"5 25 0 45 45 17 25 0 10 10 20 26"</AnimalProfile>
+<AnimalTraits>"Size (Large), Skittish, Stride (Quadruped), Trained (Broken, Mount, Drive), Weapon +7"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_HEAVY_DRAUGHT_HORSE">
+<Description language="ENGLISH">"Heavy Draught Horse"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"8CO"</Price>
+<Carries>"30"</Carries>
+<AnimalProfile>"4 25 0 50 50 15 20 0 10 10 10 32"</AnimalProfile>
+<AnimalTraits>"Brute, Size (Large), Skittish, Stride (Quadruped), Trained (Broken, Drive), Weapon +7"</AnimalTraits>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_OX">
+<Description language="ENGLISH">"Ox"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"15CO"</Price>
+<Carries>"30"</Carries>
+<AnimalProfile>"3 25 0 55 55 15 20 0 10 10 10 32"</AnimalProfile>
+<AnimalTraits>"Bestial, Size (Large), Skittish, Stride (Quadruped), Trained (Drive), Weapon +8"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_RIDING_HORSE_PALFREY">
+<Description language="ENGLISH">"Riding Horse (Palfrey)"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"15CO"</Price>
+<Carries>"16"</Carries>
+<AnimalProfile>"7 25 0 30 45 20 30 0 10 10 20 24"</AnimalProfile>
+<AnimalTraits>"Size (Large), Skittish, Stride, Trained (Broken, Mount), Weapon +6"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>23</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_LIGHT_WARHORSE_HOBBY">
+<Description language="ENGLISH">"Light Warhorse (Hobby)"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"70CO"</Price>
+<Carries>"18"</Carries>
+<AnimalProfile>"7 35 0 45 35 20 30 0 10 10 30 22"</AnimalProfile>
+<AnimalTraits>"Size (Large), Skittish, Stride, Trained (Broken, Mount, War), Weapon +7"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_HEAVY_WARHORSE_DESTRIER">
+<Description language="ENGLISH">"Heavy Warhorse (Destrier)"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<Price>"230CO"</Price>
+<Carries>"20"</Carries>
+<AnimalProfile>"4 35 0 50 50 20 20 0 10 10 30 32"</AnimalProfile>
+<AnimalTraits>"Size (Large), Skittish, Stride, Trained (Broken, Mount, War), Weapon +8"</AnimalTraits>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Page>24</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_CART">
+<Description language="ENGLISH">"Cart"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Carries>"25"</Carries>
+<VehicleProfile>"1 A;25;10;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_CHAIR">
+<Description language="ENGLISH">"Chair"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"25CO"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Carries>"10"</Carries>
+<VehicleProfile>"2 O;20;8;-"</VehicleProfile>
+<Page>26</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_COACH">
+<Description language="ENGLISH">"Coach"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"150CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Carries>"80"</Carries>
+<VehicleProfile>"2-4 A;45;50;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_HANDCART">
+<Description language="ENGLISH">"Handcart"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Carries>"50"</Carries>
+<VehicleProfile>"1-2 O;20;8;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_SMALL_LITTER">
+<Description language="ENGLISH">"Small Litter"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"30CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Carries>"10"</Carries>
+<VehicleProfile>"2 O;30;20;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_LARGE_LITTER">
+<Description language="ENGLISH">"Large Litter"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"45CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Carries>"20"</Carries>
+<VehicleProfile>"2-4 O;35;35;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_LIGHT_WAGON">
+<Description language="ENGLISH">"Light Wagon"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"75CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Carries>"30"</Carries>
+<VehicleProfile>"2-4 A;50;35;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_MEDIUM_WAGON">
+<Description language="ENGLISH">"Medium Wagon"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"100CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Carries>"60"</Carries>
+<VehicleProfile>"2-6 A;50;60;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+<Trapping id="ENEMY-TRAP_HEAVY_WAGON">
+<Description language="ENGLISH">"Heavy Wagon"</Description>
+<Theme>"RULES-LAB_262"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"125CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Carries>"100"</Carries>
+<VehicleProfile>"2-8 A;50;95;-"</VehicleProfile>
+<Page>27</Page>
+</Trapping>
+</DATA_TRAPPING>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ENEMY-WORK_CULT_MAGUS_OF_TZEENTCH">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+</DATA_BOOK>

@@ -1,0 +1,902 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ARCH3"</CODE_BOOK>
+<BOOK>"BOOK ARCHIVES OF THE EMPIRE III"</BOOK>
+<BOOKNAME>"ARCHIVES OF THE EMPIRE III"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2023. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="ARCH3-BOOK ARCHIVES OF THE EMPIRE III">"Archives of the Empire III"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="ARCH3-BOOK ARCHIVES OF THE EMPIRE III">"Archives of the Empire III"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_TALENT>
+<Talent id="ARCH3-T_ANIMAL_ASSISTANT">
+<Description language="ENGLISH">"Animal Assistant"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+  <Page>81</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_CAREER>
+<Career id="ARCH3-WORK_PRIEST_OF_HANDRICH">
+<Description language="ENGLISH">"Priest of Handrich"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_HAGGLE"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Clerk"</Description>
+<Salary>"TIERS_BRASS 5"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Circuit Trader"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Officiant"</Description>
+<Salary>"TIERS_GOLD 2"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Profit"</Description>
+<Salary>"TIERS_GOLD 4"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"1"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__THEOLOGY">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"1"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__POLITICS">"2"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"3"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__GUILDER">"3"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__SPEECHES">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__HANDRICH">"1"</Talent>
+  <Talent name="RULES-T_EMBEZZLE">"1"</Talent>
+  <Talent name="RULES-T_NUMISMATICS">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="RULES-T_BRIBER">"2"</Talent>
+  <Talent name="RULES-T_CAROUSER">"2"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__HANDRICH">"2"</Talent>
+  <Talent name="RULES-T_BOOKISH">"3"</Talent>
+  <Talent name="RULES-T_CAT_TONGUED">"3"</Talent>
+  <Talent name="RULES-T_ROBUST">"3"</Talent>
+  <Talent name="RULES-T_SUPER_NUMERATE">"3"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"4"</Talent>
+  <Talent name="RULES-T_SCHEMER">"4"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"4"</Talent>
+  <Talent name="RULES-T_WEALTHY">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Abacus and Slate">"1"</Item>
+<Item name="Handrichan Icon">"1"</Item>
+<Item name="RULES-TRAP_ROBES">"1"</Item>
+<Item name="Gazetteer">"2"</Item>
+<Item name="Lock Box">"2"</Item>
+<Item name="Well-tailored Robes">"2"</Item>
+<Item name="Handrich-touched Coin">"3"</Item>
+<Item name="Subordinate Clerks">"3"</Item>
+<Item name="Temple">"3"</Item>
+<Item name="Subordinate Officiants">"4"</Item>
+<Item name="Warehouse">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>46</Page>
+</Career>
+<Career id="ARCH3-WORK_PRIEST_OF_SOLKAN">
+<Description language="ENGLISH">"Priest of Solkan"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_PRAY"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Acolyte"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Priest"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Inquisitor"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Grand Inquisitor"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"3"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__THEOLOGY">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"1"</Skill>
+  <Skill name="RULES-COMP_ART__WRITING">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__CLASSICAL">"2"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__POLITICS">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__ESTALIAN/RULES-COMP_LANGUAGE__TILEAN">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__CHAOS">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__TORTURE">"3"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"3"</Skill>
+  <Skill name="RULES-COMP_CHARM">"4"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__SPEECHES">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__SOLKAN">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"1"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__CULTIST">"2"</Talent>
+  <Talent name="RULES-T_HATRED__CHAOS">"2"</Talent>
+  <Talent name="RULES-T_IMPASSIONED_ZEAL">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__SOLKAN">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_HOLY_HATRED">"3"</Talent>
+  <Talent name="RULES-T_MENACING">"3"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"3"</Talent>
+  <Talent name="RULES-T_FEARLESS__MAGICUSER">"4"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"4"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"4"</Talent>
+  <Talent name="RULES-T_RESISTANCE__*">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-TRAP_RELIGIOUS_SYMBOL">"1"</Item>
+<Item name="Wooden Mask">"1"</Item>
+<Item name="Ceremonial Robes">"2"</Item>
+<Item name="Gold-plated Mask">"2"</Item>
+<Item name="Staff of Law or Sundial">"2"</Item>
+<Item name="Black Inqusitor’s Attire">"3"</Item>
+<Item name="Entourage of Acolytes">"3"</Item>
+<Item name="Instruments of Torture">"3"</Item>
+<Item name="RULES-TRAP_RIDING_HORSE">"3"</Item>
+<Item name="RULES-TRAP_ROBES (Q)">"4"</Item>
+<Item name="Replical of Solkan’s Amulet">"4"</Item>
+<Item name="Temple">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>54</Page>
+</Career>
+<Career id="ARCH3-WORK_PRIESTESS_OF_RHYA">
+<Description language="ENGLISH">"Priestess of Rhya"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_PRAY"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Priestess"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priestess"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Green Watcher"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"4"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"3"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"1"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM_ANIMAL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__THEOLOGY">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__SINGING">"2"</Skill>
+  <Skill name="RULES-COMP_HEAL">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__HERBS">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__SPIRITS">"3"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__MEDICINE">"4"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__RHYA">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"1"</Talent>
+  <Talent name="RULES-T_SUAVE">"1"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__CULTIST">"2"</Talent>
+  <Talent name="RULES-T_GREGARIOUS">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__RHYA">"2"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"2"</Talent>
+  <Talent name="RULES-T_COOLHEADED">"3"</Talent>
+  <Talent name="RULES-T_IMPASSIONED_ZEAL">"3"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"3"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"3"</Talent>
+  <Talent name="RULES-T_COMMANDING_PRESENCE">"4"</Talent>
+  <Talent name="RULES-T_FIELD_DRESSING">"4"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"4"</Talent>
+  <Talent name="RULES-T_TENACIOUS">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Practical Tunic and Robes">"1"</Item>
+<Item name="Symbol of Rhya (wheatsheaf or spiral)">"1"</Item>
+<Item name="Carved Staff">"2"</Item>
+<Item name="RULES-TRAP_HEALING_POULTICE">"2"</Item>
+<Item name="RULES-TRAP_TRADE_TOOLS">"2"</Item>
+<Item name="Entourage of Priestesses and/or Initiates">"3"</Item>
+<Item name="RULES-TRAP_ROBES (Q)">"3"</Item>
+<Item name="Sacred Site">"3"</Item>
+<Item name="Entourage of Nuns and Priestesses">"4"</Item>
+<Item name="RULES-TRAP_RIDING_HORSE">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>72</Page>
+</Career>
+</DATA_CAREER>
+<DATA_ARMOR>
+<Armor id="ARCH3-ARMO_SOFT_KIT">
+<Description language="ENGLISH">"Soft Kit"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"18PA"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_ARM,RULES-ARMOL_BODY,RULES-ARMOL_LEG"</Location>
+<ArmorPoint>"0"</ArmorPoint>
+<Type>"RULES-ARMOT_SOFTKITS"</Type>
+  <Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_REINFORCED_SOFT_KIT">
+<Description language="ENGLISH">"Reinforced Soft Kit"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_PARTIAL,ARCH3-ARMOB_REINFORCED,RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_ARM,RULES-ARMOL_BODY,RULES-ARMOL_LEG"</Location>
+<ArmorPoint>"1"</ArmorPoint>
+<Type>"RULES-ARMOT_SOFTKITS"</Type>
+  <Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_LEATHER_JACK">
+<Description language="ENGLISH">"Leather Jack (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"12PA"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_ARM,RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"1"</ArmorPoint>
+<Type>"RULES-ARMOT_BOILLEDLEATHER"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_LEATHER_JERKIN">
+<Description language="ENGLISH">"Leather Jerkin (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"10PA"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"1"</ArmorPoint>
+<Type>"RULES-ARMOT_BOILLEDLEATHER"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_LEATHER_LEGGINGS">
+<Description language="ENGLISH">"Leather Leggings (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"14PA"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_LEG"</Location>
+<ArmorPoint>"1"</ArmorPoint>
+<Type>"RULES-ARMOT_BOILLEDLEATHER"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_LEATHER_SKULLCAP">
+<Description language="ENGLISH">"Leather Skullcap (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"8PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-ARMOB_UNDER_ARMOR"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"1"</ArmorPoint>
+<Type>"RULES-ARMOT_BOILLEDLEATHER"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_CHAINMAIL_CHAUSSES">
+<Description language="ENGLISH">"Chainmail Chausses (A3)"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-ARMOB_FLEXIBLE"</Quality>
+<Location>"RULES-ARMOL_LEG"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_MAIL"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_CHAINMAIL_COAT">
+<Description language="ENGLISH">"Chainmail Coat (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"4"</Encumbrance>
+<Quality>"RULES-ARMOB_FLEXIBLE"</Quality>
+<Location>"RULES-ARMOL_ARM,RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_MAIL"</Type>
+<Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_CHAINMAIL_COIF">
+<Description language="ENGLISH">"Chainmail Coif (A3)"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-ARMOB_PARTIAL,RULES-ARMOB_NARROW_THE_VIEW,RULES-ARMOB_FLEXIBLE"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_MAIL"</Type>
+<Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_CHAINMAIL_SHIRT">
+<Description language="ENGLISH">"Chainmail Shirt (A3)"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-ARMOB_FLEXIBLE"</Quality>
+<Location>"RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_MAIL"</Type>
+<Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_BRIGANDINE_JACK">
+<Description language="ENGLISH">"Brigandine Jack"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"ARCH3-ARMOB_OVERCOAT"</Quality>
+<Location>"RULES-ARMOL_ARM,RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_BRIGANDINE"</Type>
+<Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_BRIGANDINE_JERKIN">
+<Description language="ENGLISH">"Brigandine Jerkin"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"ARCH3-ARMOB_OVERCOAT"</Quality>
+<Location>"RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"2"</ArmorPoint>
+<Type>"RULES-ARMOT_BRIGANDINE"</Type>
+<Page>35</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_BRACERS">
+<Description language="ENGLISH">"Bracers (A3)"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"8CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_REQUIRES_KIT,RULES-ARMOB_WEAKPOINTS"</Quality>
+<Location>"RULES-ARMOL_ARM"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_BREASTPLATE">
+<Description language="ENGLISH">"Breastplate (A3)"</Description>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_OVERCOAT,RULES-ARMOB_WEAKPOINTS"</Quality>
+<Location>"RULES-ARMOL_BODY"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_OPEN_HELM">
+<Description language="ENGLISH">"Open Helm (A3)"</Description>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-ARMOB_PARTIAL,RULES-ARMOB_NARROW_THE_VIEW"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_PLATE_LEGGINGS">
+<Description language="ENGLISH">"Plate Leggings (A3)"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_REQUIRES_KIT,RULES-ARMOB_WEAKPOINTS"</Quality>
+<Location>"RULES-ARMOL_LEG"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_GREAT_HELM">
+<Description language="ENGLISH">"Great Helm"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,RULES-ARMOB_WEAKPOINTS,RULES-ARMOB_BLOCKS_THE_VIEW"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_BASCINET">
+<Description language="ENGLISH">"Bascinet"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_VISOR,RULES-ARMOB_WEAKPOINTS,RULES-ARMOB_BLOCKS_THE_VIEW"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_ARMET">
+<Description language="ENGLISH">"Armet"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_VISOR,RULES-ARMOB_WEAKPOINTS,RULES-ARMOB_BLOCKS_THE_VIEW"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+<Armor id="ARCH3-ARMO_SALLET">
+<Description language="ENGLISH">"Sallet"</Description>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"4CO"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-ARMOB_IMPENETRABLE,ARCH3-ARMOB_VISOR,RULES-ARMOB_WEAKPOINTS,RULES-ARMOB_BLOCKS_THE_VIEW"</Quality>
+<Location>"RULES-ARMOL_HEAD"</Location>
+<ArmorPoint>"3"</ArmorPoint>
+<Type>"RULES-ARMOT_PLATE"</Type>
+<Page>37</Page>
+</Armor>
+</DATA_ARMOR>
+<DATA_ARMOR_BONUS>
+<BonusMalus id="ARCH3-ARMOB_REINFORCED">
+<Description language="ENGLISH">"Reinforced"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Modifier>""</Modifier>
+<Page>36</Page>
+</BonusMalus>
+<BonusMalus id="ARCH3-ARMOB_OVERCOAT">
+<Description language="ENGLISH">"Overcoat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Modifier>""</Modifier>
+<Page>36</Page>
+</BonusMalus>
+<BonusMalus id="ARCH3-ARMOB_VISOR">
+<Description language="ENGLISH">"Visor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Modifier>""</Modifier>
+<Page>36</Page>
+</BonusMalus>
+<BonusMalus id="ARCH3-ARMOB_REQUIRES_KIT">
+<Description language="ENGLISH">"Requires Kit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Modifier>""</Modifier>
+<Page>36</Page>
+</BonusMalus>
+</DATA_ARMOR_BONUS>
+<DATA_SPECIE_CAREER_CHOICE>
+<Choice>
+<Specie>"RULES-RACE_HUM"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIEST_OF_HANDRICH"</Alternative>
+</Choice>
+<Choice>
+<Specie>"RULES-RACE_HUM"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIEST_OF_SOLKAN"</Alternative>
+</Choice>
+<Choice>
+<Specie>"RULES-RACE_HUM"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIESTESS_OF_RHYA"</Alternative>
+</Choice>
+<Choice>
+<Specie>"UPINA-RACE_HTIL"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIEST_OF_HANDRICH"</Alternative>
+</Choice>
+<Choice>
+<Specie>"UPINA-RACE_HTIL"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIEST_OF_SOLKAN"</Alternative>
+</Choice>
+<Choice>
+<Specie>"UPINA-RACE_HTIL"</Specie>
+<Career>"RULES-WORK_PRIEST"</Career>
+<Alternative>"ARCH3-WORK_PRIESTESS_OF_RHYA"</Alternative>
+</Choice>
+</DATA_SPECIE_CAREER_CHOICE>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ARCH3-WORK_PRIEST_OF_HANDRICH">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ARCH3-WORK_PRIESTESS_OF_RHYA">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ARCH3-WORK_PRIEST_OF_SOLKAN">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SPELL>
+<Sort id="ARCH3-MIRAC_HANDRICH_SUPPLY_AND_DEMAND">
+<Description language="ENGLISH">"Supply and Demand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"One batch of trade goods in line of sight"</Target>
+<Duration>"1 hour"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_HANDRICH_TRICKLE_DOWN">
+<Description language="ENGLISH">"Trickle Down"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Fellowship Bonus people"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_HANDRICH_A_DEAL_S_A_DEAL">
+<Description language="ENGLISH">"A Deal's a Deal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_HANDRICH_TWIST_OF_FORTUNE">
+<Description language="ENGLISH">"Twist of Fortune"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_HANDRICH_CARRY_MY_BURDENS">
+<Description language="ENGLISH">"Carry My Burdens"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"One non-monstrous creature (as determined by the GM)"</Target>
+<Duration>"Until the journey's completion"</Duration>
+<Range>"1 yard"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_HANDRICH_SHAKE_ON_IT">
+<Description language="ENGLISH">"Shake On It"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__HANDRICH"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_LIGHT_OF_STASIS">
+<Description language="ENGLISH">"Light of Stasis"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"3"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"4 yards"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_STILL_THE_WINDS">
+<Description language="ENGLISH">"Still the Winds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (Fellowship Bonus yards)"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship Bonus yards"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_ABSOLUTE_PURITY">
+<Description language="ENGLISH">"Absolute Purity"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (Fellowship Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_FIST_OF_VENGEANCE">
+<Description language="ENGLISH">"Fist of Vengeance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Fellowship Bonus yards"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_FLAMING_BLADE">
+<Description language="ENGLISH">"Flaming Blade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_SOLKAN_FURY_OF_THE_RIGHTEOUS_SUN">
+<Description language="ENGLISH">"Fury of the Righteous Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (Fellowship Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Fellowship Bonus yards"</Range>
+<Talent>"RULES-T_INVOKE__SOLKAN"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>55</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_DOMINION">
+<Description language="ENGLISH">"Rhya's Dominion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Until sunrise or sunset, whichever comes sooner"</Duration>
+<Range>"4 yards"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_FLOCK">
+<Description language="ENGLISH">"Rhya's Flock"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_ABUNDANCE">
+<Description language="ENGLISH">"Rhya's Abundance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"1 Round"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_DEMAND">
+<Description language="ENGLISH">"Rhya's Demand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_TAMING">
+<Description language="ENGLISH">"Rhya's Taming"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Until the next sunset"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+<Sort id="ARCH3-MIRAC_RHYA_RHYA_S_RAGE">
+<Description language="ENGLISH">"Rhya's Rage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__RHYA"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>74</Page>
+</Sort>
+  <Sort id="ARCH3-COLOR_DAGGER_OF_THE_ART">
+<Description language="ENGLISH">"Dagger of the Art"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>62</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_FELLSTAVE">
+<Description language="ENGLISH">"Fellstave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See text"</Target>
+<Duration>"1 month"</Duration>
+<Range>"See text"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>62</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_INVIGORATE">
+<Description language="ENGLISH">"Invigorate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>63</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_LOVELOCK">
+<Description language="ENGLISH">"Lovelock"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See text"</Target>
+<Duration>"Until midnight"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>63</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_PROTECTION_POUCH">
+<Description language="ENGLISH">"Protection Pouch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See text"</Target>
+<Duration>"1 week + 1 week per SL"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>63</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_SIGHTSTEP">
+<Description language="ENGLISH">"Sightstep"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Willpower Bonus minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_SILVERTIDE">
+<Description language="ENGLISH">"Silvertide"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"1d10 hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_THE_OUSTING">
+<Description language="ENGLISH">"The Ousting"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 years"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+<Sort id="ARCH3-COLOR_WYRD_WARD">
+<Description language="ENGLISH">"Wyrd Ward"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus hours"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__MAGIE"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+</DATA_SPELL>
+</DATA_BOOK>

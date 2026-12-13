@@ -1,0 +1,1383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"SWOS"</CODE_BOOK>
+<BOOK>"BOOK SWORDS OF THE SOUTH"</BOOK>
+<BOOKNAME>"SWORDS OF THE SOUTH"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"This is a free product shared on the internet. It is not to be sold. Warhammer Fantasy Roleplay, the Warhammer Fantasy Roleplay logo, WFRP, Chaos, Tzeentch, Warhammer, and all associated marks, names, races, race insignia, characters, vehicles, locations, units, artefacts, illustrations and images from the Warhammer world are either ®, TM and/or © Copyright Games Workshop Ltd 2000-2009, variably registered in the UK and other countries around the world. Used without permission. No challenge to their status is intended. All Rights Reserved to their respective owners."</DISCLAIMER>
+<DATA_SPELL_V2>
+<SpellV2 id="SWOS-SPEL_APPRENTICE_TO_MASTER">
+<Description language="ENGLISH">"Apprentice to Master"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Special"</CastingTime>
+<Ingredient>"A tool used to build a great temple (+2)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"Special"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_ARENA_OF_RECKONING">
+<Description language="ENGLISH">"Arena of Reckoning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A circlet of gold (+2)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Pure"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_ARMS_OF_THE_SISTER">
+<Description language="ENGLISH">"Arms of the Sister"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A broken arrow (+1)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Merciful"</SpellLists>
+<Duration>"1 minute (6 rounds)"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_BEACON_IN_THE_TEMPEST">
+<Description language="ENGLISH">"Beacon in the Tempest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"An owl's beak (+1)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Lightbringer, Myrmidia of the Last Journey"</SpellLists>
+<Duration>"1 minute (6 rounds)"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_BEAUTIFY_OBJECT">
+<Description language="ENGLISH">"Beautify Object"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A paintbrush (+1)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_BLADE_FOR_BLADE">
+<Description language="ENGLISH">"Blade for Blade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A silvered blade (+2)"</Ingredient>
+<Page>"105"</Page>
+<SpellLists>"Myrmidia the Seer"</SpellLists>
+<Duration>"1 minute"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_BOON_OF_SURRENDER">
+<Description language="ENGLISH">"Boon of Surrender"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A ring of silver (+2)"</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia the Merciful"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"24 yards"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_CRAFTSMAN_S_MUSE">
+<Description language="ENGLISH">"Craftsman’s Muse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A stylus (+1)"</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"1 hour/until triggered"</Duration>
+<Range>"Touch/You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_DANGER_FORESEEN">
+<Description language="ENGLISH">"Danger Foreseen"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A shield that saved a life in battle (+2)"</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia the Seer"</SpellLists>
+<Duration>"1 hour per Magic Characteristic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_FACE_OF_EMPENA">
+<Description language="ENGLISH">"Face of Empena"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A ring of iron (+1)"</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia the Brave"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+<Range>"Touch (You)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_FEAR_NO_BLADE">
+<Description language="ENGLISH">"Fear No Blade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"6"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A ring of copper (+1)"</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia the Brave"</SpellLists>
+<Duration>"1 round/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_FIND_THE_PATH">
+<Description language="ENGLISH">"Find the Path"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"106"</Page>
+<SpellLists>"Myrmidia of the Shining Stars"</SpellLists>
+<Duration>"Permanent"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_FIND_THE_WEAKNESS">
+<Description language="ENGLISH">"Find the Weakness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A rusted blade (+1)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Seer"</SpellLists>
+<Duration>"1 round/Magic"</Duration>
+<Range>"Touch (You)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_FOR_MORR_TO_WEEP_AND_SHALLYA_TO_SMILE">
+<Description language="ENGLISH">"For Morr to Weep And Shallya to Smile"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A felt mask (+1)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_GIFT_OF_SCRIPTURE">
+<Description language="ENGLISH">"Gift of Scripture"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A piece of parchment bearing script (+1)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Lightbringer"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_HEALING_BURST">
+<Description language="ENGLISH">"Healing Burst"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A broken sword (+2)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Merciful"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"You (large template)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_HOLD_THE_LINE">
+<Description language="ENGLISH">"Hold the Line"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A spear that killed an ally of yours (+2)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Brave"</SpellLists>
+<Duration>"See description"</Duration>
+<Range>"See description"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_HONOURABLE_COMBAT">
+<Description language="ENGLISH">"Honourable Combat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A circlet of silver (+2)"</Ingredient>
+<Page>"107"</Page>
+<SpellLists>"Myrmidia the Pure"</SpellLists>
+<Duration>"1 minute (6 rounds) or until broken"</Duration>
+<Range>"You (large template)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_INTREPID_STRIKE">
+<Description language="ENGLISH">"Intrepid Strike"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A charm engraved with a sun (+2)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Brave"</SpellLists>
+<Duration>"1 minute (6 rounds)"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_LESSON_OF_SENERA">
+<Description language="ENGLISH">"Lesson of Senera"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A duck's feather (+1)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Wanderer, Myrmidia of the Last Journey"</SpellLists>
+<Duration>"1 minute"</Duration>
+<Range>"Touch (You)"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_MAP_OF_THE_HEAVENS">
+<Description language="ENGLISH">"Map of the Heavens"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"4"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A star map (+1)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia of the Shining Stars"</SpellLists>
+<Duration>"10 minutes per Magic Characteristic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_MASTER_OF_ALL">
+<Description language="ENGLISH">"Master of All"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"1 minute"</CastingTime>
+<Ingredient>"An owl's claw (+1)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Lightbringer"</SpellLists>
+<Duration>"1 minute (6 rounds)/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_MYRMIDIA_S_MARCH">
+<Description language="ENGLISH">"Myrmidia’s March"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A kingfisher's feather (+1)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Wanderer"</SpellLists>
+<Duration>"See description"</Duration>
+<Range>"See description"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_MYRMIDIA_S_REST">
+<Description language="ENGLISH">"Myrmidia’s Rest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"4"</CastingNumber>
+<CastingTime>"1 minute"</CastingTime>
+<Ingredient>"A nightingale's feather (+1)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Wanderer"</SpellLists>
+<Duration>"8 hours"</Duration>
+<Range>"24 yards"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_OATH_OF_THE_SPEAR">
+<Description language="ENGLISH">"Oath of the Spear"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"One minute"</CastingTime>
+<Ingredient>"A written text of the oath (+2)"</Ingredient>
+<Page>"108"</Page>
+<SpellLists>"Myrmidia the Pure"</SpellLists>
+<Duration>"24 hours / Magic"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_SHARE_THE_SUFFERING">
+<Description language="ENGLISH">"Share the Suffering"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"6"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A drop of your blood (+2)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia the Merciful"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_SIGNS_IN_THE_STARS">
+<Description language="ENGLISH">"Signs in the Stars"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A vial of ink made from eagle's blood (+3)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia of the Shining Stars"</SpellLists>
+<Duration>"1 hour"</Duration>
+<Range>"Special"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_SONG_OF_THE_HEART_S_KEENING">
+<Description language="ENGLISH">"Song of the Heart’s Keening"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"1 minute (6 rounds)"</CastingTime>
+<Ingredient>"A Best Quality instrument (+2)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_SPARE_THE_INNOCENTS">
+<Description language="ENGLISH">"Spare the Innocents"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A dove's feather (+1)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia the Pure"</SpellLists>
+<Duration>"1 round/Magic"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_STARLESS_NIGHT">
+<Description language="ENGLISH">"Starless Night"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A falcon's hood (+1)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia of the Shining Stars"</SpellLists>
+<Duration>"1 minute per Magic Characteristic"</Duration>
+<Range>"Special"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_TALE_OF_BATTLE">
+<Description language="ENGLISH">"Tale of Battle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"1 minute"</CastingTime>
+<Ingredient>"The eye of a big cat (+2)"</Ingredient>
+<Page>"109"</Page>
+<SpellLists>"Myrmidia the Seer"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"Sight"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_THE_ROARING_DRAGON_WITH_THE_PIERCING_TAIL">
+<Description language="ENGLISH">"The Roaring Dragon With The Piercing Tail"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A handful of flash powder (lit when the spell is cast) (+2)"</Ingredient>
+<Page>"110"</Page>
+<SpellLists>"Myrmidia the Beautiful"</SpellLists>
+<Duration>"1 minute (6 rounds)/Magic"</Duration>
+<Range>"Special"</Range>
+</SpellV2>
+<SpellV2 id="SWOS-SPEL_WESTWARD_CALL">
+<Description language="ENGLISH">"Westward Call"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Myrmidia"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A charm engraved with a moon (+2)"</Ingredient>
+<Page>"110"</Page>
+<SpellLists>"Myrmidia the Merciful"</SpellLists>
+<Duration>"Instant"</Duration>
+<Range>"Touch/Special"</Range>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="SWOS-SPEL_APPRENTICE_TO_MASTER">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_ARENA_OF_RECKONING">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_ARMS_OF_THE_SISTER">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_BEACON_IN_THE_TEMPEST">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_BEAUTIFY_OBJECT">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_BLADE_FOR_BLADE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_BOON_OF_SURRENDER">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_CRAFTSMAN_S_MUSE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_DANGER_FORESEEN">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_FACE_OF_EMPENA">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_FEAR_NO_BLADE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_FIND_THE_PATH">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_FIND_THE_WEAKNESS">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_FOR_MORR_TO_WEEP_AND_SHALLYA_TO_SMILE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_GIFT_OF_SCRIPTURE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_HEALING_BURST">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_HOLD_THE_LINE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_HONOURABLE_COMBAT">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_INTREPID_STRIKE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_LESSON_OF_SENERA">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_MAP_OF_THE_HEAVENS">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_MASTER_OF_ALL">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_MYRMIDIA_S_MARCH">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_MYRMIDIA_S_REST">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_OATH_OF_THE_SPEAR">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_SHARE_THE_SUFFERING">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_SIGNS_IN_THE_STARS">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_SONG_OF_THE_HEART_S_KEENING">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_SPARE_THE_INNOCENTS">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_STARLESS_NIGHT">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_TALE_OF_BATTLE">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_THE_ROARING_DRAGON_WITH_THE_PIERCING_TAIL">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+<Sort id="SWOS-SPEL_WESTWARD_CALL">
+<Talent>"RULES-T_DIVINE_LORE__MYRMIDIA"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+<DATA_TALENT>
+<Talent id="SWOS-T_FIRE_BLOODED">
+<Description language="ENGLISH">"Fire-Blooded"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"122"</Page>
+</Talent>
+<Talent id="SWOS-T_LITERARY">
+<Description language="ENGLISH">"Literary"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"122"</Page>
+</Talent>
+<Talent id="SWOS-T_MAGICAL_THEORIST">
+<Description language="ENGLISH">"Magical Theorist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"122"</Page>
+</Talent>
+<Talent id="SWOS-T_PERFECT_PITCH">
+<Description language="ENGLISH">"Perfect Pitch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"122"</Page>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES">
+<Description language="ENGLISH">"Destreza Gestures"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"125"</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_CAREER>
+<Career id="SWOS-CARE_FALCONER">
+<Description language="ENGLISH">"Falconer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"BS +10%, Ag +15%, Int +20%, Fel +15%"</MainProfile>
+<SecondaryProfile>"W +1"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Theology) or Academic Knowledge (Genealogy/Heraldry), Animal Care, Animal Training, Concealment, Outdoor Survival, Perception, Scale Sheer Surface, Set Trap, Silent Move, Trade (Falconer)"</Skills>
+<Talents>"Acute Hearing, Excellent Vision, Rover"</Talents>
+<Trappings>"Bird of Prey (Eagle, Falcon, Merlin or Hawk) with Hood, Leather Jerkin, Stout Leather Gauntlet, Lure on a Rope, Cadge for carrying birds, Knife, Animal Trap, Large Collection of Interesting Scars"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Bird of Prey (Eagle; Falcon; Merlin or Hawk) with Hood">"1"</Item>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JERKIN">"1"</Item>
+<Item name="Stout Leather Gauntlet">"1"</Item>
+<Item name="Lure on a Rope">"1"</Item>
+<Item name="Cadge for carrying birds">"1"</Item>
+<Item name="RULES-COMB_V2_DAGGER">"1"</Item>
+<Item name="Animal Trap">"1"</Item>
+<Item name="Large Collection of Interesting Scars">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY/RULES-COMP_ACADEMIC_KNOWLEDGE_GENEALOGY/RULES-COMP_ACADEMIC_KNOWLEDGE_HERALDRY">"1"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"1"</Skill>
+<Skill name="RULES-COMP_SET_TRAP">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_FALCONER">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ACUTE_HEARING">"1"</Talent>
+<Talent name="RULES-T_EXCELLENT_VISION">"1"</Talent>
+<Talent name="RULES-T_ROVER">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"SWOS 117"</Source>
+</Career>
+<Career id="SWOS-CARE_JINETE">
+<Description language="ENGLISH">"Jinete"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, BS +10%, T +5%, Ag +5%, Int +5%, Fel +5%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"5"</Advance>
+<Advance name="RULES-ATTR_Fel">"5"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Animal Care, Charm, Common Knowledge (Estalia), Consume Alcohol, Dodge Blow, Ride, Secret Language (Battle Tongue), Speak Language (Estalian)"</Skills>
+<Talents>"Quick Draw, Stout-Hearted, Sure Shot, Trick Riding"</Talents>
+<Trappings>"Light Armour (Plate Helmet and Leather Jack), Shield, Saddle Case with 8 Javelins, 10 Yards of Rope, Light Warhorse with Saddle and Harness, one set of Best Craftsmanship Clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_PLATE_HELMET">"1"</Item>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JACK">"1"</Item>
+<Item name="RULES-COMB_V2_SHIELD">"1"</Item>
+<Item name="Saddle Case with 8 Javelins">"1"</Item>
+<Item name="Rope (yards)" quantite="10">"1"</Item>
+<Item name="Light Warhorse with Saddle and Harness">"1"</Item>
+<Item name="Best Craftsmanship Clothes (set)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_SURE_SHOT">"1"</Talent>
+<Talent name="RULES-T_TRICK_RIDING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"SWOS 117"</Source>
+</Career>
+<Career id="SWOS-CARE_PIKEMAN">
+<Description language="ENGLISH">"Pikeman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, S +10%, T +5%, Ag +5%, WP +5%, Fel +10%"</MainProfile>
+<SecondaryProfile>"A +1, W +1"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_WP">"5"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Genealogy/Heraldry) or Common Knowledge (Estalia), Animal Care or Gamble, Dodge Blow, Gossip or Haggle, Ride or Drive, Perception or Search, Secret Language (Battle Tongue), Speak Language (Estalian)"</Skills>
+<Talents>"Disarm or Quick Draw, Specialist Weapon Group (Two-handed), Strike Mighty Blow, Strike to Injure, Strike to Stun"</Talents>
+<Trappings>"Light Armour (Plate Helmet and Leather Jack), Estalian Pike (rules for the Pike are in the Old World Armoury; if you do not have a copy simply use the rules for Spear), Shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_PLATE_HELMET">"1"</Item>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JACK">"1"</Item>
+<Item name="Estalian Pike">"1"</Item>
+<Item name="RULES-COMB_V2_SHIELD">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_GENEALOGY/RULES-COMP_ACADEMIC_KNOWLEDGE_HERALDRY/RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE/RULES-COMP_GAMBLE">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP/RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE/RULES-COMP_DRIVE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION/RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_DISARM/RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_STUN">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"SWOS 118"</Source>
+</Career>
+<Career id="SWOS-CARE_SWORDHAND">
+<Description language="ENGLISH">"Swordhand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, S +5%, Ag +5%, Int +5%, WP +5%, Fel +5%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"5"</Advance>
+<Advance name="RULES-ATTR_WP">"5"</Advance>
+<Advance name="RULES-ATTR_Fel">"5"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Animal Care or Drive, Common Knowledge (Estalia), Dodge Blow, Evaluate or Heal, Gossip or Search, Navigation or Outdoor Survival, Perception, Speak Language (Estalian), Trade (Cook)"</Skills>
+<Talents>"Etiquette or Flee!, Orientation or Seasoned Traveller, Specialist Weapon Group (Fencing)"</Talents>
+<Trappings>"Fencing weapon (Foil or Rapier), Light Armour (Leather Jack), Shield, one set of Good Craftsmanship Clothing"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Fencing weapon (Foil or Rapier)">"1"</Item>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JACK">"1"</Item>
+<Item name="RULES-COMB_V2_SHIELD">"1"</Item>
+<Item name="Good Craftsmanship Clothing (set)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE/RULES-COMP_DRIVE">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE/RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP/RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_NAVIGATION/RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_COOK">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ETIQUETTE/RULES-T_FLEE">"1"</Talent>
+<Talent name="RULES-T_ORIENTATION/RULES-T_SEASONED_TRAVELLER">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__FENCING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"SWOS 118"</Source>
+</Career>
+<Career id="SWOS-CARE_TORERO">
+<Description language="ENGLISH">"Torero"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, BS +5%, S +5%, Ag +10%, WP +10%, Fel +10%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Charm, Common Knowledge (Estalia), Dodge Blow, Performer (Corrida de Toreo), Performer (Actor) or Ride, Speak Language (Estalian)"</Skills>
+<Talents>"Coolheaded or Stout-Hearted, Etiquette, Flee! or Lightning Reflexes, Quick Draw, Strike to Injure"</Talents>
+<Trappings>"One set of Best Craftsmanship Torero Clothes, Duelling Cape, Perfume or Cologne, 1d10 Bandarillhas (use stats for Javelins), Bull's ear, horn or hoof trophy"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Best Craftsmanship Torero Clothes (set)">"1"</Item>
+<Item name="Duelling Cape">"1"</Item>
+<Item name="Perfume/Cologne">"1"</Item>
+<Item name="1d10 Bandarillhas (use stats for Javelins)">"1"</Item>
+<Item name="Bull's ear; horn or hoof trophy">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_CORRIDA_DE_TOREO">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_ACTOR/RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED/RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_ETIQUETTE">"1"</Talent>
+<Talent name="RULES-T_FLEE/RULES-T_LIGHTNING_REFLEXES">"1"</Talent>
+<Talent name="RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"SWOS 119"</Source>
+</Career>
+<Career id="SWOS-CARE_GUITARRISTA">
+<Description language="ENGLISH">"Guitarrista"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, BS +5%, T +10%, Ag +10%, Int +10%, WP +10%, Fel +20%"</MainProfile>
+<SecondaryProfile>"W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (History), Charm or Intimidate, Common Knowledge (Estalia), Common Knowledge (any two), Disguise or Gossip, Gamble or Haggle, Navigation, Outdoor Survival, Perception, Performer (Musician), Performer (Singer or Storyteller), Read/Write, Ride or Swim, Speak Language (any two)"</Skills>
+<Talents>"Acute Hearing, Ambidextrous or Lightning Reflexes, Etiquette, Luck or Sixth Sense, Perfect Pitch, Public Speaking, Savvy or Suave, Specialist Weapon Group (Fencing), Streetwise"</Talents>
+<Trappings>"Good quality Guitarra, One set of Good Quality clothes, Broken Heart or Palpable Ennui"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good quality Guitarra">"1"</Item>
+<Item name="Good Quality clothes (set)">"1"</Item>
+<Item name="Broken Heart/Palpable Ennui">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_HISTORY">"1"</Skill>
+<Skill name="RULES-COMP_CHARM/RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DISGUISE/RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_GAMBLE/RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_NAVIGATION">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_MUSICIAN">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_SINGER/RULES-COMP_PERFORMER_STORYTELLER">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE/RULES-COMP_SWIM">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ACUTE_HEARING">"1"</Talent>
+<Talent name="RULES-T_AMBIDEXTROUS/RULES-T_LIGHTNING_REFLEXES">"1"</Talent>
+<Talent name="RULES-T_ETIQUETTE">"1"</Talent>
+<Talent name="RULES-T_LUCK/RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="SWOS-T_PERFECT_PITCH">"1"</Talent>
+<Talent name="RULES-T_PUBLIC_SPEAKING">"1"</Talent>
+<Talent name="RULES-T_SAVVY/RULES-T_SUAVE">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__FENCING">"1"</Talent>
+<Talent name="RULES-T_STREETWISE">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 119"</Source>
+</Career>
+<Career id="SWOS-CARE_INQUISITOR">
+<Description language="ENGLISH">"Inquisitor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, BS +10%, S +5%, T +10%, Ag +10%, Int +20%, WP +35%, Fel +25%"</MainProfile>
+<SecondaryProfile>"A +1, W +6"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"35"</Advance>
+<Advance name="RULES-ATTR_Fel">"25"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Magic), Academic Knowledge (Necromancy), Academic Knowledge (Theology), Charm, Common Knowledge (any one), Gossip, Intimidate, Heal, Perception, Read/Write, Search, Silent Move, Speak Language (any one), Speak Language (Classical), Torture"</Skills>
+<Talents>"Coolheaded, Menacing, Schemer, Streetwise, Strike to Injure, Strong-Minded, Surgery, Unsettling"</Talents>
+<Trappings>"Blessed Water, Dark robes, Manacles, Medium Armour (Full Mail Armour), Religious relic of Myrmidia, Torture devices, Writing Kit, 10 Yards of Rope, Burning Passion For Rooting Out Heresy"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Blessed Water">"1"</Item>
+<Item name="Dark robes">"1"</Item>
+<Item name="Manacles">"1"</Item>
+<Item name="RULES-ARMO_V2_CHAIN_FULL_MAIL_ARMOUR">"1"</Item>
+<Item name="Religious relic of Myrmidia">"1"</Item>
+<Item name="Torture devices">"1"</Item>
+<Item name="Writing Kit">"1"</Item>
+<Item name="Rope (yards)" quantite="10">"1"</Item>
+<Item name="Burning Passion For Rooting Out Heresy">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_MAGIC">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_CLASSICAL">"1"</Skill>
+<Skill name="RULES-COMP_TORTURE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED">"1"</Talent>
+<Talent name="RULES-T_MENACING">"1"</Talent>
+<Talent name="RULES-T_SCHEMER">"1"</Talent>
+<Talent name="RULES-T_STREETWISE">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_STRONG_MINDED">"1"</Talent>
+<Talent name="RULES-T_SURGERY">"1"</Talent>
+<Talent name="RULES-T_UNSETTLING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 120"</Source>
+</Career>
+<Career id="SWOS-CARE_MAESTRO">
+<Description language="ENGLISH">"Maestro"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +25%, S +10%, T +10%, Ag +20%, Int +15%, WP +5%, Fel +15%"</MainProfile>
+<SecondaryProfile>"A +1, W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"25"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"5"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Science), Academic Knowledge (any one), Dodge Blow, Read/Write, Speak Language (Estalian), Intimidate, Perception, Secret Language (Destreza)"</Skills>
+<Talents>"Destreza Gestures (any two), Lightning Reflexes or Quick Draw, Strike to Stun or Strike to Injure, Disarm or Swashbuckler, Specialist Weapon Group (Parrying)"</Talents>
+<Trappings>"Best Quality Rapier or Foil or Epee, Main Gauche, Set of Best Craftsmanship Clothes, healing draught, several books on la Destreza, Intriguing Scar (s)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Best Quality Rapier or Foil or Epee">"1"</Item>
+<Item name="RULES-COMB_V2_MAIN_GAUCHE">"1"</Item>
+<Item name="Set of Best Craftsmanship Clothes">"1"</Item>
+<Item name="Healing draught">"1"</Item>
+<Item name="Several books on la Destreza">"1"</Item>
+<Item name="Intriguing Scar (s)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_SCIENCE">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_DESTREZA">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="SWOS-T_DESTREZA_GESTURES__*">"1"</Talent>
+<Talent name="SWOS-T_DESTREZA_GESTURES__*">"1"</Talent>
+<Talent name="RULES-T_LIGHTNING_REFLEXES/RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_STUN/RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_DISARM/RULES-T_SWASHBUCKLER">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__PARRYING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 120"</Source>
+</Career>
+<Career id="SWOS-CARE_MAESTRO_VERDADERO">
+<Description language="ENGLISH">"Maestro Verdadero"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +40%, S +15%, T +15%, Ag +25%, Int +20%, WP +15%, Fel +20%"</MainProfile>
+<SecondaryProfile>"A +2, W +6"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"15"</Advance>
+<Advance name="RULES-ATTR_T">"15"</Advance>
+<Advance name="RULES-ATTR_Ag">"25"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (any two), Dodge Blow, Read/Write, Speak Language (Estalian), Speak Language (Classical), Perception, Secret Language (Destreza)"</Skills>
+<Talents>"Destreza Gestures (any two), Lightning Parry or Ambidextrous"</Talents>
+<Trappings>"Several Best Quality fencing weapons, Fencing Academy with 2d10 students, large library containing 1d10 of your own volumes, Abiding Despair for the Younger Generation"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Several Best Quality fencing weapons">"1"</Item>
+<Item name="Fencing Academy with 2d10 students">"1"</Item>
+<Item name="Large library containing 1d10 of your own volumes">"1"</Item>
+<Item name="Abiding Despair for the Younger Generation">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_CLASSICAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_DESTREZA">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="SWOS-T_DESTREZA_GESTURES__*">"1"</Talent>
+<Talent name="SWOS-T_DESTREZA_GESTURES__*">"1"</Talent>
+<Talent name="RULES-T_LIGHTNING_PARRY/RULES-T_AMBIDEXTROUS">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 121"</Source>
+</Career>
+<Career id="SWOS-CARE_MYRMIDON">
+<Description language="ENGLISH">"Myrmidon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +20%, S +20%, T +10%, Ag +20%, WP +20%"</MainProfile>
+<SecondaryProfile>"A +1, W +6"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"20"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Theology), Dodge Blow, Secret Language (Battle Tongue), Speak Language (Estalian)"</Skills>
+<Talents>"Coolheaded, Disarm or Strike Mighty Blow, Specialist Weapon Group (Parrying or Two-handed), Specialist Weapon Group (Entangling or Flail), Strike to Injure, Wrestling"</Talents>
+<Trappings>"A Treatise on Sparring and Wrestling, Three Best Quality Weapons, Religious Symbol of Myrmidia"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="A Treatise on Sparring and Wrestling">"1"</Item>
+<Item name="Best Quality Weapons" quantite="3">"1"</Item>
+<Item name="Religious Symbol of Myrmidia">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ESTALIAN">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED">"1"</Talent>
+<Talent name="RULES-T_DISARM/RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__PARRYING/RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__ENTANGLING/RULES-T_SPECIALIST_WEAPON_GROUP__FLAIL">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_WRESTLING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 121"</Source>
+</Career>
+<Career id="SWOS-CARE_TERCIO">
+<Description language="ENGLISH">"Tercio"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +20%, BS +20%, S +10%, T +20%, Ag +10%, Int +10%, WP +25%"</MainProfile>
+<SecondaryProfile>"A +1, W +6"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"20"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"25"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+</Advances>
+<Skills>"Common Knowledge (Estalia), Dodge Blow, Gamble or Haggle, Heal, Intimidate, Secret Language (Battle Tongue)"</Skills>
+<Talents>"Lightning Parry, Master Gunner, Mighty Shot, Quick Draw, Specialist Weapon Group (Gunpowder), Specialist Weapon Group (Parrying), Specialist Weapon Group (Two-handed), Stout-Hearted, Strike Mighty Blow, Strike to Injure"</Talents>
+<Trappings>"Medium Armour (Full Leather Armour, Breastplate, Plate Helmet), Estalian Pike (rules for the Pike are in the Old World Armoury; if you do not have a copy simply use the rules for Spear) or Halberd, Pistol or Firearm, Main Gauche or Buckler or 2 Javelins, Bottle of Best Craftsmanship Wine, Lucky Charm"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_LEATHER_FULL_LEATHER_ARMOUR">"1"</Item>
+<Item name="RULES-ARMO_V2_PLATE_BREASTPLATE">"1"</Item>
+<Item name="RULES-ARMO_V2_PLATE_HELMET">"1"</Item>
+<Item name="Estalian Pike/RULES-COMB_V2_HALBERD">"1"</Item>
+<Item name="RULES-PROJ_V2_PISTOL/RULES-PROJ_V2_FIREARM">"1"</Item>
+<Item name="RULES-COMB_V2_MAIN_GAUCHE/RULES-COMB_V2_BUCKLER/RULES-PROJ_V2_JAVELIN" quantite="1/1/2">"1"</Item>
+<Item name="Bottle of Best Craftsmanship Wine">"1"</Item>
+<Item name="Lucky Charm">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_ESTALIA">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_GAMBLE/RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_LIGHTNING_PARRY">"1"</Talent>
+<Talent name="RULES-T_MASTER_GUNNER">"1"</Talent>
+<Talent name="RULES-T_MIGHTY_SHOT">"1"</Talent>
+<Talent name="RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__GUNPOWDER">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__PARRYING">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"SWOS 122"</Source>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_LINK_V2>
+<Link name="SWOS-CARE_FALCONER">"CCOMP-CARE_ANIMAL_TRAINER"</Link>
+<Link name="SWOS-CARE_FALCONER">"RULES-CARE_ENTERTAINER"</Link>
+<Link name="SWOS-CARE_FALCONER">"RULES-CARE_HUNTER"</Link>
+<Link name="SWOS-CARE_FALCONER">"RULES-CARE_INITIATE"</Link>
+<Link name="SWOS-CARE_FALCONER">"RULES-CARE_STEWARD"</Link>
+<Link name="CCOMP-CARE_ANIMAL_TRAINER">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_HUNTER">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_INITIATE">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_NOBLE">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_PRIEST">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_SERVANT">"SWOS-CARE_FALCONER"</Link>
+<Link name="RULES-CARE_WOODSMAN">"SWOS-CARE_FALCONER"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_ESTALIAN_DIESTRO"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_MERCENARY"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_NOBLE"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_PISTOLIER"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_SERGEANT"</Link>
+<Link name="SWOS-CARE_JINETE">"SWOS-CARE_TERCIO"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_VAGABOND"</Link>
+<Link name="SWOS-CARE_JINETE">"RULES-CARE_VETERAN"</Link>
+<Link name="RULES-CARE_MILITIAMAN">"SWOS-CARE_JINETE"</Link>
+<Link name="RULES-CARE_OUTRIDER">"SWOS-CARE_JINETE"</Link>
+<Link name="RULES-CARE_SOLDIER">"SWOS-CARE_JINETE"</Link>
+<Link name="SWOS-CARE_TORERO">"SWOS-CARE_JINETE"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"RULES-CARE_BODYGUARD"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"RULES-CARE_BOUNTY_HUNTER"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"RULES-CARE_OUTLAW"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"RULES-CARE_SERGEANT"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"SWOS-CARE_TERCIO"</Link>
+<Link name="SWOS-CARE_PIKEMAN">"RULES-CARE_VETERAN"</Link>
+<Link name="RULES-CARE_MERCENARY">"SWOS-CARE_PIKEMAN"</Link>
+<Link name="RULES-CARE_MILITIAMAN">"SWOS-CARE_PIKEMAN"</Link>
+<Link name="RULES-CARE_SOLDIER">"SWOS-CARE_PIKEMAN"</Link>
+<Link name="RULES-CARE_WATCHMAN">"SWOS-CARE_PIKEMAN"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_BODYGUARD"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_CAMP_FOLLOWER"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_ESTALIAN_DIESTRO"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_HERALD"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_SERVANT"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_SQUIRE"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_STUDENT"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_THIEF"</Link>
+<Link name="SWOS-CARE_SWORDHAND">"RULES-CARE_VETERAN"</Link>
+<Link name="RULES-CARE_CAMP_FOLLOWER">"SWOS-CARE_SWORDHAND"</Link>
+<Link name="RULES-CARE_PEASANT">"SWOS-CARE_SWORDHAND"</Link>
+<Link name="RULES-CARE_SERVANT">"SWOS-CARE_SWORDHAND"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_CHARLATAN"</Link>
+<Link name="SWOS-CARE_TORERO">"CCOMP-CARE_BORDER_COURTIER"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_DUELLIST"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_ENTERTAINER"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_ESTALIAN_DIESTRO"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_NOBLE"</Link>
+<Link name="SWOS-CARE_TORERO">"RULES-CARE_PIT_FIGHTER"</Link>
+<Link name="RULES-CARE_ENTERTAINER">"SWOS-CARE_TORERO"</Link>
+<Link name="RULES-CARE_ESTALIAN_DIESTRO">"SWOS-CARE_TORERO"</Link>
+<Link name="RULES-CARE_PIT_FIGHTER">"SWOS-CARE_TORERO"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_AGITATOR"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_COURTIER"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_ESTALIAN_DIESTRO"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_EXPLORER"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_MESSENGER"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_MINSTREL"</Link>
+<Link name="SWOS-CARE_GUITARRISTA">"RULES-CARE_OUTLAW"</Link>
+<Link name="RULES-CARE_ENTERTAINER">"SWOS-CARE_GUITARRISTA"</Link>
+<Link name="RULES-CARE_COURTIER">"SWOS-CARE_GUITARRISTA"</Link>
+<Link name="RULES-CARE_MINSTREL">"SWOS-CARE_GUITARRISTA"</Link>
+<Link name="SWOS-CARE_INQUISITOR">"RULES-CARE_HIGH_PRIEST"</Link>
+<Link name="SWOS-CARE_INQUISITOR">"RULES-CARE_POLITICIAN"</Link>
+<Link name="SWOS-CARE_INQUISITOR">"RULES-CARE_VAMPIRE_HUNTER"</Link>
+<Link name="SWOS-CARE_INQUISITOR">"RULES-CARE_WITCH_HUNTER"</Link>
+<Link name="CCOMP-CARE_ABBOT">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="RULES-CARE_ANOINTED_PRIEST">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="RULES-CARE_FLAGELLANT">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="RULES-CARE_INTERROGATOR">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="RULES-CARE_SCHOLAR">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="RULES-CARE_SPY">"SWOS-CARE_INQUISITOR"</Link>
+<Link name="SWOS-CARE_MAESTRO">"CCOMP-CARE_BORDER_COURTIER"</Link>
+<Link name="SWOS-CARE_MAESTRO">"RULES-CARE_HIGHWAYMAN"</Link>
+<Link name="SWOS-CARE_MAESTRO">"RULES-CARE_KNIGHT"</Link>
+<Link name="SWOS-CARE_MAESTRO">"SWOS-CARE_MAESTRO_VERDADERO"</Link>
+<Link name="SWOS-CARE_MAESTRO">"RULES-CARE_SCHOLAR"</Link>
+<Link name="SWOS-CARE_MAESTRO">"RULES-CARE_SERGEANT"</Link>
+<Link name="SWOS-CARE_MAESTRO">"RULES-CARE_SPY"</Link>
+<Link name="CCOMP-CARE_CADET">"SWOS-CARE_MAESTRO"</Link>
+<Link name="RULES-CARE_ESTALIAN_DIESTRO">"SWOS-CARE_MAESTRO"</Link>
+<Link name="RULES-CARE_DUELLIST">"SWOS-CARE_MAESTRO"</Link>
+<Link name="SWOS-CARE_MAESTRO_VERDADERO">"RULES-CARE_ASSASSIN"</Link>
+<Link name="SWOS-CARE_MAESTRO_VERDADERO">"RULES-CARE_CAPTAIN"</Link>
+<Link name="SWOS-CARE_MAESTRO_VERDADERO">"RULES-CARE_CHAMPION"</Link>
+<Link name="SWOS-CARE_MAESTRO_VERDADERO">"RULES-CARE_COURTIER"</Link>
+<Link name="SWOS-CARE_MYRMIDON">"RULES-CARE_CHAMPION"</Link>
+<Link name="SWOS-CARE_MYRMIDON">"RULES-CARE_JUDICIAL_CHAMPION"</Link>
+<Link name="SWOS-CARE_MYRMIDON">"RULES-CARE_INITIATE"</Link>
+<Link name="SWOS-CARE_MYRMIDON">"RULES-CARE_SERGEANT"</Link>
+<Link name="RULES-CARE_KNIGHT">"SWOS-CARE_MYRMIDON"</Link>
+<Link name="SWOS-CARE_MAESTRO">"SWOS-CARE_MYRMIDON"</Link>
+<Link name="RULES-CARE_PIT_FIGHTER">"SWOS-CARE_MYRMIDON"</Link>
+<Link name="RULES-CARE_VETERAN">"SWOS-CARE_MYRMIDON"</Link>
+<Link name="SWOS-CARE_TERCIO">"RULES-CARE_CAPTAIN"</Link>
+<Link name="SWOS-CARE_TERCIO">"RULES-CARE_DUELLIST"</Link>
+<Link name="SWOS-CARE_TERCIO">"RULES-CARE_SERGEANT"</Link>
+<Link name="SWOS-CARE_TERCIO">"RULES-CARE_JUDICIAL_CHAMPION"</Link>
+<Link name="SWOS-CARE_TERCIO">"RULES-CARE_VETERAN"</Link>
+<Link name="RULES-CARE_SOLDIER">"SWOS-CARE_TERCIO"</Link>
+<Link name="RULES-CARE_CHARCOAL_BURNER">"SWOS-CARE_FALCONER"</Link>
+</DATA_CAREER_LINK_V2>
+<DATA_WEAPON>
+<Weapon id="SWOS-COMB_V2_EPEE">
+<Description language="ENGLISH">"Epee"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"25"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_PRECISE,RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Page>"124"</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_EQUIPMENT_V2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_GREAT_CAT">
+<Description language="ENGLISH">"Great Cat"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"36;0;36;45;52;25;36;35;1;17;3;4;6;0;0;0"</Profile>
+<Skills>"Concealment, Dodge Blow, Follow Trail, Perception, Scale Sheer Surface, Silent Move, Swim"</Skills>
+<Talents>"Bear Hug, Strike to Injure, Strike to Stun"</Talents>
+<SpecialRules>"Keen Senses, Natural Weapons (Claws), Unsettling"</SpecialRules>
+<Note>""</Note>
+<Page>"128"</Page>
+</EquipmentV2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_GIANT_BULL">
+<Description language="ENGLISH">"Giant Bull"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"43;0;62;66;31;21;38;11;3;21;6;6;8;0;0;0"</Profile>
+<Talents>"Frightening, Unstoppable Blows, Will of Iron"</Talents>
+<SpecialRules>"Fearless, Natural Weapons (Hooves, Horns), Keen Senses, Ramming, Terrible Charge"</SpecialRules>
+<Note>""</Note>
+<Page>"129"</Page>
+</EquipmentV2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_JUNGLE_BUG">
+<Description language="ENGLISH">"Jungle Bug"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"30;0;2;9;40;5;15;5;1;2;0;0;5;0;0;0"</Profile>
+<Skills>"Concealment, Perception, Silent Move"</Skills>
+<Talents>"Hoverer, Keen Senses, Natural Weapons (Mandibles)"</Talents>
+<SpecialRules>"Argh It's On My Leg, Small but Venomous Bug, Too Many Legs, Variation"</SpecialRules>
+<Note>""</Note>
+<Page>"130"</Page>
+</EquipmentV2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_KOMO_LIZARD">
+<Description language="ENGLISH">"Komo Lizard"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"38;0;45;52;37;15;36;19;2;17;4;5;5;0;0;0"</Profile>
+<Skills>"Climbing, Follow Trail, Perception, Silent Move"</Skills>
+<Talents>"Natural Weapons, Scales, Resistance to Poison, Resistance to Disease, Keen Senses, Flee!"</Talents>
+<SpecialRules>"Infectious Bite, Patient Hunter, Scales"</SpecialRules>
+<Note>""</Note>
+<Page>"131"</Page>
+</EquipmentV2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_KRAKEN">
+<Description language="ENGLISH">"Kraken"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"43;0;91;62;35;19;53;1;4;90;9;6;1;0;0;0"</Profile>
+<Skills>"Perception +20%, Swim +20%"</Skills>
+<Talents>"Natural Weapons (Hooked Tentacles, Beak), Strike Mighty Blow, Strike to Stun, Terrifying, Unstoppable Blows, Wrestling"</Talents>
+<SpecialRules>"Tentacles"</SpecialRules>
+<Note>""</Note>
+<Page>"132"</Page>
+</EquipmentV2>
+<EquipmentV2 id="SWOS-EQUI_CREATURES_MERMAID">
+<Description language="ENGLISH">"Mermaid"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"31;31;35;36;45;42;38;39;1;14;3;3;1;0;0;0"</Profile>
+<Skills>"Charm, Perception, Performer (Singer) +20%, Speak Language (Elven), Swim +20%"</Skills>
+<Talents>"Natural Weapons (Claws)"</Talents>
+<SpecialRules>"Half-Fish, Mermaid Song"</SpecialRules>
+<Note>""</Note>
+<Page>"133"</Page>
+</EquipmentV2>
+</DATA_EQUIPMENT_V2>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_TRADE_FALCONER">
+<Description language="ENGLISH">"Trade (Falconer)"</Description>
+<Generique>"RULES-COMP_TRADE_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_PERFORMER_CORRIDA_DE_TOREO">
+<Description language="ENGLISH">"Performer (Corrida de Toreo)"</Description>
+<Generique>"RULES-COMP_PERFORMER_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_SECRET_LANGUAGE_DESTREZA">
+<Description language="ENGLISH">"Secret Language (Destreza)"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE_*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="SWOS-T_DESTREZA_GESTURES__ALERT">
+<Description language="ENGLISH">"Destreza Gestures (Alert)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__BOLD">
+<Description language="ENGLISH">"Destreza Gestures (Bold)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__CHALLENGING">
+<Description language="ENGLISH">"Destreza Gestures (Challenging)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__COMMANDING">
+<Description language="ENGLISH">"Destreza Gestures (Commanding)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__CONTROLLING">
+<Description language="ENGLISH">"Destreza Gestures (Controlling)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__CRUEL">
+<Description language="ENGLISH">"Destreza Gestures (Cruel)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__DECEPTIVE">
+<Description language="ENGLISH">"Destreza Gestures (Deceptive)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__EAGER">
+<Description language="ENGLISH">"Destreza Gestures (Eager)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__ELUSIVE">
+<Description language="ENGLISH">"Destreza Gestures (Elusive)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__EXPLOSIVE">
+<Description language="ENGLISH">"Destreza Gestures (Explosive)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__FEARLESS">
+<Description language="ENGLISH">"Destreza Gestures (Fearless)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__FLAMBOYANT">
+<Description language="ENGLISH">"Destreza Gestures (Flamboyant)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__FURIOUS">
+<Description language="ENGLISH">"Destreza Gestures (Furious)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__GALLANT">
+<Description language="ENGLISH">"Destreza Gestures (Gallant)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__INSIGHTFUL">
+<Description language="ENGLISH">"Destreza Gestures (Insightful)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__LIVELY">
+<Description language="ENGLISH">"Destreza Gestures (Lively)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__LUNGING">
+<Description language="ENGLISH">"Destreza Gestures (Lunging)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__MOCKING">
+<Description language="ENGLISH">"Destreza Gestures (Mocking)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__NIMBLE">
+<Description language="ENGLISH">"Destreza Gestures (Nimble)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__PASSIONATE">
+<Description language="ENGLISH">"Destreza Gestures (Passionate)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__PRESSING">
+<Description language="ENGLISH">"Destreza Gestures (Pressing)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__PRUDENT">
+<Description language="ENGLISH">"Destreza Gestures (Prudent)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__QUICK">
+<Description language="ENGLISH">"Destreza Gestures (Quick)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__RESOLUTE">
+<Description language="ENGLISH">"Destreza Gestures (Resolute)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__SNEAKY">
+<Description language="ENGLISH">"Destreza Gestures (Sneaky)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__STYLISH">
+<Description language="ENGLISH">"Destreza Gestures (Stylish)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__SWEEPING">
+<Description language="ENGLISH">"Destreza Gestures (Sweeping)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__TACTICAL">
+<Description language="ENGLISH">"Destreza Gestures (Tactical)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__THRUSTING">
+<Description language="ENGLISH">"Destreza Gestures (Thrusting)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__UNYIELDING">
+<Description language="ENGLISH">"Destreza Gestures (Unyielding)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__VICIOUS">
+<Description language="ENGLISH">"Destreza Gestures (Vicious)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__VIGILANT">
+<Description language="ENGLISH">"Destreza Gestures (Vigilant)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__VENGEFUL">
+<Description language="ENGLISH">"Destreza Gestures (Vengeful)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+<Talent id="SWOS-T_DESTREZA_GESTURES__WATCHFUL">
+<Description language="ENGLISH">"Destreza Gestures (Watchful)"</Description>
+<Generique>"SWOS-T_DESTREZA_GESTURES__*"</Generique>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+</DATA_BOOK>

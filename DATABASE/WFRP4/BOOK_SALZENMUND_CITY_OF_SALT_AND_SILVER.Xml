@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"SALZE"</CODE_BOOK>
+<BOOK>"BOOK SALZENMUND CITY OF SALT AND SILVER"</BOOK>
+<BOOKNAME>"SALZENMUND CITY OF SALT AND SILVER"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2022. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="SALZE-BOOK SALZENMUND CITY OF SALT AND SILVER">"Salzenmund - City Of Salt &amp; Silver"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="SALZE-BOOK SALZENMUND CITY OF SALT AND SILVER">"Salzenmund - City Of Salt &amp; Silver"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_CAREER>
+<Career id="SALZE-WORK_OWLER">
+<Description language="ENGLISH">"Owler"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_BRIBERY"</Skill>
+<Class>"RULES-CLASS_RIVE"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Legger"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Owler"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Owler"</Description>
+<Salary>"TIERS_BRASS 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Owler King"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL/RULES-COMP_STEALTH__URBAN">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"2"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__SMUGGLER">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__LAW">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__ROADWAYS">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"4"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_CRIMINAL">"1"</Talent>
+  <Talent name="RULES-T_HUNTER_S_EYE">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__FORESTS">"1"</Talent>
+  <Talent name="RULES-T_STRONG_BACK">"1"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__CRIM">"2"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"2"</Talent>
+  <Talent name="RULES-T_VERY_STRONG">"2"</Talent>
+  <Talent name="RULES-T_BRIBER">"3"</Talent>
+  <Talent name="RULES-T_FEARLESS__ROADWARDENS">"3"</Talent>
+  <Talent name="RULES-T_SEASONED_TRAVELLER">"3"</Talent>
+  <Talent name="RULES-T_STRONG_LEGS">"3"</Talent>
+  <Talent name="RULES-T_KINGPIN">"4"</Talent>
+  <Talent name="RULES-T_SAVVY">"4"</Talent>
+  <Talent name="RULES-T_STRIDER__MOUNTAINS">"4"</Talent>
+  <Talent name="RULES-T_STURDY">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Cranky Mule">"1"</Item>
+<Item name="RULES-TRAP_SACK_LARGE">"1"</Item>
+<Item name="RULES-TRAP_HOOD_OR_MASK">"1"</Item>
+<Item name="RULES-TRAP_TINDERBOX">"1"</Item>
+<Item name="RULES-TRAP_BARREL">"2"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="RULES-ARMO_LEATHER_JACK">"2"</Item>
+<Item name="RULES-TRAP_CART">"2"</Item>
+<Item name="RULES-TRAP_DRAUGHT_HORSE">"3"</Item>
+<Item name="Wagon with false floor">"3"</Item>
+<Item name="RULES-TRAP_DISGUISE_KIT">"4"</Item>
+<Item name="Network of subordinate Owlers">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>141</Page>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="SALZE-WORK_OWLER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HALFLING"</Specie>
+<Career name="SALZE-WORK_OWLER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="SALZE-WORK_OWLER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HELF"</Specie>
+<Career name="SALZE-WORK_OWLER">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_TRADE__SILVERSMITH">
+<Description language="ENGLISH">"Trade (Silversmith)"</Description>
+<Generique>"RULES-COMP_TRADE__*"</Generique>
+<Page>128</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_SPECIE>
+<Specie id="SALZE-RACE_HSALZ">
+<Description language="ENGLISH">"Humans (Salzenmunder)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"2"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"1"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"1xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"3"</Attribut>
+<Attribut name="RULES-ATTR_Move">"4"</Attribut>
+  </SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_CHARM"</Skill>
+  <Skill>"RULES-COMP_COOL"</Skill>
+  <Skill>"RULES-COMP_ENTERTAIN__STORYTELLING"</Skill>
+  <Skill>"RULES-COMP_EVALUATE"</Skill>
+  <Skill>"RULES-COMP_GOSSIP"</Skill>
+  <Skill>"RULES-COMP_HAGGLE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__NORSE"</Skill>
+  <Skill>"RULES-COMP_LEADERSHIP"</Skill>
+  <Skill>"RULES-COMP_LORE__NORDLAND"</Skill>
+  <Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+  <Skill>"RULES-COMP_RANGED__BOW"</Skill>
+  <Skill>"RULES-COMP_TRADE__*"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_DOOMED"</Talent>
+  <Talent>"RULES-T_SUAVE/RULES-T_SAVVY"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  </SUBCHAPTER_TALENT>
+<Page>142</Page>
+</Specie>
+<Specie id="SALZE-RACE_DCRAG">
+<Description language="ENGLISH">"Dwarfs (Cragforge Clan)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_DWARF"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"0"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"2"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"1xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"2"</Attribut>
+<Attribut name="RULES-ATTR_Move">"3"</Attribut>
+  </SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+  <Skill>"RULES-COMP_COOL"</Skill>
+  <Skill>"RULES-COMP_ENDURANCE"</Skill>
+  <Skill>"RULES-COMP_ENTERTAIN__STORYTELLING"</Skill>
+  <Skill>"RULES-COMP_EVALUATE"</Skill>
+  <Skill>"RULES-COMP_INTIMIDATE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__KHAZALID"</Skill>
+  <Skill>"RULES-COMP_LORE__DWARFS"</Skill>
+  <Skill>"RULES-COMP_LORE__GEOLOGY"</Skill>
+  <Skill>"RULES-COMP_LORE__METALLURGY"</Skill>
+  <Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+  <Skill>"RULES-COMP_TRADE__SILVERSMITH"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_MAGIC_RESISTANCE"</Talent>
+  <Talent>"RULES-T_NIGHT_VISION"</Talent>
+  <Talent>"RULES-T_READ_WRITE/RULES-T_RELENTLESS"</Talent>
+  <Talent>"RULES-T_RESOLUTE/RULES-T_STRONG_MINDED"</Talent>
+  <Talent>"RULES-T_STURDY"</Talent>
+  </SUBCHAPTER_TALENT>
+<Page>142</Page>
+</Specie>
+<Specie id="SALZE-RACE_DGRUM">
+<Description language="ENGLISH">"Dwarfs (Grumsson Clan)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_DWARF"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"0"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"2"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"1xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"2"</Attribut>
+<Attribut name="RULES-ATTR_Move">"3"</Attribut>
+  </SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+  <Skill>"RULES-COMP_COOL"</Skill>
+  <Skill>"RULES-COMP_ENDURANCE"</Skill>
+  <Skill>"RULES-COMP_ENTERTAIN__STORYTELLING"</Skill>
+  <Skill>"RULES-COMP_EVALUATE"</Skill>
+  <Skill>"RULES-COMP_INTIMIDATE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__NORSE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__KHAZALID"</Skill>
+  <Skill>"RULES-COMP_LORE__DWARFS"</Skill>
+  <Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+  <Skill>"RULES-COMP_SAIL__*"</Skill>
+  <Skill>"RULES-COMP_TRADE__*"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_MAGIC_RESISTANCE"</Talent>
+  <Talent>"RULES-T_NIGHT_VISION"</Talent>
+  <Talent>"RULES-T_RELENTLESS/RULES-T_STRONG_MINDED"</Talent>
+  <Talent>"RULES-T_STURDY"</Talent>
+  <Talent>"RULES-T*"</Talent>
+  </SUBCHAPTER_TALENT>
+<Page>142</Page>
+</Specie>
+</DATA_SPECIE>
+</DATA_BOOK>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"WARDA"</CODE_BOOK>
+<BOOK>"BOOK WOOD ELF WARDANCER"</BOOK>
+<BOOKNAME>"WOOD ELF WARDANCER"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"This is a fan made career and in no way endorsed by Games Workshop or Cubicle 7. All art belongs to their respective artists. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2018. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+  <DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="WARDA-BOOK WOOD ELF WARDANCER">"Wood Elf Wardancer Career"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="WARDA-BOOK WOOD ELF WARDANCER">"Wood Elf Wardancer Career"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_SECRET_SIGNS__WOOD_ELVES">
+<Description language="ENGLISH">"Secret Signs (Wood Elves)"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+<Page>129</Page>
+</Skill>
+  </DATA_SKILL_SPECIALIZATION>
+<DATA_TALENT>
+<Talent id="WARDA-T_TALISMANIC_TATTOOS">
+<Description language="ENGLISH">"Talismanic Tattoos"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="WARDA-T_SHADOW_DANCES_OF_LOEC">
+<Description language="ENGLISH">"Shadow Dances of Loec"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+  </DATA_TALENT>
+<DATA_CAREER>
+<Career id="WARDA-WORK_WOOD_ELF_WARDANCER">
+<Description language="ENGLISH">"Wood Elf Wardancer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_MELEE__*"</Skill>
+  <Class>"RULES-CLASS_RANG"</Class>
+  <SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Trickster"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Wardancer"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Feastmaster"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Bladesinger"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+  </SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"2"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"3"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+  <SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__*">"1"</Skill>
+  <Skill name="RULES-COMP_PERFORM__DANCING">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__PARRY">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__WOOD_ELVES">"2"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"2"</Skill>
+  <Skill name="RULES-COMP_CHARM">"3"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__HISTORY">"3"</Skill>
+  <Skill name="RULES-COMP_PLAY__*">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_AMBIDEXTROUS">"1"</Talent>
+  <Talent name="RULES-T_DUAL_WIELDER">"1"</Talent>
+  <Talent name="RULES-T_STEP_ASIDE">"1"</Talent>
+  <Talent name="WARDA-T_TALISMANIC_TATTOOS">"1"</Talent>
+  <Talent name="RULES-T_COMBAT_REFLEXES">"2"</Talent>
+  <Talent name="RULES-T_FLEET_FOOTED">"2"</Talent>
+  <Talent name="RULES-T_STOUT_HEARTED">"2"</Talent>
+  <Talent name="WARDA-T_SHADOW_DANCES_OF_LOEC">"2"</Talent>
+  <Talent name="RULES-T_COMBAT_MASTER">"3"</Talent>
+  <Talent name="RULES-T_SEASONED_TRAVELLER">"3"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"3"</Talent>
+  <Talent name="RULES-T_RIPOSTE">"3"</Talent>
+  <Talent name="RULES-T_CAREFUL_STRIKE">"4"</Talent>
+  <Talent name="RULES-T_FEARLESS__*">"4"</Talent>
+  <Talent name="RULES-T_FURIOUS_ASSAULT">"4"</Talent>
+  <Talent name="RULES-T_REACTION_STRIKE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+  <Item name="buckskins">"1"</Item>
+<Item name="war paint">"1"</Item>
+<Item name="WARDA-COMB_ASRAI_WAR_BLADE/ARCH1-COMB_EONIR_WAR_BLADE">"2"</Item>
+  <Item name="elven girdle">"2"</Item>
+<Item name="buckskins">"2"</Item>
+<Item name="tall tales and a storytellers finesse">"3"</Item>
+<Item name="a troupe of Wardancers">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_WELF"</Specie>
+<Career name="WARDA-WORK_WOOD_ELF_WARDANCER">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+<DATA_WEAPON>
+<Weapon id="WARDA-COMB_ASRAI_WAR_BLADE">
+<Description language="ENGLISH">"Asrai War Blade"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Reach>"RULES-WEAPR_MID"</Reach>
+<Price>"3CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-WEAPB_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>1</Page>
+</Weapon>
+  </DATA_WEAPON>
+</DATA_BOOK>

@@ -1,0 +1,1025 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"HORNE"</CODE_BOOK>
+<BOOK>"BOOK THE HORNED RAT COMPANION"</BOOK>
+<BOOKNAME>"THE HORNED RAT COMPANION"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2021. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="HORNE-BOOK THE HORNED RAT COMPANION">"The Horned Rat Companion"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="HORNE-BOOK THE HORNED RAT COMPANION">"The Horned Rat Companion"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_TALENT>
+<Talent id="HORNE-T_TAIL_FIGHTING">
+<Description language="ENGLISH">"Tail Fighting"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">"Any Melee Test involving a Tail weapon"</Test>
+<Page>34</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="RULES-T_ARCANE_MAGIC__RUIN">
+<Description language="ENGLISH">"Arcane Magic (Ruin)"</Description>
+  <Generique>"RULES-T_ARCANE_MAGIC__*"</Generique>
+<Page>133</Page>
+</Talent>
+<Talent id="RULES-T_ARCANE_MAGIC__PLAGUE">
+<Description language="ENGLISH">"Arcane Magic (Plague)"</Description>
+  <Generique>"RULES-T_ARCANE_MAGIC__*"</Generique>
+<Page>133</Page>
+</Talent>
+<Talent id="RULES-T_ARCANE_MAGIC__STEALTH">
+<Description language="ENGLISH">"Arcane Magic (Stealth)"</Description>
+  <Generique>"RULES-T_ARCANE_MAGIC__*"</Generique>
+<Page>133</Page>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_CAREER>
+<Career id="HORNE-WORK_IRONBREAKER">
+<Description language="ENGLISH">"Ironbreaker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Class>"RULES-CLASS_WARR"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Tunnel Fighter"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Ironbreaker"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Ironbeard"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Old Guard"</Description>
+<Salary>"TIERS_GOLD 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"2"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__SINGING">"1"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__BATTLE">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__*">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__GEOLOGY">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__PARRY">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__EXPLOSIVES">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_MELEE__TWO_HANDED">"3"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__WARFARE">"4"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_DRILLED">"1"</Talent>
+  <Talent name="RULES-T_ENCLOSED_FIGHTER">"1"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+  <Talent name="RULES-T_WARRIOR_BORN">"1"</Talent>
+  <Talent name="RULES-T_BEAT_BLADE">"2"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"2"</Talent>
+  <Talent name="RULES-T_SHIELDSMAN">"2"</Talent>
+  <Talent name="RULES-T_UNSHAKABLE">"2"</Talent>
+  <Talent name="RULES-T_CAREFUL_STRIKE">"3"</Talent>
+  <Talent name="RULES-T_COMBAT_MASTER">"3"</Talent>
+  <Talent name="RULES-T_REACTION_STRIKE">"3"</Talent>
+  <Talent name="RULES-T_WAR_LEADER">"3"</Talent>
+  <Talent name="RULES-T_COMMANDING_PRESENCE">"4"</Talent>
+  <Talent name="RULES-T_IMPLACABLE">"4"</Talent>
+  <Talent name="RULES-T_INSPIRING">"4"</Talent>
+  <Talent name="RULES-T_STOUT_HEARTED">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_BREASTPLATE_PLATE">"1"</Item>
+<Item name="RULES-ARMO_OPEN_HELM">"1"</Item>
+<Item name="RULES-ARMO_BRACERS">"1"</Item>
+<Item name="RULES-ARMO_PLATE_LEGGINGS">"1"</Item>
+<Item name="RULES-COMB_SHIELD_LARGE">"1"</Item>
+<Item name="UPINA-COMB_AXE">"1"</Item>
+<Item name="ARCH1-PROJ_CINDERBLAST_BOMB">"2"</Item>
+<Item name="RULES-COMP_MELEE__BASIC (Q)">"2"</Item>
+<Item name="RULES-COMB_GREAT_AXE">"3"</Item>
+<Item name="RULES-ARMO_BREASTPLATE_PLATE(Q)">"3"</Item>
+<Item name="RULES-ARMO_OPEN_HELM(Q)">"3"</Item>
+<Item name="RULES-ARMO_BRACERS(Q)">"3"</Item>
+<Item name="RULES-ARMO_PLATE_LEGGINGS(Q)">"3"</Item>
+<Item name="Unit of Ironbreakers">"4"</Item>
+<Item name="Weapon Bearing a Master Rune">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>81</Page>
+</Career>
+</DATA_CAREER>
+<DATA_SPELL>
+<Sort id="HORNE-PETTY_FAVOUR_OF_THE_HORNED_RAT">
+<Description language="ENGLISH">"Favour of the Horned Rat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"13 hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_PETTY_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>42</Page>
+</Sort>
+<Sort id="HORNE-PETTY_GHOSTLY_FLAME">
+<Description language="ENGLISH">"Ghostly Flame"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1 hour or Instant (see desc)"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_PETTY_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>42</Page>
+</Sort>
+<Sort id="HORNE-PETTY_MARK_OF_THE_HORNED_RAT">
+<Description language="ENGLISH">"Mark of the Horned Rat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_PETTY_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>42</Page>
+</Sort>
+<Sort id="HORNE-PETTY_RAT_THRALL">
+<Description language="ENGLISH">"Rat Thrall"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1 (see desc)"</Target>
+<Duration>"1d10 hours"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_PETTY_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>43</Page>
+</Sort>
+<Sort id="HORNE-RUIN_VECTOR">
+<Description language="ENGLISH">"Vector"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"24 hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>43</Page>
+</Sort>
+<Sort id="HORNE-RUIN_WRACK">
+<Description language="ENGLISH">"Wrack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>43</Page>
+</Sort>
+<Sort id="HORNE-RUIN_DEATH_FRENZY">
+<Description language="ENGLISH">"Death Frenzy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>44</Page>
+</Sort>
+<Sort id="HORNE-RUIN_MUSK_OF_TERROR">
+<Description language="ENGLISH">"Musk of Terror"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>44</Page>
+</Sort>
+<Sort id="HORNE-RUIN_SKITTERLEAP">
+<Description language="ENGLISH">"Skitterleap"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>44</Page>
+</Sort>
+<Sort id="HORNE-RUIN_CRACK_S_CALL">
+<Description language="ENGLISH">"Crack's Call"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (ATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_CRACKLING_DOOM">
+<Description language="ENGLISH">"Crackling Doom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_FLENSING_RUIN">
+<Description language="ENGLISH">"Flensing Ruin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_HOWLING_WARPGALE">
+<Description language="ENGLISH">"Howling Warpgale"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (ATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_SCORCH">
+<Description language="ENGLISH">"Scorch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_WARP_LIGHTNING">
+<Description language="ENGLISH">"Warp Lightning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>45</Page>
+</Sort>
+<Sort id="HORNE-RUIN_WARP_SHIELD">
+<Description language="ENGLISH">"Warp Shield"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>46</Page>
+</Sort>
+<Sort id="HORNE-RUIN_WARP_STORM">
+<Description language="ENGLISH">"Warp Storm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__RUIN"</Talent>
+<Level>"12"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>46</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_PESTILENT_BREATH">
+<Description language="ENGLISH">"Pestilent Breath"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (2-yard-wide line)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>46</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_POISONOUS_PUSTULE">
+<Description language="ENGLISH">"Poisonous Pustule"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>46</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_BLESS_WITH_FILTH">
+<Description language="ENGLISH">"Bless with Filth"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) minutes+"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_CLOUD_OF_CORRUPTION">
+<Description language="ENGLISH">"Cloud of Corruption"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (5-yard radius)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_MANTLE_OF_CONTAGION">
+<Description language="ENGLISH">"Mantle of Contagion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) days"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_PUTREFY">
+<Description language="ENGLISH">"Putrefy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_TOXIC_RAIN">
+<Description language="ENGLISH">"Toxic Rain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>47</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_VEIL_OF_FLIES">
+<Description language="ENGLISH">"Veil of Flies"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>48</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_WEEPING_WOUND">
+<Description language="ENGLISH">"Weeping Wound"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>48</Page>
+</Sort>
+<Sort id="HORNE-PLAGUE_WITHER">
+<Description language="ENGLISH">"Wither"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__PLAGUE"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>48</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_SWIFTSCAMPER">
+<Description language="ENGLISH">"Swiftscamper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) + SL Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>48</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_ARMOUR_OF_DARKNESS">
+<Description language="ENGLISH">"Armour of Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>48</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_BLACK_WHIRLWIND">
+<Description language="ENGLISH">"Black Whirlwind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"12"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_BUOYANT_PASSAGE">
+<Description language="ENGLISH">"Buoyant Passage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_FLASH_BANG">
+<Description language="ENGLISH">"Flash-Bang"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_PELT_OF_THE_ASSASSIN">
+<Description language="ENGLISH">"Pelt of the Assassin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_STICKYPAWS">
+<Description language="ENGLISH">"Stickypaws"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_TRACELESS_DEMISE">
+<Description language="ENGLISH">"Traceless Demise"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Up to (BATTR_WP) targets"</Target>
+<Duration>"(BATTR_WP) days"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+<Sort id="HORNE-STEALTH_WARP_STAR_INFUSION">
+<Description language="ENGLISH">"Warp Star Infusion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__STEALTH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>49</Page>
+</Sort>
+</DATA_SPELL>
+<DATA_WEAPON>
+<Weapon id="HORNE-COMB_PUNCH_DAGGER">
+<Description language="ENGLISH">"Punch Dagger"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_CLOSE"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_DEFENSIVE,RULES-WEAPB_FAST"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_RAT_CLAWS">
+<Description language="ENGLISH">"Rat Claws"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_CLOSE"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_DEFENSIVE,RULES-WEAPB_FAST"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_TAIL_WEAPON">
+<Description language="ENGLISH">"Tail Weapon"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_SHORT"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_DISTRACT,RULES-WEAPB_IMPRECISE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_PLAGUE_CENSER">
+<Description language="ENGLISH">"Plague Censer"</Description>
+<Skill>"RULES-COMP_MELEE__FLAIL"</Skill>
+<Damage>"+(BATTR_S)+4"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_LONG"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-WEAPB_DISTRACT,RULES-WEAPB_IMPACT,RULES-WEAPB_IMPRECISE,RULES-WEAPB_TIRING,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_BEAST_PROD">
+<Description language="ENGLISH">"Beast-Prod"</Description>
+<Skill>"RULES-COMP_MELEE__POLEARM"</Skill>
+<Damage>"+(BATTR_S)+4"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_LONG"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"HORNE-WEAPB_ZZAP"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_THINGS_CATCHER">
+<Description language="ENGLISH">"Things-Catcher"</Description>
+<Skill>"RULES-COMP_MELEE__POLEARM"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"RULES-WEAPR_LONG"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-WEAPB_ENTANGLE"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>34</Page>
+</Weapon>
+<Weapon id="HORNE-COMB_BLADE_OF_CORRUPTION">
+<Description language="ENGLISH">"Blade of Corruption"</Description>
+<Skill>"RULES-COMP_MELEE__BASIC"</Skill>
+<Damage>"+(BATTR_S)+4"</Damage>
+<Availability>"RULES-DISPO_UNIQUE"</Availability>
+<Reach>"RULES-WEAPR_MID"</Reach>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"-"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>33</Page>
+</Weapon>
+<Weapon id="HORNE-ENTRA_01">
+<Description language="ENGLISH">"Electro-Whip"</Description>
+<Skill>"RULES-COMP_RANGED__ENTANGLING"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"6"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"HORNE-WEAPB_ZZAP,RULES-WEAPB_ENTANGLE"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-ENTRA_02">
+<Description language="ENGLISH">"Snare-Net"</Description>
+<Skill>"RULES-COMP_RANGED__ENTANGLING"</Skill>
+<Damage>"0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"4"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_ENTANGLE"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_DOOMROCKET">
+<Description language="ENGLISH">"Doomrocket"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+12"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"50"</Reach>
+<Encumbrance>"4"</Encumbrance>
+<Quality>"RULES-WEAPB_DANGEROUS,RULES-WEAPB_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_POISONED_WIND_MORTAR">
+<Description language="ENGLISH">"Poisoned Wind Mortar"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"100"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"-"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>35</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_RATLING_GUN">
+<Description language="ENGLISH">"Ratling Gun"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+9"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"20"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-WEAPB_DANGEROUS,RULES-WEAPB_RELOAD 4"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARPFIRE_THROWER">
+<Description language="ENGLISH">"Warpfire Thrower"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+12"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"30"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-WEAPB_DANGEROUS,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARP_GRINDER">
+<Description language="ENGLISH">"Warp-grinder"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+12"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"5"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-WEAPB_PENETRATING,RULES-WEAPB_SLOW,RULES-WEAPB_TIRING,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARPLOCK_JEZZAIL">
+<Description language="ENGLISH">"Warplock Jezzail"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+9"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"100"</Reach>
+<Encumbrance>"4"</Encumbrance>
+<Quality>"RULES-WEAPB_ACCURATE,RULES-WEAPB_DANGEROUS,RULES-WEAPB_PRECISE,RULES-WEAPB_RELOAD 4"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>32</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARPLOCK_PISTOL">
+<Description language="ENGLISH">"Warplock Pistol"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+8"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"20"</Reach>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-WEAPB_DANGEROUS,RULES-WEAPB_PISTOL"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARPMUSKET">
+<Description language="ENGLISH">"Warpmusket"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+8"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"40"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-WEAPB_DANGEROUS,RULES-WEAPB_RELOAD 2"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_DEATH_GLOBE">
+<Description language="ENGLISH">"Death Globe"</Description>
+<Skill>"RULES-COMP_RANGED__THROWING"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"(BATTR_S)X2"</Reach>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"-"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_INFERNAL_BOMB">
+<Description language="ENGLISH">"Infernal Bomb"</Description>
+<Skill>"RULES-COMP_RANGED__THROWING"</Skill>
+<Damage>"+12"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"(BATTR_S)"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_BLAST 5,RULES-WEAPB_DANGEROUS,RULES-WEAPB_IMPACT,HORNE-WEAPB_TIMER"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_POISONED_WIND_GLOBE">
+<Description language="ENGLISH">"Poisoned Wind Globe"</Description>
+<Skill>"RULES-COMP_RANGED__THROWING"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"(BATTR_S)X3"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"-"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>35</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_SMOKE_BOMB">
+<Description language="ENGLISH">"Smoke Bomb"</Description>
+<Skill>"RULES-COMP_RANGED__THROWING"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"(BATTR_S)X3"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"-"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-PROJ_WARPSTONE_STAR">
+<Description language="ENGLISH">"Warpstone Star"</Description>
+<Skill>"RULES-COMP_RANGED__THROWING"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"(BATTR_S)X2"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_DAMAGING,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"1"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_JEZZAIL_BULLET_AND_POWDER">
+<Description language="ENGLISH">"Jezzail Bullet and Powder"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+2"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+20"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_IMPALE,RULES-WEAPB_PENETRATING,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"12"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_WARPSTONE_BULLET_AND_POWDER">
+<Description language="ENGLISH">"Warpstone Bullet and Powder"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+10"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_DAMAGING,RULES-WEAPB_PENETRATING,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_WARPSTONE_BUCKSHOT">
+<Description language="ENGLISH">"Warpstone Buckshot"</Description>
+<Skill>"RULES-COMP_RANGED__BLACKPOWDER"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"0"</Encumbrance>
+<Quality>"RULES-WEAPB_BLAST +1,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>36</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_DOOMROCKET">
+<Description language="ENGLISH">"Doomrocket"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-WEAPB_BLAST 5"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_WARPFIRE_FUEL_VAT">
+<Description language="ENGLISH">"Warpfire Fuel Vat"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-WEAPB_BLAST 2,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>38</Page>
+</Weapon>
+<Weapon id="HORNE-MUNI_RATLING_GUN_BELT">
+<Description language="ENGLISH">"Ratling Gun Belt"</Description>
+<Skill>"RULES-COMP_RANGED__ENGINEERING"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>"RULES-WEAPB_REPEATER 1d10,HORNE-WEAPB_WARPSTONE"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"4"</Ammunition>
+<Page>38</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_WEAPON_BONUS>
+<BonusMalus id="HORNE-WEAPB_ZZAP">
+<Description language="ENGLISH">"ZZAP!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"AP -1, ignores metal armour"</Short>
+<Modifier>"+"</Modifier>
+<Page>32</Page>
+</BonusMalus>
+<BonusMalus id="HORNE-WEAPB_WARPSTONE">
+<Description language="ENGLISH">"Warpstone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"Critical Wound = Minor Exposure to Corruption"</Short>
+<Modifier>"+"</Modifier>
+<Page>32</Page>
+</BonusMalus>
+<BonusMalus id="HORNE-WEAPB_TIMER">
+<Description language="ENGLISH">"Timer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"detonation delayed up to 10 rounds"</Short>
+<Modifier>"+"</Modifier>
+<Page>38</Page>
+</BonusMalus>
+</DATA_WEAPON_BONUS>
+<DATA_CRAFTMANSHIP>
+<Craftsmanship id="HORNE-QUALITY_01">
+<Description language="ENGLISH">"Warpforged"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"gains Penetrating (or ignores 2 metal AP, all non-metal AP)"</Short>
+<Applies>"Weapon"</Applies>
+<WeaponQuality>"RULES-WEAPB_PENETRATING"</WeaponQuality>
+<Max>"1"</Max>
+<Modifier>""</Modifier>
+<Page>33</Page>
+</Craftsmanship>
+<Craftsmanship id="HORNE-QUALITY_02">
+<Description language="ENGLISH">"Weeping Weapon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"Wound = 2 Poisoned per SL"</Short>
+<Applies>"Weapon"</Applies>
+<Max>"1"</Max>
+<Modifier>""</Modifier>
+<Page>33</Page>
+</Craftsmanship>
+<Craftsmanship id="HORNE-QUALITY_03">
+<Description language="ENGLISH">"Blade of Nurglitch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"Hand Weapon : Wound = Difficult (-10) Endurance or Festering Wound"</Short>
+<Applies>"Weapon"</Applies>
+<Max>"1"</Max>
+<Modifier>""</Modifier>
+<Page>33</Page>
+</Craftsmanship>
+<Craftsmanship id="HORNE-QUALITY_04">
+<Description language="ENGLISH">"Warp-blade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"Halberd or Hand Weapon : +1 Damage, ZZAP!"</Short>
+<Applies>"Weapon"</Applies>
+<ModifyDamage name="CC">1</ModifyDamage>
+<WeaponQuality>"HORNE-WEAPB_ZZAP"</WeaponQuality>
+<Max>"1"</Max>
+<Modifier>""</Modifier>
+<Page>40</Page>
+</Craftsmanship>
+<Craftsmanship id="HORNE-QUALITY_05">
+<Description language="ENGLISH">"Warlock Optics"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Short language="ENGLISH">"ranged weapon : ignores cover modifiers"</Short>
+<Applies>"Weapon"</Applies>
+<Max>"1"</Max>
+<Modifier>""</Modifier>
+<Page>40</Page>
+</Craftsmanship>
+</DATA_CRAFTMANSHIP>
+<DATA_TRAPPING>
+<Trapping id="HORNE-TRAP_PAVISE">
+<Description language="ENGLISH">"Pavise"</Description>
+<Theme>"RULES-LAB_196"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"4"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_GAS_MASK">
+<Description language="ENGLISH">"Gas Mask"</Description>
+<Theme>"RULES-LAB_191"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>39</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_LIBER_BUBONICUS">
+<Description language="ENGLISH">"Liber Bubonicus"</Description>
+<Theme>"RULES-LAB_194"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>39</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_SKALM">
+<Description language="ENGLISH">"Skalm"</Description>
+<Theme>"RULES-LAB_198"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>39</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_SKAVENBREW">
+<Description language="ENGLISH">"Skavenbrew"</Description>
+<Theme>"RULES-LAB_197"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>40</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_WARP_SCROLL">
+<Description language="ENGLISH">"Warp Scroll"</Description>
+<Theme>"RULES-LAB_194"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>39</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_WARP_ENERGY_CONDENSER">
+<Description language="ENGLISH">"Warp Energy Condenser"</Description>
+<Theme>"RULES-LAB_199"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>40</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_WARP_POWER_ACCUMULATOR">
+<Description language="ENGLISH">"Warp-Power Accumulator"</Description>
+<Theme>"RULES-LAB_199"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>40</Page>
+</Trapping>
+<Trapping id="HORNE-TRAP_WARPSTONE_TOKENS">
+<Description language="ENGLISH">"Warpstone Tokens"</Description>
+<Theme>"RULES-LAB_205"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Encumbrance>"0"</Encumbrance>
+<Page>40</Page>
+</Trapping>
+</DATA_TRAPPING>
+<DATA_CAREER_SPECIE>
+  <Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="HORNE-WORK_IRONBREAKER">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+</DATA_BOOK>

@@ -1,0 +1,1382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NDM"</CODE_BOOK>
+<BOOK>"BOOK NIGHTS DARK MASTERS"</BOOK>
+<BOOKNAME>"NIGHTS DARK MASTERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DATA_TALENT>
+<Talent id="NDM-T_AETHYRIC_CIPHER">
+<Description language="ENGLISH">"Aethyric Cipher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Talent>
+<Talent id="NDM-T_FOCUSSED_STRIKE">
+<Description language="ENGLISH">"Focussed Strike"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"94"</Page>
+</Talent>
+<Talent id="NDM-T_BAT_FORM">
+<Description language="ENGLISH">"Bat Form"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Talent>
+<Talent id="NDM-T_ENHANCED_SENSES">
+<Description language="ENGLISH">"Enhanced Senses"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Talent>
+<Talent id="NDM-T_BLADEMASTER_NDM">
+<Description language="ENGLISH">"Blademaster"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Talent>
+<Talent id="NDM-T_BLOOD_BURST">
+<Description language="ENGLISH">"Blood Burst"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_BLOOD_DRAIN">
+<Description language="ENGLISH">"Blood Drain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_BLOOD_SATED">
+<Description language="ENGLISH">"Blood-Sated"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_CALL_FORTH_THUNDER">
+<Description language="ENGLISH">"Call Forth Thunder"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_CARRIER">
+<Description language="ENGLISH">"Carrier"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_CORRUPTED_INNOCENCE">
+<Description language="ENGLISH">"Corrupted Innocence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_CURSE_OF_THE_REVENANT">
+<Description language="ENGLISH">"Curse of the Revenant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_DARK_MAJESTY">
+<Description language="ENGLISH">"Dark Majesty"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"105"</Page>
+</Talent>
+<Talent id="NDM-T_DEATHSIGHT">
+<Description language="ENGLISH">"Deathsight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_DEFY_THE_DAWN">
+<Description language="ENGLISH">"Defy the Dawn"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_DOMINATION">
+<Description language="ENGLISH">"Domination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_ETHEREAL_MIST">
+<Description language="ENGLISH">"Ethereal Mist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_FAMILIAR_FORM">
+<Description language="ENGLISH">"Familiar Form"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_FURIOUS_CHARGE">
+<Description language="ENGLISH">"Furious Charge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_HOST">
+<Description language="ENGLISH">"Host"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_IRON_SINEWS">
+<Description language="ENGLISH">"Iron Sinews"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_MALFORMED">
+<Description language="ENGLISH">"Malformed"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"106"</Page>
+</Talent>
+<Talent id="NDM-T_MASTERY_OVER_FLESH">
+<Description language="ENGLISH">"Mastery Over Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_MONSTROUS_MASS">
+<Description language="ENGLISH">"Monstrous Mass"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_NATURAL_NECROMANCER">
+<Description language="ENGLISH">"Natural Necromancer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_NOBLE_BLOOD">
+<Description language="ENGLISH">"Noble Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_NEHEKHARAN_SCROLLS">
+<Description language="ENGLISH">"Nehekharan Scrolls"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_PASS_FOR_HUMAN">
+<Description language="ENGLISH">"Pass for Human"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_PERSISTENT_IMAGE">
+<Description language="ENGLISH">"Persistent Image"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_PIERCING_STRIKE">
+<Description language="ENGLISH">"Piercing Strike"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_PSYCHIC_DRAIN">
+<Description language="ENGLISH">"Psychic Drain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_QUICKBLOOD">
+<Description language="ENGLISH">"Quickblood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_RAVENOUS">
+<Description language="ENGLISH">"Ravenous"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_SCENT_BLOOD">
+<Description language="ENGLISH">"Scent Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_SILVERED_BLOOD">
+<Description language="ENGLISH">"Silvered Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"107"</Page>
+</Talent>
+<Talent id="NDM-T_STENCH">
+<Description language="ENGLISH">"Stench"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"108"</Page>
+</Talent>
+<Talent id="NDM-T_SUMMON_ANCIENTS">
+<Description language="ENGLISH">"Summon Ancients"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"108"</Page>
+</Talent>
+<Talent id="NDM-T_SUMMON_GHOULS">
+<Description language="ENGLISH">"Summon Ghouls"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"108"</Page>
+</Talent>
+<Talent id="NDM-T_SUMMON_VERMIN">
+<Description language="ENGLISH">"Summon Vermin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"108"</Page>
+</Talent>
+<Talent id="NDM-T_SUMMON_WOLVES">
+<Description language="ENGLISH">"Summon Wolves"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"108"</Page>
+</Talent>
+<Talent id="NDM-T_SWARM_FORM">
+<Description language="ENGLISH">"Swarm Form"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_TERRIBLE_BLOWS">
+<Description language="ENGLISH">"Terrible Blows"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_TRANSFIXING_GAZE">
+<Description language="ENGLISH">"Transfixing Gaze"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_UNHALLOWED_SOUL">
+<Description language="ENGLISH">"Unhallowed Soul"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_UNHOLY_REGENERATION">
+<Description language="ENGLISH">"Unholy Regeneration"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_VAMPIRES_CURSE">
+<Description language="ENGLISH">"Vampires’ Curse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_WALKING_DEATH">
+<Description language="ENGLISH">"Walking Death"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_WATERWALKER">
+<Description language="ENGLISH">"Waterwalker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_WELLSPRING_OF_DHAR">
+<Description language="ENGLISH">"Wellspring of Dhar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"109"</Page>
+</Talent>
+<Talent id="NDM-T_WINGS">
+<Description language="ENGLISH">"Wings"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"110"</Page>
+</Talent>
+<Talent id="NDM-T_WOLF_FORM">
+<Description language="ENGLISH">"Wolf Form"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"110"</Page>
+</Talent>
+<Talent id="NDM-T_ETHEREAL">
+<Description language="ENGLISH">"Ethereal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"137"</Page>
+</Talent>
+<Talent id="NDM-T_MINDLESS">
+<Description language="ENGLISH">"Mindless"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"137"</Page>
+</Talent>
+<Talent id="NDM-T_NOT_ALL_THERE">
+<Description language="ENGLISH">"Not All There"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"137"</Page>
+</Talent>
+<Talent id="NDM-T_SCALES">
+<Description language="ENGLISH">"Scales"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"137"</Page>
+</Talent>
+<Talent id="NDM-T_UNSTOPPABLE_BLOWS">
+<Description language="ENGLISH">"Unstoppable Blows"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"137"</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_CAREER>
+<Career id="NDM-CARE_AGENT_OF_THE_SHROUD">
+<Description language="ENGLISH">"Agent of the Shroud"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +15%, BS +10%, S +10%, T +10%, Ag +20%, Int +20%, WP +30%, Fel +10%"</MainProfile>
+<SecondaryProfile>"A +1, W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"15"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Necromancy, Theology, plus any one), Charm, Common Knowledge (The Empire, Tilea), Concealment, Disguise, Follow Trail, Gossip, Heal, Intimidate, Perception, Read/Write, Search, Silent Move, Shadowing, Speak Language (any two)"</Skills>
+<Talents>"Coolheaded or Stout-Hearted, Keen Senses or Sixth Sense, Savvy or Suave, Schemer"</Talents>
+<Trappings>"Medium Armour (Leather Jack, Mail Shirt), Best Hand Weapon, 4 Stakes, a braided rope of Garlic, Religious Symbol"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JACK">"1"</Item>
+<Item name="RULES-ARMO_V2_CHAIN_MAIL_SHIRT">"1"</Item>
+<Item name="Best Hand Weapon">"1"</Item>
+<Item name="Stakes" quantite="4">"1"</Item>
+<Item name="A braided rope of Garlic">"1"</Item>
+<Item name="Religious Symbol">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY/RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY/RULES-COMP_ACADEMIC_KNOWLEDGE_PLUS_ANY_ONE">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_THE_EMPIRE/RULES-COMP_COMMON_KNOWLEDGE_TILEA">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED/RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_KEEN_SENSES/RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="RULES-T_SAVVY/RULES-T_SUAVE">"1"</Talent>
+<Talent name="RULES-T_SCHEMER">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 96"</Source>
+</Career>
+<Career id="NDM-CARE_BLACK_GUARD">
+<Description language="ENGLISH">"Black Guard"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +25%, BS +15%, S +10%, T +15%, Ag +15%, Int +5%, WP +20%"</MainProfile>
+<SecondaryProfile>"A +1, W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"25"</Advance>
+<Advance name="RULES-ATTR_BS">"15"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"15"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"5"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Necromancy, Theology), Dodge Blow, Intimidate, Perception, Ride, Secret Language (Battle Tongue), Speak Language (any two)"</Skills>
+<Talents>"Menacing, Mighty Shot or Strike Mighty Blow, Sharpshooter or Sure Shot, Specialist Weapon Group (Cavalry, Crossbow or Longbow, Two-handed), Stout-Hearted"</Talents>
+<Trappings>"Armour (Heavy): Full Plate (Head 5, Arms 5, Body 5, Legs 5) Weapons: Crossbow or Longbow, Lance Blessed Water, Destrier with Saddle and Harness, Medallion of the Raven"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_PLATE_FULL_PLATE_ARMOUR">"1"</Item>
+<Item name="RULES-PROJ_V2_CROSSBOW/RULES-PROJ_V2_LONGBOW">"1"</Item>
+<Item name="RULES-COMB_V2_LANCE">"1"</Item>
+<Item name="Blessed Water">"1"</Item>
+<Item name="Destrier with Saddle and Harness">"1"</Item>
+<Item name="Medallion of the Raven">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY/RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_MENACING">"1"</Talent>
+<Talent name="RULES-T_MIGHTY_SHOT/RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_SHARPSHOOTER/RULES-T_SURE_SHOT">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__CAVALRY/RULES-T_SPECIALIST_WEAPON_GROUP__CROSSBOW/RULES-T_SPECIALIST_WEAPON_GROUP__LONGBOW/RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 96"</Source>
+</Career>
+<Career id="NDM-CARE_EMBALMER">
+<Description language="ENGLISH">"Embalmer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"S +5%, T +5%, Int +15%, WP +10%, Fel +5%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"5"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Necromancy, Science), Evaluate, Haggle, Heal, Perception, Read/Write, Sleight of Hand, Speak Language (Classical), Trade (Apothecary)"</Skills>
+<Talents>"Dealmaker or Streetwise, Resistance to Disease, Surgery"</Talents>
+<Trappings>"Abacus, Ether-Soaked Apron, Spare Hand, Trade Tools (Barber-Surgeon), Writing Kit"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Abacus">"1"</Item>
+<Item name="Ether-Soaked Apron">"1"</Item>
+<Item name="Spare Hand">"1"</Item>
+<Item name="Trade Tools (Barber-Surgeon)">"1"</Item>
+<Item name="Writing Kit">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY/RULES-COMP_ACADEMIC_KNOWLEDGE_SCIENCE">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_CLASSICAL">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_APOTHECARY">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_DEALMAKER/RULES-T_STREETWISE">"1"</Talent>
+<Talent name="RULES-T_RESISTANCE_TO_DISEASE">"1"</Talent>
+<Talent name="RULES-T_SURGERY">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 97"</Source>
+</Career>
+<Career id="NDM-CARE_GRAVE_WARDEN">
+<Description language="ENGLISH">"Grave Warden"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, BS +5%, S +10%, T +10%, WP +10%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Theology), Common Knowledge (the Empire), Dodge Blow, Drive, Evaluate, Perception, Outdoor Survival, Search"</Skills>
+<Talents>"Resistance to Disease, Stout-Hearted or Very Strong"</Talents>
+<Trappings>"Shovel, Stench, Wheelbarrow"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Shovel">"1"</Item>
+<Item name="Stench">"1"</Item>
+<Item name="Wheelbarrow">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_THE_EMPIRE">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_DRIVE">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_RESISTANCE_TO_DISEASE">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED/RULES-T_VERY_STRONG">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 98"</Source>
+</Career>
+<Career id="NDM-CARE_KILLER_OF_THE_DEAD">
+<Description language="ENGLISH">"Killer of the Dead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +35%, BS +35%, S +15%, T +20%, Ag +20%, Int +15%, WP +30%, Fel +5%"</MainProfile>
+<SecondaryProfile>"A +2, W +6"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"35"</Advance>
+<Advance name="RULES-ATTR_BS">"35"</Advance>
+<Advance name="RULES-ATTR_S">"15"</Advance>
+<Advance name="RULES-ATTR_T">"20"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"5"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Necromancy), Concealment, Follow Trail, Intimidate, Outdoor Survival, Shadowing, Silent Move, Torture"</Skills>
+<Talents>"Alley Cat or Rover, Fearless, Focussed Strike, Frenzy, Lightning Reflexes, Menacing, Mighty Shot or Rapid Reload, Sixth Sense, Specialist Weapon Group (Throwing or Crossbow), Specialist Weapon Group (Two-handed), Stout-hearted, Strike Mighty Blow, Strike to Injure, Unsettling, Very Resilient or Very Strong"</Talents>
+<Trappings>"Blessed Water, 6 Stakes, Silvered Weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Blessed Water">"1"</Item>
+<Item name="Stakes" quantite="6">"1"</Item>
+<Item name="Silvered Weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_TORTURE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ALLEY_CAT/RULES-T_ROVER">"1"</Talent>
+<Talent name="RULES-T_FEARLESS">"1"</Talent>
+<Talent name="NDM-T_FOCUSSED_STRIKE">"1"</Talent>
+<Talent name="RULES-T_FRENZY">"1"</Talent>
+<Talent name="RULES-T_LIGHTNING_REFLEXES">"1"</Talent>
+<Talent name="RULES-T_MENACING">"1"</Talent>
+<Talent name="RULES-T_MIGHTY_SHOT/RULES-T_RAPID_RELOAD">"1"</Talent>
+<Talent name="RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__THROWING/RULES-T_SPECIALIST_WEAPON_GROUP__CROSSBOW">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_UNSETTLING">"1"</Talent>
+<Talent name="RULES-T_VERY_RESILIENT/RULES-T_VERY_STRONG">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 98"</Source>
+</Career>
+<Career id="NDM-CARE_KNIGHT_OF_THE_RAVEN">
+<Description language="ENGLISH">"Knight of the Raven"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +35%, BS +15%, S +20%, T +20%, Ag +20%, Int +15%, WP +30%, Fel +10%"</MainProfile>
+<SecondaryProfile>"A +2, W +8"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"35"</Advance>
+<Advance name="RULES-ATTR_BS">"15"</Advance>
+<Advance name="RULES-ATTR_S">"20"</Advance>
+<Advance name="RULES-ATTR_T">"20"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (History, Necromancy, Strategy/Tactics, Theology), Animal Training, Common Knowledge (any), Dodge Blow, Follow Trail, Perception, Read/Write, Ride, Secret Language (Battle Tongue), Speak Language (Breton or Kislevian)"</Skills>
+<Talents>"Cool-headed or Sixth Sense, Focussed Strike or Sharpshooter, Lightning Parry, Marksman, Master Gunner or Quick Draw, Rapid Reload, Seasoned Traveller, Specialist Weapon Group (Crossbow or Longbow, Parrying or Two-handed), Stout-hearted, Strike to Injure, Strong-minded"</Talents>
+<Trappings>"Armour (Heavy): Full Plate (Head 5, Arms 5, Body 5, Legs 5) Weapons: Lance, Longbow or Crossbow or Two Pistols, Shield or Sword-Breaker or Greatweapon, 1 Silvered or Blessed Weapon, 4 Hawthorn Stakes, Blessed Water, Symbol of the Raven"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_PLATE_FULL_PLATE_ARMOUR">"1"</Item>
+<Item name="RULES-COMB_V2_LANCE">"1"</Item>
+<Item name="RULES-PROJ_V2_LONGBOW/RULES-PROJ_V2_CROSSBOW/RULES-PROJ_V2_PISTOL" quantite="1/1/2">"1"</Item>
+<Item name="RULES-COMB_V2_SHIELD/RULES-COMB_V2_SWORD_BREAKER/Greatweapon">"1"</Item>
+<Item name="Silvered/Blessed Weapon">"1"</Item>
+<Item name="Hawthorn Stakes" quantite="4">"1"</Item>
+<Item name="Blessed Water">"1"</Item>
+<Item name="Symbol of the Raven">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_HISTORY/RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY/RULES-COMP_ACADEMIC_KNOWLEDGE_STRATEGY/RULES-COMP_ACADEMIC_KNOWLEDGE_TACTICS/RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_BATTLE_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_BRETON/RULES-COMP_SPEAK_LANGUAGE_KISLEVIAN">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED/RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="NDM-T_FOCUSSED_STRIKE/RULES-T_SHARPSHOOTER">"1"</Talent>
+<Talent name="RULES-T_LIGHTNING_PARRY">"1"</Talent>
+<Talent name="RULES-T_MARKSMAN">"1"</Talent>
+<Talent name="RULES-T_MASTER_GUNNER/RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_RAPID_RELOAD">"1"</Talent>
+<Talent name="RULES-T_SEASONED_TRAVELLER">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__CROSSBOW/RULES-T_SPECIALIST_WEAPON_GROUP__LONGBOW/RULES-T_SPECIALIST_WEAPON_GROUP__PARRYING/RULES-T_SPECIALIST_WEAPON_GROUP__TWO_HANDED">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_STRONG_MINDED">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 99"</Source>
+</Career>
+<Career id="NDM-CARE_MASTER_VIGILANT">
+<Description language="ENGLISH">"Master Vigilant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +15%, BS +10%, S +5%, T +10%, Ag +20%, Int +25%, WP +30%, Fel +15%"</MainProfile>
+<SecondaryProfile>"W +5, Mag +3"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"15"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"25"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_Mag">"3"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Daemonology, Magic, Necromancy), Channelling, Common Knowledge (the Empire and any one), Gossip, Intimidate, Magical Sense, Perception, Read/Write, Ride, Search, Speak Arcane Language (Daemonic, Magick), Speak Language (any two), Torture"</Skills>
+<Talents>"Fast Hands, Lesser Magic (any four), Menacing, Mighty Missile, Schemer, Stout-Hearted, Strong-minded"</Talents>
+<Trappings>"Trade Tools (Apothecary), two Magic Items, Silvered or Magical Blade"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Trade Tools (Apothecary)">"1"</Item>
+<Item name="Magic Items" quantite="2">"1"</Item>
+<Item name="Silvered/Magical Blade">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_DAEMONOLOGY/RULES-COMP_ACADEMIC_KNOWLEDGE_MAGIC/RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY">"1"</Skill>
+<Skill name="RULES-COMP_CHANNELLING">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_THE_EMPIRE_AND_ANY_ONE">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_DAEMONIC/RULES-COMP_SPEAK_ARCANE_LANGUAGE_MAGICK">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_TORTURE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_FAST_HANDS">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_MENACING">"1"</Talent>
+<Talent name="RULES-T_MIGHTY_MISSILE">"1"</Talent>
+<Talent name="RULES-T_SCHEMER">"1"</Talent>
+<Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+<Talent name="RULES-T_STRONG_MINDED">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 99"</Source>
+</Career>
+<Career id="NDM-CARE_STRIGANY_MYSTIC">
+<Description language="ENGLISH">"Strigany Mystic"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, BS +5%, Ag +5%, Int +5%, WP +10%, Fel +10%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"5"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Necromancy), Charm, Drive or Ride, Evaluate, Gossip, Haggle, Hypnotism or Trade (Apothecary), Performer (any), Secret Signs (Astrologer or Ranger), Sleight of Hand, Speak Language (Strigany)"</Skills>
+<Talents>"Sixth Sense, Rover or Seasoned Traveller"</Talents>
+<Trappings>"Deck of Cards, Eldritch Jewellery"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Deck of Cards">"1"</Item>
+<Item name="Eldritch Jewellery">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_NECROMANCY">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_DRIVE/RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_HYPNOTISM/RULES-COMP_TRADE_APOTHECARY">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_*">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS_ASTROLOGER/RULES-COMP_SECRET_SIGNS_RANGER">"1"</Skill>
+<Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_STRIGANY">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="RULES-T_ROVER/RULES-T_SEASONED_TRAVELLER">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 100"</Source>
+</Career>
+<Career id="NDM-CARE_THRALL">
+<Description language="ENGLISH">"Thrall"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, S +20%, T +15%, Ag +20%, Int +10%, WP +10%, Fel +10%"</MainProfile>
+<SecondaryProfile>"W +5"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"20"</Advance>
+<Advance name="RULES-ATTR_T">"15"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+</Advances>
+<Skills>"Command, Common Knowledge (any two), Dodge Blow, Magical Sense, Perception, Search, Speak Language (any two), Torture"</Skills>
+<Talents>""</Talents>
+<Trappings>"None"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="None">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COMMAND">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_TORTURE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 110"</Source>
+</Career>
+<Career id="NDM-CARE_VAMPIRE_COUNT">
+<Description language="ENGLISH">"Vampire Count"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +20%, BS +10%, S +25%, T +20%, Ag +20%, Int +15%, WP +20%, Fel +15%"</MainProfile>
+<SecondaryProfile>"A +2, W +7, Mag +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"25"</Advance>
+<Advance name="RULES-ATTR_T">"20"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_Mag">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (any two), Common Knowledge (any one), Charm, Command, Concealment, Dodge Blow, Evaluate, Follow Trail or Shadowing, Gossip, Heal, Intimidate, Perception, Read/Write, Ride, Scale Sheer Surface, Search, Secret Language (any), Silent Move, Speak Language (any three), Torture"</Skills>
+<Talents>"Aethyric Attunement or Sixth Sense, Dark Lore (any) or Strike Mighty Blow, Dark Magic, Menacing, Petty Magic (Arcane) or Specialist Weapon Group (any), Public Speaking, Quick Draw or Swashbuckler, Schemer, Seasoned Traveller or Tunnel Rat"</Talents>
+<Trappings>"Evil Laugh, 1 Magical Item, 1d10 Trusted Followers, 1000 gc worth of Jewellery, Sizeable Lair (Keep, Manor House, Large Crypt, Citadel, Spire or similar), Rampant Megalomania, 1000 gc"</Trappings>
+<StartMoney>"1000CO"</StartMoney>
+<SUBCHAPTER_ITEM>
+<Item name="Evil Laugh">"1"</Item>
+<Item name="Magical Item">"1"</Item>
+<Item name="1d10 Trusted Followers">"1"</Item>
+<Item name="1000 gc worth of Jewellery">"1"</Item>
+<Item name="Sizeable Lair (Keep; Manor House; Large Crypt; Citadel; Spire or similar)">"1"</Item>
+<Item name="Rampant Megalomania">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMAND">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL/RULES-COMP_SHADOWING">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_TORTURE">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_AETHYRIC_ATTUNEMENT/RULES-T_SIXTH_SENSE">"1"</Talent>
+<Talent name="RULES-T_DARK_LORE__*/RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+<Talent name="RULES-T_DARK_MAGIC">"1"</Talent>
+<Talent name="RULES-T_MENACING">"1"</Talent>
+<Talent name="RULES-T_PETTY_MAGIC__ARCANE/RULES-T_SPECIALIST_WEAPON_GROUP__*">"1"</Talent>
+<Talent name="RULES-T_PUBLIC_SPEAKING">"1"</Talent>
+<Talent name="RULES-T_QUICK_DRAW/RULES-T_SWASHBUCKLER">"1"</Talent>
+<Talent name="RULES-T_SCHEMER">"1"</Talent>
+<Talent name="RULES-T_SEASONED_TRAVELLER/RULES-T_TUNNEL_RAT">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 111"</Source>
+</Career>
+<Career id="NDM-CARE_VAMPIRE_LORD">
+<Description language="ENGLISH">"Vampire Lord"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +35%, BS +20%, S +30%, T +30%, Ag +30%, Int +30%, WP +35%, Fel +30%"</MainProfile>
+<SecondaryProfile>"A +3, W +11, Mag +3"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"35"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"30"</Advance>
+<Advance name="RULES-ATTR_T">"30"</Advance>
+<Advance name="RULES-ATTR_Ag">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"35"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_W">"11"</Advance>
+<Advance name="RULES-ATTR_Mag">"3"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (any four), Charm, Command, Common Knowledge (any four), Concealment, Evaluate, Follow Trail, Intimidate, Navigation, Perception, Prepare Poison, Ride, Scale Sheer Surface, Search, Secret Language (any one), Secret Signs (any one), Shadowing, Silent Move, Sleight of Hand, Speak Language (any four)"</Skills>
+<Talents>"Alley Cat or Rover, Arcane Lore (any one) or Strike to Injure, Armoured Caster or Sturdy, Contortionist, Disarm, Etiquette, Fast Hands or Lightning Parry, Fearless, Lesser Magic (any four), Master Orator, Meditation or Specialist Weapon Group (any one), Resistance to Magic, Resistance to Poison, Strike to Stun, Unsettling"</Talents>
+<Trappings>"Army of Undead, Ambition beyond Possibility, Control over the Fate of Kings and Empires, 2d10 Fanatical Devotees, Enormous Lair (Palace, Castle, Labyrinth, Stronghold, Tower, etc.), 3 Magical Items, Pride beyond Hubris, Wealth beyond Avarice"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Army of Undead">"1"</Item>
+<Item name="Ambition beyond Possibility">"1"</Item>
+<Item name="Control over the Fate of Kings and Empires">"1"</Item>
+<Item name="2d10 Fanatical Devotees">"1"</Item>
+<Item name="Enormous Lair (Palace; Castle; Labyrinth; Stronghold; Tower; etc.)">"1"</Item>
+<Item name="Magical Items" quantite="3">"1"</Item>
+<Item name="Pride beyond Hubris">"1"</Item>
+<Item name="Wealth beyond Avarice">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMAND">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_NAVIGATION">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISON">"1"</Skill>
+<Skill name="RULES-COMP_RIDE">"1"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS_*">"1"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"1"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE">"1"</Skill>
+<Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ALLEY_CAT/RULES-T_ROVER">"1"</Talent>
+<Talent name="RULES-T_ARCANE_LORE__*/RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_ARMOURED_CASTING/RULES-T_STURDY">"1"</Talent>
+<Talent name="RULES-T_CONTORTIONIST">"1"</Talent>
+<Talent name="RULES-T_DISARM">"1"</Talent>
+<Talent name="RULES-T_ETIQUETTE">"1"</Talent>
+<Talent name="RULES-T_FAST_HANDS/RULES-T_LIGHTNING_PARRY">"1"</Talent>
+<Talent name="RULES-T_FEARLESS">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_MASTER_ORATOR">"1"</Talent>
+<Talent name="RULES-T_MEDITATION/RULES-T_SPECIALIST_WEAPON_GROUP__*">"1"</Talent>
+<Talent name="RULES-T_RESISTANCE_TO_MAGIC">"1"</Talent>
+<Talent name="RULES-T_RESISTANCE_TO_POISON">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_STUN">"1"</Talent>
+<Talent name="RULES-T_UNSETTLING">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"NDM 112"</Source>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_LINK_V2>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"CCOMP-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"RULES-CARE_PRIEST"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"RULES-CARE_SCHOLAR"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"RULES-CARE_SPY"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"RULES-CARE_VAMPIRE_HUNTER"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"RULES-CARE_WITCH_HUNTER"</Link>
+<Link name="RULES-CARE_BARBER_SURGEON">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_FIELDWARDEN">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_INITIATE">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_SCHOLAR">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_STUDENT">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_TOMB_ROBBER">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="RULES-CARE_VAMPIRE_HUNTER">"NDM-CARE_AGENT_OF_THE_SHROUD"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"RULES-CARE_CAPTAIN"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"RULES-CARE_CHAMPION"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"RULES-CARE_PRIEST"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"RULES-CARE_KNIGHT_OF_THE_INNER_CIRCLE"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"CCOMP-CARE_KNIGHT_OF_THE_RAVEN"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"RULES-CARE_VAMPIRE_HUNTER"</Link>
+<Link name="RULES-CARE_KNIGHT">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="RULES-CARE_PRIEST">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="RULES-CARE_SERGEANT">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="RULES-CARE_SQUIRE">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="RULES-CARE_VAMPIRE_HUNTER">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="RULES-CARE_WITCH_HUNTER">"NDM-CARE_BLACK_GUARD"</Link>
+<Link name="NDM-CARE_EMBALMER">"RULES-CARE_APPRENTICE_WIZARD"</Link>
+<Link name="NDM-CARE_EMBALMER">"RULES-CARE_BURGHER"</Link>
+<Link name="NDM-CARE_EMBALMER">"RULES-CARE_GRAVE_ROBBER"</Link>
+<Link name="NDM-CARE_EMBALMER">"RULES-CARE_PHYSICIAN"</Link>
+<Link name="NDM-CARE_EMBALMER">"RULES-CARE_SCHOLAR"</Link>
+<Link name="RULES-CARE_BARBER_SURGEON">"NDM-CARE_EMBALMER"</Link>
+<Link name="RULES-CARE_STUDENT">"NDM-CARE_EMBALMER"</Link>
+<Link name="RULES-CARE_TRADESMAN">"NDM-CARE_EMBALMER"</Link>
+<Link name="NDM-CARE_GRAVE_WARDEN">"RULES-CARE_GRAVE_ROBBER"</Link>
+<Link name="NDM-CARE_GRAVE_WARDEN">"RULES-CARE_INITIATE"</Link>
+<Link name="NDM-CARE_GRAVE_WARDEN">"RULES-CARE_MILITIAMAN"</Link>
+<Link name="NDM-CARE_GRAVE_WARDEN">"RULES-CARE_VAMPIRE_HUNTER"</Link>
+<Link name="NDM-CARE_GRAVE_WARDEN">"RULES-CARE_WATCHMAN"</Link>
+<Link name="RULES-CARE_BONE_PICKER">"NDM-CARE_GRAVE_WARDEN"</Link>
+<Link name="RULES-CARE_RAT_CATCHER">"NDM-CARE_GRAVE_WARDEN"</Link>
+<Link name="RULES-CARE_PEASANT">"NDM-CARE_GRAVE_WARDEN"</Link>
+<Link name="NDM-CARE_AGENT_OF_THE_SHROUD">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="RULES-CARE_FLAGELLANT">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="RULES-CARE_VAMPIRE_HUNTER">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="RULES-CARE_WITCH_HUNTER">"NDM-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"RULES-CARE_CAPTAIN"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"RULES-CARE_CHAMPION"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"CCOMP-CARE_KILLER_OF_THE_DEAD"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"RULES-CARE_KNIGHT_OF_THE_INNER_CIRCLE"</Link>
+<Link name="NDM-CARE_KNIGHT_OF_THE_RAVEN">"RULES-CARE_WITCH_HUNTER"</Link>
+<Link name="NDM-CARE_BLACK_GUARD">"NDM-CARE_KNIGHT_OF_THE_RAVEN"</Link>
+<Link name="RULES-CARE_KNIGHT">"NDM-CARE_KNIGHT_OF_THE_RAVEN"</Link>
+<Link name="RULES-CARE_KNIGHT_OF_THE_INNER_CIRCLE">"NDM-CARE_KNIGHT_OF_THE_RAVEN"</Link>
+<Link name="NDM-CARE_MASTER_VIGILANT">"RULES-CARE_MASTER_WIZARD"</Link>
+<Link name="NDM-CARE_MASTER_VIGILANT">"RULES-CARE_SPY"</Link>
+<Link name="NDM-CARE_MASTER_VIGILANT">"RULES-CARE_WITCH_HUNTER"</Link>
+<Link name="NDM-CARE_MASTER_VIGILANT">"RULES-CARE_WIZARD_LORD"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"CCOMP-CARE_ASTROLOGER"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_BONE_PICKER"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_CHARLATAN"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_ENTERTAINER"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_HEDGE_WIZARD"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_ROGUE"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"CCOMP-CARE_SEER"</Link>
+<Link name="NDM-CARE_STRIGANY_MYSTIC">"RULES-CARE_THIEF"</Link>
+<Link name="NDM-CARE_THRALL">"NDM-CARE_VAMPIRE_COUNT"</Link>
+<Link name="NDM-CARE_VAMPIRE_COUNT">"NDM-CARE_VAMPIRE_LORD"</Link>
+<Link name="RULES-CARE_JOURNEYMAN_WIZARD">"NDM-CARE_MASTER_VIGILANT"</Link>
+<Link name="RULES-CARE_MASTER_WIZARD">"NDM-CARE_MASTER_VIGILANT"</Link>
+</DATA_CAREER_LINK_V2>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_ACADEMIC_KNOWLEDGE_PLUS_ANY_ONE">
+<Description language="ENGLISH">"Academic Knowledge (plus any one)"</Description>
+<Generique>"RULES-COMP_ACADEMIC_KNOWLEDGE_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_COMMON_KNOWLEDGE_THE_EMPIRE_AND_ANY_ONE">
+<Description language="ENGLISH">"Common Knowledge (the Empire and any one)"</Description>
+<Generique>"RULES-COMP_COMMON_KNOWLEDGE_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_SECRET_SIGNS_ASTROLOGER">
+<Description language="ENGLISH">"Secret Signs (Astrologer)"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_SPEAK_LANGUAGE_STRIGANY">
+<Description language="ENGLISH">"Speak Language (Strigany)"</Description>
+<Generique>"RULES-COMP_SPEAK_LANGUAGE_*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_SPELL_V2>
+<SpellV2 id="NDM-SPEL_BLIGHT">
+<Description language="ENGLISH">"Blight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"27"</CastingNumber>
+<CastingTime>"2 full actions"</CastingTime>
+<Ingredient>"The roots of a carnivorous plant (+3)"</Ingredient>
+<Page>"118"</Page>
+<Duration>"Instant"</Duration>
+<Range>"1 mile"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_CONTROL_UNDEAD">
+<Description language="ENGLISH">"Control Undead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A piece of wood from a desecrated coffin (+2)"</Ingredient>
+<Page>"118"</Page>
+<Duration>"24 hours"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_FOUNTAINS_OF_BLOOD">
+<Description language="ENGLISH">"Fountains of Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"6"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A leech (+1)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"1 minute/Magic Characteristic"</Duration>
+<Range>"12 yards (6 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_GAZE_OF_NAGASH">
+<Description language="ENGLISH">"Gaze of Nagash"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Half action"</CastingTime>
+<Ingredient>"A necromancer’s eyeball plucked from its socket (+2)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"1 round/Magic Characteristic"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_HELLISH_VIGOUR">
+<Description language="ENGLISH">"Hellish Vigour"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full action"</CastingTime>
+<Ingredient>"The finger bones of a warrior (+2)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"1 minute/Magic Characteristic"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_RAISE_THE_DEAD">
+<Description language="ENGLISH">"Raise the Dead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"2 full actions"</CastingTime>
+<Ingredient>"Dust from a mummy (+3)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"Instant"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_RE_ANIMATE">
+<Description language="ENGLISH">"Re-Animate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"1 half action per corpse"</CastingTime>
+<Ingredient>"Dust from a grave (+1)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"Instant"</Duration>
+<Range>"12 yards (6 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_RIDE_THROUGH_THE_NIGHT">
+<Description language="ENGLISH">"Ride Through the Night"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Full action"</CastingTime>
+<Ingredient>"A tooth from an Araby steed (+2)"</Ingredient>
+<Page>"120"</Page>
+<Duration>"See text"</Duration>
+<Range>"12 yards (6 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_SPELL_OF_AWAKENING">
+<Description language="ENGLISH">"Spell of Awakening"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"2 full actions"</CastingTime>
+<Ingredient>"A circlet of iron quenched in Human blood (+3)"</Ingredient>
+<Page>"120"</Page>
+<Duration>"Instant"</Duration>
+<Range>"12 yards (6 yards)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_WITHERING_WAVE">
+<Description language="ENGLISH">"Withering Wave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Nagash"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full action"</CastingTime>
+<Ingredient>"Five pinches of Vampire ash (+3)"</Ingredient>
+<Page>"120"</Page>
+<Duration>"Instant"</Duration>
+<Range>"18 yards (9 squares)"</Range>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_FATHER_W_SORAN_S_ARCHITECT">
+<Description language="ENGLISH">"Father W’soran’s Architect"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"4 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"120"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"High Nehekharan"</ArcaneLanguage>
+<MagicMin>"3"</MagicMin>
+<XPCost>"300"</XPCost>
+<Conditions>"You must have the Trade (Stoneworker) Talent to perform this ritual."</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_LEGION_OF_THE_DEAD">
+<Description language="ENGLISH">"Legion of the Dead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"4 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"120"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Magick"</ArcaneLanguage>
+<MagicMin>"3"</MagicMin>
+<XPCost>"300"</XPCost>
+<Conditions>"Whilst you perform the ritual, an assistant must continuously beat the bone-drum."</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_RAIN_OF_BLOOD">
+<Description language="ENGLISH">"Rain of Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"4 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"121"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Magick"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"200"</XPCost>
+<Conditions>"The ritual must be cast on the highest ground in the area to be affected."</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_REBIRTH_IN_BLOOD">
+<Description language="ENGLISH">"Rebirth in Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"27"</CastingNumber>
+<CastingTime>"4 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"121"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"High Nehekharan"</ArcaneLanguage>
+<MagicMin>"4"</MagicMin>
+<XPCost>"300"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_SUMMONING_THE_SHIP_OF_THE_DAMNED">
+<Description language="ENGLISH">"Summoning the Ship of the Damned"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"4 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"122"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Magick"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"200"</XPCost>
+<Conditions>"You must have the Dark Lore (Necromancy) Talent to perform this ritual."</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="NDM-SPEL_SHADOWBLOOD">
+<Description language="ENGLISH">"Shadowblood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lesser Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full action"</CastingTime>
+<Ingredient>"The blood of a Vampire (+2)"</Ingredient>
+<Page>"119"</Page>
+<Duration>"Instant"</Duration>
+<Range>"12 yards (6 squares)"</Range>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_EQUIPMENT_V2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_ALGRUND_S_ORRERY">
+<Description language="ENGLISH">"Algrund’s Orrery"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"A clockwork model of the nearby planets, as well as both moons and their orbits."</Note>
+<Page>"122"</Page>
+<AcademicKnowledge>"Astronomy"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_ASP_BOW">
+<Description language="ENGLISH">"Asp Bow"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"122"</Page>
+<AcademicKnowledge>"Magic"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_BLOOD_CHALICE">
+<Description language="ENGLISH">"Blood Chalice"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"122"</Page>
+<AcademicKnowledge>"Magic"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_CARSTEIN_RING">
+<Description language="ENGLISH">"Carstein Ring"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"This is the fabled ring of Vlad von Carstein himself."</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"History"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_THE_DAGGER_OF_JET">
+<Description language="ENGLISH">"The Dagger of Jet"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"This is a long dagger. Both its handle and blade are as black as pitch."</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"Magic"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_LADY_ZMADA_S_PORTRAIT">
+<Description language="ENGLISH">"Lady Zmada’s Portrait"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"A painting of a beautiful lady with an enigmatic expression."</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"The Arts"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_NECROTIC_POWDER">
+<Description language="ENGLISH">"Necrotic Powder"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"A grey powder carried in an alchemically treated pouch."</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"Necromancy"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_VAMPIRE_S_BANE">
+<Description language="ENGLISH">"Vampire’s Bane"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>"This is a silver greatsword with a skull device on the pommel."</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"Theology"</AcademicKnowledge>
+<Powers>"The bearer’s Strength Bonus is doubled when using Vampire’s Bane against Vampires."</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_MAGIC_ITEMS_THE_WAILING_BLADE">
+<Description language="ENGLISH">"The Wailing Blade"</Description>
+<Category>"RULES-EQCAT2_MAGIC_ITEMS"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"123"</Page>
+<AcademicKnowledge>"Necromancy"</AcademicKnowledge>
+<Powers>""</Powers>
+<History>""</History>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_TABLE_7_8">
+<Description language="ENGLISH">"Table 7–8: Random Undead Attributes"</Description>
+<Category>"RULES-EQCAT2_TABLES"</Category>
+<Note>""</Note>
+<Page>"126"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_TABLE_7_9">
+<Description language="ENGLISH">"Table 7–9: Spell Roll Modifiers for Greater Necromancy"</Description>
+<Category>"RULES-EQCAT2_TABLES"</Category>
+<Note>""</Note>
+<Page>"128"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_TABLE_7_4">
+<Description language="ENGLISH">"Table 7–4: Blood Gifts"</Description>
+<Category>"RULES-EQCAT2_TABLES"</Category>
+<Note>""</Note>
+<Page>"105"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_TABLE_7_5">
+<Description language="ENGLISH">"Table 7–5: Summoned Creatures"</Description>
+<Category>"RULES-EQCAT2_TABLES"</Category>
+<Note>""</Note>
+<Page>"108"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_DOOM_WOLF">
+<Description language="ENGLISH">"Doom Wolf"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"40;0;46;40;36;12;40;0;2;12;4;4;9;0;0;0"</Profile>
+<Skills>"Concealment, Follow Trail, Perception +20%, Swim"</Skills>
+<Talents>"Frightening, Keen Senses, Leader of the Pack, Natural Weapons (Claws, Teeth), Undead"</Talents>
+<Note>""</Note>
+<Page>"138"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_GRAVE_GRASS">
+<Description language="ENGLISH">"Grave Grass"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"30;0;42;34;1;–;–;–;4;24;4;3;0;0;0;0"</Profile>
+<Skills>"None"</Skills>
+<Talents>"Immobile, Mindless, Natural Weapons, Roots, Spring Attack"</Talents>
+<Note>""</Note>
+<Page>"138"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_SCUTTLING_HAND">
+<Description language="ENGLISH">"Scuttling Hand"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"33;25;15;12;50;–;–;–;1;3;1;1;3;0;0;0"</Profile>
+<Skills>"Concealment +10%, Dodge Blow +10%, Scale Sheer Surface, Silent Move +20%"</Skills>
+<Talents>"Street Fighting, Mindless, Not all There, Undead"</Talents>
+<Note>""</Note>
+<Page>"139"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_SHINER">
+<Description language="ENGLISH">"Shiner"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"35;0;22;14;25;–;–;–;1;16;2;1;1;0;0;0"</Profile>
+<Skills>"Concealment +20%"</Skills>
+<Talents>"Acid Attack, Engulfing Attack, Mindless, Ooze"</Talents>
+<Note>""</Note>
+<Page>"139"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_UNHOLY_BLADES">
+<Description language="ENGLISH">"Unholy Blades"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"56;0;42;60;33;5;46;8;2;10;4;6;0;0;0;0"</Profile>
+<Skills>"Perception +10%"</Skills>
+<Talents>"Disarm, Lightning Parry, Strike to Injure, Dominate, Not all There, Wight Blade"</Talents>
+<Note>""</Note>
+<Page>"139"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_WICKER_MAN">
+<Description language="ENGLISH">"Wicker Man"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"48;15;44;52;75;–;–;–;2;15;4;5;5;0;0;0"</Profile>
+<Skills>"None Traits: Frightening, Mindless, Natural Weapons (Makeshift Claws), Sorcerous Construct"</Skills>
+<Talents>"None"</Talents>
+<Note>""</Note>
+<Page>"140"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_WINGED_NIGHTMARE">
+<Description language="ENGLISH">"Winged Nightmare"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"56;0;64;52;44;–;–;–;3;46;6;5;6 (9);0;0;0"</Profile>
+<Skills>"None"</Skills>
+<Talents>"Flier, Impaling Tusks, Mindless, Natural Weapons (Beak, Claws, Horns, Tusks), Night Vision, Scales (2), Terrifying, Undead"</Talents>
+<Note>""</Note>
+<Page>"140"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_WRAITHWISP">
+<Description language="ENGLISH">"Wraithwisp"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"22;0;20;20;22;16;29;0;1;5;2;2;4;0;0;0"</Profile>
+<Skills>"Concealment +20%"</Skills>
+<Talents>"Chilling Attack, Ethereal, Natural Weapons, Night Vision, Semi-Solid, Undead"</Talents>
+<Note>""</Note>
+<Page>"141"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_ZOMBIE_DRAGON">
+<Description language="ENGLISH">"Zombie Dragon"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"52;0;67;62;25;–;–;–;6;54;6;6;6 (8);0;0;0"</Profile>
+<Skills>"None"</Skills>
+<Talents>"Excellent Vision, Strike Mighty Blow, Strike to Injure, Cloud of Flies, Flier, Mindless, Natural Weapons (Claws, Fangs, Horns, Wings, Tail), Night Vision, Pestilential Breath, Rending Attacks, Scales (5), Terrifying, Undead, Unstoppable Blows"</Talents>
+<Note>""</Note>
+<Page>"141"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_BATSPITE">
+<Description language="ENGLISH">"Batspite"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"48;0;19;10;46;–;–;–;1;6;1;1;2 (8);0;0;0"</Profile>
+<Skills>"Concealment +10%, Dodge Blow"</Skills>
+<Talents>"Flier, Natural Weapons, Night Vision, Undead"</Talents>
+<SpecialRules>""</SpecialRules>
+<Note>""</Note>
+<Page>"63"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_SPIDERSPITE">
+<Description language="ENGLISH">"Spiderspite"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"48;0;20;10;46;–;–;–;1;6;2;1;6;0;0;0"</Profile>
+<Skills>"Concealment +10%, Silent Move +10%"</Skills>
+<Talents>"Natural Weapons, Night Vision, Undead"</Talents>
+<SpecialRules>""</SpecialRules>
+<Note>""</Note>
+<Page>"63"</Page>
+</EquipmentV2>
+<EquipmentV2 id="NDM-EQUI_CREATURES_SPIDER_OGRE">
+<Description language="ENGLISH">"Spider-Ogre"</Description>
+<Category>"RULES-EQCAT2_CREATURES"</Category>
+<Profile>"36;21;46;45;55;22;35;20;3;25;4;4;6;0;0;0"</Profile>
+<Skills>"Common Knowledge (Ogres), Concealment +10%, Consume Alcohol, Gamble, Perception +10%, Search, Silent Move +10%, Speak Language (Reikspiel)"</Skills>
+<Talents>"Disarm, Specialist Weapon Group (Two-handed), Street Fighting, Strike Mighty Blow, Fearless, Keen Senses, Natural Weapons, Night Vision, Poisonous Bite, Terrifying, Undead, Wall Climbing"</Talents>
+<Note>""</Note>
+<Page>"129"</Page>
+</EquipmentV2>
+</DATA_EQUIPMENT_V2>
+</DATA_BOOK>

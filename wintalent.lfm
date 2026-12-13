@@ -1,0 +1,368 @@
+object WintTalent: TWintTalent
+  Left = 77
+  Height = 849
+  Top = 310
+  Width = 1525
+  Anchors = [akTop, akRight]
+  Caption = 'Talent'
+  ClientHeight = 849
+  ClientWidth = 1525
+  Color = clBlack
+  DesignTimePPI = 120
+  LCLVersion = '4.8.0.0'
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnResize = FormResize
+  OnKeyPress = FormKeyPress
+  object ButtonFiltre: TBCButtonContour
+    Left = 12
+    Height = 64
+    Top = 112
+    Width = 420
+    StateClicked.Background.Gradient1.StartColor = 8404992
+    StateClicked.Background.Gradient1.EndColor = 4194304
+    StateClicked.Background.Gradient1.GradientType = gtRadial
+    StateClicked.Background.Gradient1.Point1XPercent = 50
+    StateClicked.Background.Gradient1.Point1YPercent = 100
+    StateClicked.Background.Gradient1.Point2XPercent = 0
+    StateClicked.Background.Gradient1.Point2YPercent = 0
+    StateClicked.Background.Gradient2.StartColor = clWhite
+    StateClicked.Background.Gradient2.EndColor = clBlack
+    StateClicked.Background.Gradient2.GradientType = gtLinear
+    StateClicked.Background.Gradient2.Point1XPercent = 0
+    StateClicked.Background.Gradient2.Point1YPercent = 0
+    StateClicked.Background.Gradient2.Point2XPercent = 0
+    StateClicked.Background.Gradient2.Point2YPercent = 100
+    StateClicked.Background.Gradient1EndPercent = 100
+    StateClicked.Background.Style = bbsGradient
+    StateClicked.Border.Style = bboNone
+    StateClicked.FontEx.Color = 16770790
+    StateClicked.FontEx.FontQuality = fqSystemClearType
+    StateClicked.FontEx.Shadow = True
+    StateClicked.FontEx.ShadowRadius = 2
+    StateClicked.FontEx.ShadowOffsetX = 1
+    StateClicked.FontEx.ShadowOffsetY = 1
+    StateClicked.FontEx.Style = [fsBold]
+    StateHover.Background.Gradient1.StartColor = 16744448
+    StateHover.Background.Gradient1.EndColor = 8404992
+    StateHover.Background.Gradient1.GradientType = gtRadial
+    StateHover.Background.Gradient1.Point1XPercent = 50
+    StateHover.Background.Gradient1.Point1YPercent = 100
+    StateHover.Background.Gradient1.Point2XPercent = 0
+    StateHover.Background.Gradient1.Point2YPercent = 0
+    StateHover.Background.Gradient2.StartColor = clWhite
+    StateHover.Background.Gradient2.EndColor = clBlack
+    StateHover.Background.Gradient2.GradientType = gtLinear
+    StateHover.Background.Gradient2.Point1XPercent = 0
+    StateHover.Background.Gradient2.Point1YPercent = 0
+    StateHover.Background.Gradient2.Point2XPercent = 0
+    StateHover.Background.Gradient2.Point2YPercent = 100
+    StateHover.Background.Gradient1EndPercent = 100
+    StateHover.Background.Style = bbsGradient
+    StateHover.Border.Style = bboNone
+    StateHover.FontEx.Color = clWhite
+    StateHover.FontEx.FontQuality = fqSystemClearType
+    StateHover.FontEx.Shadow = True
+    StateHover.FontEx.ShadowRadius = 2
+    StateHover.FontEx.ShadowOffsetX = 1
+    StateHover.FontEx.ShadowOffsetY = 1
+    StateHover.FontEx.Style = [fsBold]
+    StateNormal.Background.Gradient1.StartColor = 4194304
+    StateNormal.Background.Gradient1.EndColor = 8405056
+    StateNormal.Background.Gradient1.GradientType = gtLinear
+    StateNormal.Background.Gradient1.Point1XPercent = 0
+    StateNormal.Background.Gradient1.Point1YPercent = 0
+    StateNormal.Background.Gradient1.Point2XPercent = 0
+    StateNormal.Background.Gradient1.Point2YPercent = 100
+    StateNormal.Background.Gradient2.StartColor = 8405056
+    StateNormal.Background.Gradient2.EndColor = 4194304
+    StateNormal.Background.Gradient2.GradientType = gtRadial
+    StateNormal.Background.Gradient2.Point1XPercent = 50
+    StateNormal.Background.Gradient2.Point1YPercent = 100
+    StateNormal.Background.Gradient2.Point2XPercent = 0
+    StateNormal.Background.Gradient2.Point2YPercent = 0
+    StateNormal.Background.Gradient1EndPercent = 60
+    StateNormal.Background.Style = bbsGradient
+    StateNormal.Border.Style = bboNone
+    StateNormal.FontEx.Color = 16770790
+    StateNormal.FontEx.FontQuality = fqSystemClearType
+    StateNormal.FontEx.Shadow = True
+    StateNormal.FontEx.ShadowRadius = 2
+    StateNormal.FontEx.ShadowOffsetX = 1
+    StateNormal.FontEx.ShadowOffsetY = 1
+    StateNormal.FontEx.Style = [fsBold]
+    Caption = 'Filtre'
+    Color = clNone
+    DropDownWidth = 16
+    DropDownArrowSize = 8
+    GlobalOpacity = 255
+    OnClick = ButtonFiltreClick
+    ParentColor = False
+    Rounding.RoundX = 12
+    Rounding.RoundY = 12
+    RoundingDropDown.RoundX = 1
+    RoundingDropDown.RoundY = 1
+    TextApplyGlobalOpacity = False
+    MemoryUsage = bmuHigh
+  end
+  object TabTalent: TStringGrid
+    Left = 9
+    Height = 628
+    Top = 212
+    Width = 439
+    Anchors = [akTop, akLeft, akBottom]
+    ColCount = 1
+    ColumnClickSorts = True
+    TabOrder = 1
+    OnDblClick = TabTalentDblClick
+    OnSelection = TabTalentSelection
+  end
+  object AffCode: TEdit
+    Left = 480
+    Height = 28
+    Top = 35
+    Width = 200
+    AutoSelect = False
+    ReadOnly = True
+    TabOrder = 0
+    Text = 'AffCode'
+  end
+  object LabCode: TLabelContour
+    Left = 480
+    Height = 20
+    Top = 11
+    Width = 77
+    Caption = 'Code talent'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabLib: TLabelContour
+    Left = 480
+    Height = 20
+    Top = 72
+    Width = 130
+    Caption = 'Libellé compérence'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffLib: TEdit
+    Left = 480
+    Height = 28
+    Top = 96
+    Width = 1023
+    Anchors = [akTop, akLeft]
+    ReadOnly = True
+    TabOrder = 2
+    Text = 'AffLib'
+  end
+  object LabAttribut: TLabelContour
+    Left = 696
+    Height = 20
+    Top = 11
+    Width = 51
+    Caption = 'Attribut'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffAttribut: TEdit
+    Left = 696
+    Height = 28
+    Top = 35
+    Width = 118
+    ReadOnly = True
+    TabOrder = 3
+    Text = 'Attribut'
+  end
+  object LabDescription: TLabelContour
+    Left = 480
+    Height = 20
+    Top = 256
+    Width = 162
+    Caption = 'Description compétence'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffDescription: TMemo
+    Left = 480
+    Height = 548
+    Top = 288
+    Width = 493
+    Anchors = [akTop, akLeft, akBottom]
+    Lines.Strings = (
+      'AffDescription'
+    )
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 4
+  end
+  object LabTest: TLabelContour
+    Left = 481
+    Height = 20
+    Top = 136
+    Width = 118
+    Caption = 'Concerne les tests'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffTest: TEdit
+    Left = 481
+    Height = 28
+    Top = 160
+    Width = 1021
+    Anchors = [akTop, akLeft]
+    ReadOnly = True
+    TabOrder = 5
+    Text = 'AffTest'
+  end
+  object LabMaxi: TLabelContour
+    Left = 832
+    Height = 20
+    Top = 11
+    Width = 66
+    Caption = 'Maximum'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffMaxi: TEdit
+    Left = 832
+    Height = 28
+    Top = 35
+    Width = 153
+    ReadOnly = True
+    TabOrder = 6
+    Text = 'Maximum'
+  end
+  object ImageWar: TImage
+    AnchorSideLeft.Side = asrCenter
+    AnchorSideTop.Side = asrCenter
+    AnchorSideRight.Side = asrCenter
+    AnchorSideBottom.Side = asrCenter
+    Left = 12
+    Height = 102
+    Top = 4
+    Width = 351
+    Center = True
+    Proportional = True
+    Stretch = True
+  end
+  object TabMetierTalent: TStringGrid
+    Left = 989
+    Height = 543
+    Top = 288
+    Width = 216
+    Anchors = [akTop, akLeft]
+    ColCount = 1
+    ColumnClickSorts = True
+    TabOrder = 7
+    OnDblClick = TabMetierTalentDblClick
+  end
+  object LabMetierTalent: TLabelContour
+    Left = 984
+    Height = 20
+    Top = 256
+    Width = 43
+    Anchors = [akTop, akLeft]
+    Caption = 'Métier'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabLivre: TLabelContour
+    Left = 1000
+    Height = 20
+    Top = 8
+    Width = 31
+    Caption = 'Livre'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffLivre: TEdit
+    Left = 1000
+    Height = 28
+    Top = 35
+    Width = 257
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 8
+    Text = 'AffLivre'
+  end
+  object LabSpe: TLabelContour
+    Left = 1253
+    Height = 20
+    Top = 256
+    Width = 98
+    Anchors = [akTop, akLeft]
+    Caption = 'Spécialisations'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object TabSpe: TStringGrid
+    Left = 1253
+    Height = 543
+    Top = 288
+    Width = 216
+    Anchors = [akTop, akLeft]
+    ColCount = 1
+    ColumnClickSorts = True
+    TabOrder = 9
+    OnDblClick = TabMetierTalentDblClick
+  end
+  object LabDescription1: TLabelContour
+    Left = 480
+    Height = 20
+    Top = 200
+    Width = 122
+    Caption = 'Description courte'
+    Font.CharSet = ANSI_CHARSET
+    Font.Color = clWhite
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffDecrShort: TEdit
+    Left = 480
+    Height = 28
+    Top = 224
+    Width = 1021
+    Anchors = [akTop, akLeft]
+    ReadOnly = True
+    TabOrder = 10
+    Text = 'AffDescShort'
+  end
+end

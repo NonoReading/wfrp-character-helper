@@ -1,0 +1,1312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"DEFT"</CODE_BOOK>
+<BOOK>"BOOK DEFT STEPS LIGHT FINGERS"</BOOK>
+<BOOKNAME>"DEFT STEPS LIGHT FINGERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording, or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2022. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="DEFT-BOOK DEFT STEPS LIGHT FINGERS">"Deft Steps, Light Fingers"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="DEFT-BOOK DEFT STEPS LIGHT FINGERS">"Deft Steps, Light Fingers"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_CAREER>
+<Career id="DEFT-WORK_THIEF_PRIEST">
+<Description language="ENGLISH">"Thief-Priest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_SLEIGHT_OF_HAND"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Thief-Priest"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priest"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Shadow Prowler"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"3"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__RANALD">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PICK_LOCK">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__URBAN">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__THIEF">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__THIEF">"2"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"3"</Skill>
+  <Skill name="RULES-COMP_COOL">"3"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"3"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__RANALD">"1"</Talent>
+  <Talent name="RULES-T_FLEE">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_SUAVE">"1"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__RANALD">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__NIGHTPROWLER">"2"</Talent>
+  <Talent name="RULES-T_LUCK">"2"</Talent>
+  <Talent name="RULES-T_ALLEY_CAT">"3"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__CRIM">"3"</Talent>
+  <Talent name="RULES-T_NIMBLE_FINGERED">"3"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"3"</Talent>
+  <Talent name="RULES-T_CRIMINAL">"4"</Talent>
+  <Talent name="RULES-T_NIGHT_VISION">"4"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"4"</Talent>
+  <Talent name="RULES-T_SHADOW">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Discrete Symbol of Ranald">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_JERKIN">"1"</Item>
+<Item name="RULES-TRAP_SACK">"1"</Item>
+<Item name="RULES-TRAP_TRADE_TOOLS (Thief)">"2"</Item>
+<Item name="RULES-TRAP_ROPE_10_YARDS">"2"</Item>
+<Item name="Book (Ranald)">"2"</Item>
+<Item name="Initiate Apprentice/Lookout">"3"</Item>
+<Item name="Shrine of the Night Prowler">"3"</Item>
+<Item name="RULES-TRAP_CLOTHING (Q)">"3"</Item>
+<Item name="RULES-TRAP_HOOD_OR_MASK">"4"</Item>
+<Item name="Subordinate Thief-Priests">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>14</Page>
+</Career>
+<Career id="DEFT-WORK_GAMBLER_PRIEST">
+<Description language="ENGLISH">"Gambler-Priest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_GAMBLE"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Gambler-Priest"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priest"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Master of Chance"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"4"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"3"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"1"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__RANALD">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"2"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"2"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__RANALD">"1"</Talent>
+  <Talent name="RULES-T_LUCK">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_SUAVE">"1"</Talent>
+  <Talent name="RULES-T_CARDSHARP">"2"</Talent>
+  <Talent name="RULES-T_DICEMAN">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__RANALD">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__GAMESTER">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"3"</Talent>
+  <Talent name="RULES-T_FAST_HANDS">"3"</Talent>
+  <Talent name="RULES-T_SUPER_NUMERATE">"3"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"4"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"4"</Talent>
+  <Talent name="RULES-T_SAVVY">"4"</Talent>
+  <Talent name="RULES-T_SCHEMER">"4"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Discrete Symbol of Ranald">"1"</Item>
+<Item name="RULES-TRAP_DECK_OF_CARDS">"1"</Item>
+<Item name="RULES-TRAP_DICE">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="RULES-TRAP_CLOTHING (Q)">"2"</Item>
+<Item name="Lucky Charm">"2"</Item>
+<Item name="Initiate Apprentice">"3"</Item>
+<Item name="Shrine of Ranald (Portable or Fixed)">"3"</Item>
+<Item name="Subordinate Priests">"4"</Item>
+<Item name="Best Quality Clothes">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>16</Page>
+</Career>
+<Career id="DEFT-WORK_TRICKSTER_PRIEST">
+<Description language="ENGLISH">"Trickster-Priest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_SLEIGHT_OF_HAND"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Trickster-Priest"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priest"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Lord of Misrule"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"3"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"1"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__RANALD">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__ACTING">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_STEALTH__*">"2"</Skill>
+  <Skill name="RULES-COMP_ART__*">"3"</Skill>
+  <Skill name="RULES-COMP_DODGE">"3"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__THIEF">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__RANALD">"1"</Talent>
+  <Talent name="RULES-T_CAT_TONGUED">"1"</Talent>
+  <Talent name="RULES-T_LUCK">"1"</Talent>
+  <Talent name="RULES-T_SUAVE">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"2"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__RANALD">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__DECEIVER">"2"</Talent>
+  <Talent name="RULES-T_BLATHER">"3"</Talent>
+  <Talent name="RULES-T_FAST_HANDS">"3"</Talent>
+  <Talent name="RULES-T_MASTER_OF_DISGUISE">"3"</Talent>
+  <Talent name="RULES-T_MIMIC">"3"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"4"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"4"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"4"</Talent>
+  <Talent name="RULES-T_SAVVY">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Discrete Symbol of Ranald">"1"</Item>
+<Item name="RULES-TRAP_CLOTHING">"1"</Item>
+<Item name="RULES-TRAP_DISGUISE_KIT">"2"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="Book (Ranald)">"2"</Item>
+<Item name="Initiate Apprentice">"3"</Item>
+<Item name="Cloak or Coat with Hidden Pockets">"3"</Item>
+<Item name="Subordinate Priests">"4"</Item>
+<Item name="RULES-TRAP_TRADE_TOOLS (Any)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>20</Page>
+</Career>
+<Career id="DEFT-WORK_LIBERATOR_PRIEST">
+<Description language="ENGLISH">"Liberator-Priest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_CHARM"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Liberator-Priest"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priest"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"People's Champion"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"4"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"1"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__POLITICS">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__THIEF">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"4"</Skill>
+  <Skill name="RULES-COMP_STEALTH__URBAN">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ARGUMENTATIVE">"1"</Talent>
+  <Talent name="RULES-T_BLESS__RANALD">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_LUCK">"1"</Talent>
+  <Talent name="RULES-T_CAT_TONGUED">"2"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__RANALD">"2"</Talent>
+  <Talent name="RULES-T_INVOKE__PROTECTOR">"2"</Talent>
+  <Talent name="RULES-T_IMPASSIONED_ZEAL">"3"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"3"</Talent>
+  <Talent name="RULES-T_SCHEMER">"3"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"3"</Talent>
+  <Talent name="RULES-T_DISARM">"4"</Talent>
+  <Talent name="RULES-T_GREGARIOUS">"4"</Talent>
+  <Talent name="RULES-T_MASTER_ORATOR">"4"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Discrete Symbol of Ranald">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_JACK">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="Holy Book (Ranald)">"2"</Item>
+<Item name="Initiate Apprentice">"3"</Item>
+<Item name="Shrine of Ranald">"3"</Item>
+<Item name="Street Urchin Band">"3"</Item>
+<Item name="Grateful Local Common Folk">"4"</Item>
+<Item name="Subordinate Priests">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>22</Page>
+</Career>
+<Career id="DEFT-WORK_FORGER">
+<Description language="ENGLISH">"Forger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_ART__*"</Skill>
+<Class>"RULES-CLASS_ROGU"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Fraudster"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Forger"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Counterfeiter"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Master Counterfeiter"</Description>
+<Salary>"TIERS_GOLD 2"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2"</Attribut>
+<Attribut name="RULES-ATTR_Int">"3"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART__*">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_SLEIGHT_OF_HAND">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__URBAN">"1"</Skill>
+  <Skill name="RULES-COMP_TRADE__ART_SUPPLIES/RULES-COMP_TRADE__BLACKSMITH">"1"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"2"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"2"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__THIEF">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__ART">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__HERALDRY">"3"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"3"</Skill>
+  <Skill name="RULES-COMP_TRADE__*">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__HISTORY">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ARTISTIC">"1"</Talent>
+  <Talent name="RULES-T_CRAFTSMAN__*">"1"</Talent>
+  <Talent name="RULES-T_CRIMINAL">"1"</Talent>
+  <Talent name="RULES-T_NUMISMATICS">"1"</Talent>
+  <Talent name="RULES-T_BRIBER">"2"</Talent>
+  <Talent name="RULES-T_NIMBLE_FINGERED">"2"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"2"</Talent>
+  <Talent name="RULES-T_TINKER">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"3"</Talent>
+  <Talent name="RULES-T_SAVVY">"3"</Talent>
+  <Talent name="RULES-T_SUPER_NUMERATE">"3"</Talent>
+  <Talent name="RULES-T_KINGPIN">"4"</Talent>
+  <Talent name="RULES-T_MAGNUM_OPUS">"4"</Talent>
+  <Talent name="RULES-T_MASTER_TRADESMAN__*">"4"</Talent>
+  <Talent name="RULES-T_SCHEMER">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Coin Mould (any currency)">"1"</Item>
+<Item name="RULES-TRAP_TRADE_TOOLS">"1"</Item>
+<Item name="Calligrapher's Tools">"2"</Item>
+<Item name="Artist's Tools">"3"</Item>
+<Item name="Workshop">"3"</Item>
+<Item name="Charlatan Contact">"3"</Item>
+<Item name="2 Charlatan Subordinates">"4"</Item>
+<Item name="Forged Guild Licence">"4"</Item>
+<Item name="RULES-TRAP_CLOTHING (Q)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>44</Page>
+</Career>
+<Career id="DEFT-WORK_RANGER_PRIEST_OF_TAAL">
+<Description language="ENGLISH">"Ranger-Priest of Taal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_RANGED__BOW"</Skill>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Initiate"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Ranger-Priest"</Description>
+<Salary>"TIERS_BRASS 5"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"High Priest"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Vice-Heirarch"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM_ANIMAL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__THEOLOGY">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_PRAY">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__BOW">"1"</Skill>
+  <Skill name="RULES-COMP_HEAL">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"2"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"3"</Skill>
+  <Skill name="RULES-COMP_STEALTH__URBAN">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_BLESS__TAAL">"1"</Talent>
+  <Talent name="RULES-T_HOLY_VISIONS">"1"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"1"</Talent>
+  <Talent name="RULES-T_ROVER">"1"</Talent>
+  <Talent name="RULES-T_INVOKE__TAAL">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__TAAL">"2"</Talent>
+  <Talent name="RULES-T_STRIDER__*">"2"</Talent>
+  <Talent name="RULES-T_HARDY">"3"</Talent>
+  <Talent name="RULES-T_PURE_SOUL">"3"</Talent>
+  <Talent name="RULES-T_RESISTANCE__*">"3"</Talent>
+  <Talent name="RULES-T_SURE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_DISARM">"4"</Talent>
+  <Talent name="RULES-T_GREGARIOUS">"4"</Talent>
+  <Talent name="RULES-T_MASTER_ORATOR">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-PROJ_BOW">"1"</Item>
+<Item name="RULES-TRAP_CLOAK">"1"</Item>
+<Item name="RULES-TRAP_RELIGIOUS_SYMBOL (Taal)">"1"</Item>
+<Item name="RULES-TRAP_BOOTS">"1"</Item>
+<Item name="RULES-TRAP_BACKPACK">"2"</Item>
+<Item name="RULES-TRAP_BEDROLL">"2"</Item>
+<Item name="Book (Taal)">"2"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="Initiate Follower">"3"</Item>
+<Item name="Religious Relic">"3"</Item>
+<Item name="Animal Companion">"4"</Item>
+<Item name="Subordinate Priests">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>86</Page>
+</Career>
+<Career id="DEFT-WORK_MULESKINNER">
+<Description language="ENGLISH">"Muleskinner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_CHARM_ANIMAL"</Skill>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Driver"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Muleskinner"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Caravan Guide"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Caravan Master"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"4"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM_ANIMAL">"1"</Skill>
+  <Skill name="RULES-COMP_DRIVE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__ENTANGLING">"1"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"1"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"2"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"2"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__BOW">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_TRADE__CARPENTER">"3"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"3"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"4"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ANIMAL_AFFINITY">"1"</Talent>
+  <Talent name="RULES-T_CRACK_THE_WHIP">"1"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"1"</Talent>
+  <Talent name="RULES-T_TENACIOUS">"1"</Talent>
+  <Talent name="RULES-T_COOLHEADED">"2"</Talent>
+  <Talent name="RULES-T_SEASONED_TRAVELLER">"2"</Talent>
+  <Talent name="RULES-T_FEARLESS__*">"2"</Talent>
+  <Talent name="RULES-T_STRIDER__*">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__GUILD">"3"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"3"</Talent>
+  <Talent name="RULES-T_STOUT_HEARTED">"3"</Talent>
+  <Talent name="RULES-T_TRICK_RIDING">"3"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"4"</Talent>
+  <Talent name="RULES-T_INSPIRING">"4"</Talent>
+  <Talent name="RULES-T_NUMISMATICS">"4"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-TRAP_GLOVES">"1"</Item>
+<Item name="RULES-TRAP_HAT">"1"</Item>
+<Item name="RULES-TRAP_CLOTHING">"1"</Item>
+<Item name="RULES-COMB_WHIP">"1"</Item>
+<Item name="RULES-TRAP_TENT">"2"</Item>
+<Item name="RULES-TRAP_HAT (Q)">"2"</Item>
+<Item name="RULES-TRAP_MAP">"3"</Item>
+<Item name="Pack Animal">"3"</Item>
+<Item name="RULES-TRAP_CLOTHING (Q)">"3"</Item>
+<Item name="RULES-TRAP_RIDING_HORSE">"3"</Item>
+<Item name="Caravan">"4"</Item>
+<Item name="Stable of Pack Animals">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>128</Page>
+</Career>
+<Career id="DEFT-WORK_GAMEKEEPER">
+<Description language="ENGLISH">"Gamekeeper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_RANGED__BOW"</Skill>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Underkeeper"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Gamekeeper"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Head Gamekeeper"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Master Gamekeeper"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"1"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"3"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__BEASTS">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__BOW">"1"</Skill>
+  <Skill name="RULES-COMP_SET_TRAP">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__LOCAL">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"3"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"3"</Skill>
+  <Skill name="RULES-COMP_RANGED__BLACKPOWDER">"3"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__LAW">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_MARKSMAN">"1"</Talent>
+  <Talent name="RULES-T_ROVER">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__*">"1"</Talent>
+  <Talent name="RULES-T_TRAPPER">"1"</Talent>
+  <Talent name="RULES-T_HUNTER_S_EYE">"2"</Talent>
+  <Talent name="RULES-T_MENACING">"2"</Talent>
+  <Talent name="RULES-T_SHARPSHOOTER">"2"</Talent>
+  <Talent name="RULES-T_STRIKE_TO_STUN">"2"</Talent>
+  <Talent name="RULES-T_ACCURATE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"3"</Talent>
+  <Talent name="RULES-T_FAST_SHOT">"3"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"4"</Talent>
+  <Talent name="RULES-T_COMMANDING_PRESENCE">"4"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__SERV">"4"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-TRAP_HAT">"1"</Item>
+<Item name="Bow and Arrow (12)">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-TRAP_HAT (Q)">"2"</Item>
+<Item name="Hunting Suit">"2"</Item>
+<Item name="RULES-PROJ_BLUNDERBUSS">"3"</Item>
+<Item name="RULES-TRAP_RIDING_HORSE">"3"</Item>
+<Item name="Estate Cottage">"4"</Item>
+<Item name="RULES-TRAP_CLOTHING (Q)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>138</Page>
+</Career>
+<Career id="DEFT-WORK_POACHER">
+<Description language="ENGLISH">"Poacher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Skill>"RULES-COMP_SET_TRAP"</Skill>
+<Class>"RULES-CLASS_ROGU"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Scrumper"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Poacher"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Poacher"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Champion Poacher"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"3"</Attribut>
+<Attribut name="RULES-ATTR_BS">"1"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"4"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"0"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__BEASTS">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__SLING">"1"</Skill>
+  <Skill name="RULES-COMP_SET_TRAP">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__BOW">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_CARE">"3"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"3"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"3"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"3"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__LAW">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_FISHERMAN">"1"</Talent>
+  <Talent name="RULES-T_FLEE">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__*">"1"</Talent>
+  <Talent name="RULES-T_TRAPPER">"1"</Talent>
+  <Talent name="RULES-T_HUNTER_S_EYE">"2"</Talent>
+  <Talent name="RULES-T_MARKSMAN">"2"</Talent>
+  <Talent name="RULES-T_ROVER">"2"</Talent>
+  <Talent name="RULES-T_SHARPSHOOTER">"2"</Talent>
+  <Talent name="RULES-T_ACCURATE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_CRIMINAL">"3"</Talent>
+  <Talent name="RULES-T_FAST_SHOT">"3"</Talent>
+  <Talent name="RULES-T_BRIBER">"4"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"4"</Talent>
+  <Talent name="RULES-T_KINGPIN">"4"</Talent>
+  <Talent name="RULES-T_MENACING">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-TRAP_CLOAK">"1"</Item>
+<Item name="Rod and Line">"1"</Item>
+<Item name="Selection of Animal Traps">"1"</Item>
+<Item name="RULES-PROJ_STAFF_SLING">"1"</Item>
+<Item name="RULES-TRAP_BEDROLL">"2"</Item>
+<Item name="RULES-PROJ_BOW">"2"</Item>
+<Item name="RULES-TRAP_TENT">"2"</Item>
+<Item name="DEFT-TRAP_HOCHLAND_LOCKHUND/DEFT-TRAP_NORDLANDER_BAMSE/DEFT-TRAP_GROOTSCHER_MARSH_HOUND/DEFT-TRAP_DOVE_HAWK/DEFT-TRAP_ARABYAN_REDHAWK">"3"</Item>
+<Item name="RULES-COMP_MELEE__BASIC(Q)">"3"</Item>
+<Item name="RULES-TRAP_RIDING_HORSE">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>140</Page>
+</Career>
+</DATA_CAREER>
+<DATA_TRAPPING>
+<Trapping id="DEFT-TRAP_BAG_OF_TARRABETH_SEED">
+<Description language="ENGLISH">"Bag of Tarrabeth Seed"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"6SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_BAG_OF_SOOT">
+<Description language="ENGLISH">"Bag of Soot"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"2SB"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_CALTROPS">
+<Description language="ENGLISH">"Caltrops (12)"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"2PA"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_CRAMPONS">
+<Description language="ENGLISH">"Crampons (2)"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_GLASS_CUTTER">
+<Description language="ENGLISH">"Glass Cutter"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_PERISCOPE">
+<Description language="ENGLISH">"Periscope"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_SMOKE_BOMB">
+<Description language="ENGLISH">"Smoke Bomb"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_TELESCOPIC_POLE">
+<Description language="ENGLISH">"Telescopic Pole"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_THIN_JIMMY">
+<Description language="ENGLISH">"Thin Jimmy"</Description>
+<Theme>"RULES-LAB_288"</Theme>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"0"</Encumbrance>
+<Page>32</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_HUNTER_S_GARB">
+<Description language="ENGLISH">"Hunter's Garb"</Description>
+<Theme>"RULES-LAB_191"</Theme>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"15PA"</Price>
+<Encumbrance>"2"</Encumbrance>
+<Page>132</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_HOCHLAND_LOCKHUND">
+<Description language="ENGLISH">"Hochland Lockhund"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<AnimalProfile>"4 30 0 20 30 35 25 0 15 10 15 5"</AnimalProfile>
+<AnimalTraits>"Bestial, Night Vision, Skittish, Size (Small), Stride, Tracker, Weapon +5, Trained (Broken, Dig, Entertain, Fetch, Guard, Heel, Hunt, Magic, Point, Round, Track, War)"</AnimalTraits>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Price>"2CO"</Price>
+<Page>133</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_NORDLANDER_BAMSE">
+<Description language="ENGLISH">"Nordlander Bamse"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<AnimalProfile>"5 25 0 20 20 30 20 0 12 10 20 6"</AnimalProfile>
+<AnimalTraits>"Bestial, Night Vision, Skittish, Size (Small), Stride, Tracker, Weapon +5, Trained (Broken, Dig, Entertain, Fetch, Guard, Heel, Hunt, Magic, Point, Round, Track, War)"</AnimalTraits>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"4CO"</Price>
+<Page>132</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_GROOTSCHER_MARSH_HOUND">
+<Description language="ENGLISH">"Grootscher Marsh Hound"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<AnimalProfile>"4 30 0 30 30 35 15 0 15 10 15 10"</AnimalProfile>
+<AnimalTraits>"Bestial, Night Vision, Skittish, Size (Average), Stride, Tracker, Weapon +6, Trained (Broken, Dig, Entertain, Fetch, Guard, Heel, Hunt, Magic, Point, Round, Track, War)"</AnimalTraits>
+<Availability>"RULES-DISPO_LIMITED"</Availability>
+<Price>"5CO"</Price>
+<Page>133</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_DOVE_HAWK">
+<Description language="ENGLISH">"Dove Hawk"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<AnimalProfile>"2 35 0 15 25 25 35 0 10 20 5 6"</AnimalProfile>
+<AnimalTraits>"Bestial, Fly 100, Night Vision, Size (Small), Skittish, Weapon +4, Trained (Broken, Circle, Hunt, Return)"</AnimalTraits>
+<Availability>"RULES-DISPO_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>132</Page>
+</Trapping>
+<Trapping id="DEFT-TRAP_ARABYAN_REDHAWK">
+<Description language="ENGLISH">"Arabyan Redhawk"</Description>
+<Theme>"RULES-LAB_260"</Theme>
+<AnimalProfile>"2 40 0 22 35 30 30 0 12 30 5 8"</AnimalProfile>
+<AnimalTraits>"Bestial, Fly 80, Night Vision, Size (Small), Skittish, Weapon +5, Trained (Broken, Circle, Hunt, Return)"</AnimalTraits>
+<Availability>"RULES-DISPO_EXOTIC"</Availability>
+<Price>"25CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Page>132</Page>
+</Trapping>
+</DATA_TRAPPING>
+<DATA_SPELL>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_DISTANT_SOUNDS">
+<Description language="ENGLISH">"Distant Sounds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Minutes"</Duration>
+<Range>"Fellowship Yards"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_LONG_REACH">
+<Description language="ENGLISH">"Long Reach"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship Bonus Yards"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_LOSE_THE_LOOT">
+<Description language="ENGLISH">"Lose the Loot"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Fellowship Bonus Hours"</Duration>
+<Range>"Fellowship Bonus Miles"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_SILENCE_REIGNS">
+<Description language="ENGLISH">"Silence Reigns"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Agility Bonus yards"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_POOR_MAN_S_FACE">
+<Description language="ENGLISH">"Poor Man's Face"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"SL Hours (minimum 1)"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_TALK_YOUR_WAY_OUT">
+<Description language="ENGLISH">"Talk Your Way Out"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_NIGHTPROWLER_THE_HEAT_IS_OFF">
+<Description language="ENGLISH">"The Heat Is Off"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__NIGHTPROWLER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_BOUNTIFUL_FORTUNE">
+<Description language="ENGLISH">"Bountiful Fortune"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Fellowship Bonus Allies"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship Bonus Yards"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_CRISIS_OF_CONFIDENCE">
+<Description language="ENGLISH">"Crisis of Confidence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Fellowship Bonus Yards"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_FORCE_THE_HAND_OF_CHANCE">
+<Description language="ENGLISH">"Force the Hand of Chance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_PERFECT_EMPATHY">
+<Description language="ENGLISH">"Perfect Empathy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Minutes"</Duration>
+<Range>"Fellowship Bonus Yards"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_THE_GAMEMASTER">
+<Description language="ENGLISH">"The Gamemaster"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_GAMESTER_UP_THE_STAKES">
+<Description language="ENGLISH">"Up the Stakes"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Fellowship Bonus Yards"</Range>
+<Talent>"RULES-T_INVOKE__GAMESTER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>19</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_DECEIVER_A_SUITABLE_SUCKER">
+<Description language="ENGLISH">"A Suitable Sucker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__DECEIVER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>24</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_DECEIVER_BAMBOOZLE">
+<Description language="ENGLISH">"Bamboozle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1 Round"</Duration>
+<Range>"24 yards"</Range>
+<Talent>"RULES-T_INVOKE__DECEIVER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>24</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_DECEIVER_ONE_ALMIGHTY_LIE">
+<Description language="ENGLISH">"One Almighty Lie"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__DECEIVER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>24</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_DECEIVER_RANALD_S_MISCHIEF">
+<Description language="ENGLISH">"Ranald's Mischief"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"12 yards"</Range>
+<Talent>"RULES-T_INVOKE__DECEIVER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>24</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_DECEIVER_UNREMEMBERED_FACE">
+<Description language="ENGLISH">"Unremembered Face"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Hours"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__DECEIVER"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>24</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_BACK_AT_YOU">
+<Description language="ENGLISH">"Back At You"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"24 Yards"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_CLASS_WAR">
+<Description language="ENGLISH">"Class War"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Gold Tier Days +SL (see text)"</Duration>
+<Range>"24 yards"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_FREE_YOUR_MIND">
+<Description language="ENGLISH">"Free Your Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Hours"</Duration>
+<Range>"24 Yards"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_MOMENT_OF_CLARITY">
+<Description language="ENGLISH">"Moment of Clarity"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_RALLY_ROUND">
+<Description language="ENGLISH">"Rally Round"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (Fellowship yards)"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_PROTECTOR_UNDER_MY_PROTECTION">
+<Description language="ENGLISH">"Under my Protection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus Months"</Duration>
+<Range>"Sight"</Range>
+<Talent>"RULES-T_INVOKE__PROTECTOR"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>25</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_AUROCH_S_HEART">
+<Description language="ENGLISH">"Auroch's Heart"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus +3 rounds"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_EARTHSHUDDER">
+<Description language="ENGLISH">"Earthshudder"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_NATURE_S_REPAST">
+<Description language="ENGLISH">"Nature's Repast"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Permanent"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_PAX_OF_TAAL">
+<Description language="ENGLISH">"Pax of Taal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Fellowship yards"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_RENDING_PAW">
+<Description language="ENGLISH">"Rending Paw"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Fellowship Bonus rounds"</Duration>
+<Range>"Fellowship Bonus yards"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_RIVER_S_BLESSING">
+<Description language="ENGLISH">"River's Blessing"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Fellowship rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_WILD_WIND">
+<Description language="ENGLISH">"Wild Wind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect"</Target>
+<Duration>"Fellowship Bonus rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+<Sort id="DEFT-MIRAC_TAAL_WILDERNESS_WAY">
+<Description language="ENGLISH">"Wilderness Way"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"See Text"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_INVOKE__TAAL"</Talent>
+<Level>""</Level>
+<TypSpell>"Miracle"</TypSpell>
+<Page>88</Page>
+</Sort>
+</DATA_SPELL>
+</DATA_BOOK>
