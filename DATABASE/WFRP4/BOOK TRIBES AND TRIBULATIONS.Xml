@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"TRIBE"</CODE_BOOK>
+<BOOK>"BOOK TRIBES AND TRIBULATIONS"</BOOK>
+<BOOKNAME>"TRIBES AND TRIBULATIONS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2024. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="TRIBE-BOOK TRIBES AND TRIBULATIONS">"Tribes and Tribulations"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="TRIBE-BOOK TRIBES AND TRIBULATIONS">"Tribes and Tribulations"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_TALENT_SPECIALIZATION>
+  <Talent id="RULES-T_ARCANE_MAGIC__LWAAAGH">
+<Description language="ENGLISH">"Arcane Magic (Little Waaagh!)"</Description>
+  <Generique>"RULES-T_ARCANE_MAGIC__*"</Generique>
+<Page>133</Page>
+</Talent>
+<Talent id="RULES-T_ARCANE_MAGIC__BWAAAGH">
+<Description language="ENGLISH">"Arcane Magic (Big Waaagh!)"</Description>
+  <Generique>"RULES-T_ARCANE_MAGIC__*"</Generique>
+<Page>133</Page>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_WEAPON>
+<Weapon id="TRIBE-PROJ_SPEAR_CHUKKA">
+<Description language="ENGLISH">"Spear Chukka"</Description>
+<Skill>"RULES-COMP_RANGED__CROSSBOW"</Skill>
+<Damage>"+12"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"150"</Reach>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPB_ACCURATE,UPINA-WEAPB_CREWED 2,RULES-WEAPB_DANGEROUS,RULES-WEAPB_RELOAD 3"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>41</Page>
+</Weapon>
+<Weapon id="TRIBE-PROJ_DOOM_DIVER">
+<Description language="ENGLISH">"Doom Diver"</Description>
+<Skill>"RULES-COMP_RANGED__CATAPULT"</Skill>
+<Damage>"+13"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"120"</Reach>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPB_ACCURATE,RULES-WEAPB_DANGEROUS,RULES-WEAPB_IMPACT,RULES-WEAPB_RELOAD 3"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>41</Page>
+</Weapon>
+<Weapon id="TRIBE-PROJ_ROCK_LOBBER">
+<Description language="ENGLISH">"Rock Lobber"</Description>
+<Skill>"RULES-COMP_RANGED__CATAPULT"</Skill>
+<Damage>"+15"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"100"</Reach>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"UPINA-WEAPB_CREWED 3,RULES-WEAPB_DANGEROUS,RULES-WEAPB_IMPRECISE,RULES-WEAPB_RELOAD 3"</Quality>
+<Hand>"2"</Hand>
+<Ammunition>"0"</Ammunition>
+<Page>41</Page>
+</Weapon>
+<Weapon id="TRIBE-MUNI_SPEAR_CHUKKA_BOLT">
+<Description language="ENGLISH">"Spear Chukka Bolt"</Description>
+<Skill>"RULES-COMP_RANGED__CROSSBOW"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-WEAPB_IMPALE,RULES-WEAPB_PENETRATING"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>41</Page>
+</Weapon>
+<Weapon id="TRIBE-MUNI_ROCK_LOBBER_STONE">
+<Description language="ENGLISH">"Rock Lobber Stone"</Description>
+<Skill>"RULES-COMP_RANGED__CATAPULT"</Skill>
+<Damage>"-"</Damage>
+<Availability>"RULES-DISPO_COMMON"</Availability>
+<Reach>"+0"</Reach>
+<Encumbrance>"3"</Encumbrance>
+<Quality>"RULES-WEAPB_DAMAGING,RULES-WEAPB_IMPACT"</Quality>
+<Hand>"0"</Hand>
+<Ammunition>"1"</Ammunition>
+<Page>41</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_SPELL>
+<Sort id="TRIBE-LITTLE_BEHAVE">
+<Description language="ENGLISH">"Behave!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1 (Maximum)"</Target>
+<Duration>"Willpower Bonus minutes"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_CUNNIN_WORDS">
+<Description language="ENGLISH">"Cunnin' Words"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus minutes"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_CURSE_OF_DA_BAD_MOON">
+<Description language="ENGLISH">"Curse of Da Bad Moon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_GIFT_OF_THE_SPIDER_GOD">
+<Description language="ENGLISH">"Gift of the Spider-God"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Forest Goblins in AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_GORK_LL_FIX_IT">
+<Description language="ENGLISH">"Gork'll Fix It"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_THE_GREAT_GREEN_SPITE">
+<Description language="ENGLISH">"The Great Green Spite"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"20"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_ITCHY_NUISANCE">
+<Description language="ENGLISH">"Itchy Nuisance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_MORK_WANTS_YA">
+<Description language="ENGLISH">"Mork Wants Ya!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>98</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_NIGHT_SHROUD">
+<Description language="ENGLISH">"Night Shroud"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Strength Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>99</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_NIKKIT">
+<Description language="ENGLISH">"Nikkit!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>99</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_SNEAKY_STABBIN">
+<Description language="ENGLISH">"Sneaky Stabbin'"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards) Orcs and Goblins"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>99</Page>
+</Sort>
+<Sort id="TRIBE-LITTLE_VINDICTIVE_GLARE">
+<Description language="ENGLISH">"Vindictive Glare"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__LWAAAGH"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>99</Page>
+</Sort>
+<Sort id="TRIBE-BIG_ARD_AS_NAILS">
+<Description language="ENGLISH">"'Ard as Nails"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_BASH_EM_LADS">
+<Description language="ENGLISH">"Bash 'Em Lads!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See Text"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_BRAINBURSTA">
+<Description language="ENGLISH">"Brainbursta"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_EADBUTT">
+<Description language="ENGLISH">"'Eadbutt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_ERE_WE_GO">
+<Description language="ENGLISH">"'Ere We Go!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards) Orcs"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_THE_EVIL_SUN">
+<Description language="ENGLISH">"The Evil Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"12"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_FISTS_OF_GORK">
+<Description language="ENGLISH">"Fists of Gork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>100</Page>
+</Sort>
+<Sort id="TRIBE-BIG_FOOT_OF_GORK">
+<Description language="ENGLISH">"Foot of Gork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Bonus Yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>101</Page>
+</Sort>
+<Sort id="TRIBE-BIG_GAZE_OF_MORK">
+<Description language="ENGLISH">"Gaze of Mork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See Text"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>101</Page>
+</Sort>
+<Sort id="TRIBE-BIG_THE_HAND_OF_GORK">
+<Description language="ENGLISH">"The Hand of Gork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See Text"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>101</Page>
+</Sort>
+<Sort id="TRIBE-BIG_MORK_SAVE_US">
+<Description language="ENGLISH">"Mork Save Us!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"See Text"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>101</Page>
+</Sort>
+<Sort id="TRIBE-BIG_WAAAGH">
+<Description language="ENGLISH">"WAAAGH!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>""</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__BWAAAGH"</Talent>
+<Level>"12"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>101</Page>
+</Sort>
+</DATA_SPELL>
+</DATA_BOOK>

@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"CRI1"</CODE_BOOK>
+<BOOK>"BOOK FAN CORRUPTING INFLUENCE"</BOOK>
+<BOOKNAME>"FAN CORRUPTING INFLUENCE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan careers for Warhammer Fantasy Roleplay 1st Edition: Templars from the Corrupting Influence fanzine. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="CRI1-COMP_LUPENIR_STAGE_THREE">
+<Description language="ENGLISH">"Lupenir Stage Three"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CRI1-COMP_LUPENIR_STAGE_TWO">
+<Description language="ENGLISH">"Lupenir Stage Two"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CRI1-COMP_RIGHTEOUS_CERTAINTY">
+<Description language="ENGLISH">"Righteous Certainty"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CRI1-COMP_STUBBORN_DETERMINATION">
+<Description language="ENGLISH">"Stubborn Determination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_CAREER_V1>
+<Career id="CRI1-WORK_TEMPLE_GUARD_OF_SIGMAR">
+<Description language="ENGLISH">"Temple Guard of Sigmar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Disarm, Dodge Blow, Read/Write, Ride - Horse, Secret Language - Battle Tongue, Secret Signs - Templar, Strike Mighty Blow, Strike to Stun, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Mail coif, Helm, Shield, Dagger, Sword or Hammer"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_KNIGHT_TEMPLAR_OF_SIGMAR">
+<Description language="ENGLISH">"Knight Templar of Sigmar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Heal Wounds, Righteous Certainty, Specialist Weapon - Lance, Theology (Sigmar)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="CRI1-COMP_RIGHTEOUS_CERTAINTY">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Lance"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_TEMPLE_MASTER_OF_SIGMAR">
+<Description language="ENGLISH">"Temple Master of Sigmar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Dynastic Knowledge, Etiquette, Intimidate, Law, Public Speaking, Secret Language - Classical"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Two-handed Hammer, Lance"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_MARSHAL_OF_SIGMAR">
+<Description language="ENGLISH">"Marshal of Sigmar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Influence"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="CRI1-WORK_WHITE_WOLF_KINDRED">
+<Description language="ENGLISH">"White Wolf Kindred"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Frenzied Attack, Righteous Certainty, Secret Signs - Templar, Secret Language - Battle Tongue, Strike Mighty Blow, Stubborn Determination, Charm Animal (Wolf), Disarm, Game Hunting, Silent Move-Rural, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="CRI1-COMP_RIGHTEOUS_CERTAINTY">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_WHITE_WOLF_CHOSEN_SON">
+<Description language="ENGLISH">"White Wolf Chosen Son"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Lupenir Stage Two, Specialist Weapon-Two handed, Fist weapon, Street Fighter, Theology (Ulric), Charm Animal (Wolf), Disarm, Game Hunting, Silent Move-Rural, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="CRI1-COMP_LUPENIR_STAGE_TWO">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Two-handed weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_WHITE_WOLF_FIRST_BORN">
+<Description language="ENGLISH">"White Wolf First Born"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Lupenir Stage Three, Charm Animal (Wolf), Disarm, Game Hunting, Silent Move-Rural, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="CRI1-COMP_LUPENIR_STAGE_THREE">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Two-handed weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_SPEAR_BEARER">
+<Description language="ENGLISH">"Spear Bearer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Disarm, Dodge Blow, Heal Wounds, Read/Write, Secret Language - Battle Tongue, Strike Mighty Blow, Secret Signs - Templar, Strike to Stun, Specialist Weapon, Theology (Myrmidia)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Mail coif, Helm, Shield, Dagger, Spear, Sword or Hammer, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_SHIELD_BEARER">
+<Description language="ENGLISH">"Shield Bearer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Carpentry, Engineer, Heraldry, Ride - Horse, Read/Write, Strike to Injure, Specialist Weapon - Lance, Specialist Weapon, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_ENGINEER">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Lance, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_KNIGHT_OF_MYRMIDIA">
+<Description language="ENGLISH">"Knight of Myrmidia"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Public Speaking, Meditation, Read/Write, Specialist Weapon-Bolt Thrower, Bombard, Stone Thrower, Specialist Weapon"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_MEDITATION">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__ARTILLERY">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Two-handed Hammer, Lance, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_WAR_MARSHAL_OF_MYRMIDIA">
+<Description language="ENGLISH">"War Marshal of Myrmidia"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"40"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write, Specialist Weapon"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="CRI1-WORK_TEMPLE_GUARD_OF_THE_BLAZING_SUN">
+<Description language="ENGLISH">"Temple Guard of the Blazing Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Disarm, Dodge Blow, Read/Write, Ride - Horse, Secret Language - Battle Tongue, Secret Signs - Templar, Strike Mighty Blow, Strike to Stun, Stubborn Determination, Theology (Myrmidia)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Mail coif, Helm, Shield, Dagger, Spear, Sword or Hammer, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_KNIGHT_OF_THE_BLAZING_SUN">
+<Description language="ENGLISH">"Knight of the Blazing Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Heal Wounds, Righteous Certainty, Specialist Weapon - Lance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="CRI1-COMP_RIGHTEOUS_CERTAINTY">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Lance, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_TEMPLE_MASTER_OF_THE_BLAZING_SUN">
+<Description language="ENGLISH">"Temple Master of the Blazing Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Dynastic Knowledge, Etiquette, Intimidate, Law, Public Speaking, Secret Language - Classical, Read/Write"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt, Mail leggings, Breastplate, Bracers, Greaves, Mail coif, Helm, Shield, Dagger, Sword or Hammer, Two-handed Hammer, Lance, Chosen special weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_VAMBRACE_SLEEVES">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_CUISSE_GREAVES_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_KNIGHT_S_HELM">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Chosen special weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_MARINE_OF_MANANN">
+<Description language="ENGLISH">"Marine of Manann"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Disarm, Dodge Blow, Read/Write, Row, Sailing, Secret Language - Battle Tongue, Secret Signs - Templar (Manann), Strike Mighty Blow, Strike to Stun, Stubborn Determination, Swim, Theology (Manann)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two hand weapons (typically a sword and an axe), Crossbow, Ammunition, Mail shirt, Metal cap, Shield, Grapnel, Rope - 10 yards, Prayer book, Worry-beads, Small sea chest"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"2"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="Ammunition">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Metal cap">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Grapnel">"1"</Item>
+<Item name="Rope - 10 yards">"1"</Item>
+<Item name="Prayer book">"1"</Item>
+<Item name="Worry-beads">"1"</Item>
+<Item name="Small sea chest">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="CRI1-WORK_MASTER_OF_MANANN">
+<Description language="ENGLISH">"Master of Manann"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette, Influence, Righteous Certainty"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="CRI1-COMP_RIGHTEOUS_CERTAINTY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two hand weapons (typically a sword and an axe), Crossbow, Ammunition, Mail shirt, Metal cap, Shield, Grapnel, Rope - 10 yards, Prayer book, Worry-beads, Small sea chest"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"2"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="Ammunition">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Metal cap">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Grapnel">"1"</Item>
+<Item name="Rope - 10 yards">"1"</Item>
+<Item name="Prayer book">"1"</Item>
+<Item name="Worry-beads">"1"</Item>
+<Item name="Small sea chest">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_INITIATE">"CRI1-WORK_SPEAR_BEARER"</Link>
+<Link name="CRI1-WORK_TEMPLE_GUARD_OF_SIGMAR">"CRI1-WORK_KNIGHT_TEMPLAR_OF_SIGMAR"</Link>
+<Link name="CRI1-WORK_KNIGHT_TEMPLAR_OF_SIGMAR">"CRI1-WORK_TEMPLE_MASTER_OF_SIGMAR"</Link>
+<Link name="CRI1-WORK_TEMPLE_MASTER_OF_SIGMAR">"CRI1-WORK_MARSHAL_OF_SIGMAR"</Link>
+<Link name="CRI1-WORK_WHITE_WOLF_KINDRED">"CRI1-WORK_WHITE_WOLF_CHOSEN_SON"</Link>
+<Link name="CRI1-WORK_WHITE_WOLF_CHOSEN_SON">"CRI1-WORK_WHITE_WOLF_FIRST_BORN"</Link>
+<Link name="CRI1-WORK_SPEAR_BEARER">"CRI1-WORK_SHIELD_BEARER"</Link>
+<Link name="CRI1-WORK_SHIELD_BEARER">"CRI1-WORK_KNIGHT_OF_MYRMIDIA"</Link>
+<Link name="CRI1-WORK_KNIGHT_OF_MYRMIDIA">"CRI1-WORK_WAR_MARSHAL_OF_MYRMIDIA"</Link>
+<Link name="CRI1-WORK_TEMPLE_GUARD_OF_THE_BLAZING_SUN">"CRI1-WORK_KNIGHT_OF_THE_BLAZING_SUN"</Link>
+<Link name="CRI1-WORK_KNIGHT_OF_THE_BLAZING_SUN">"CRI1-WORK_TEMPLE_MASTER_OF_THE_BLAZING_SUN"</Link>
+<Link name="CRI1-WORK_MARINE_OF_MANANN">"CRI1-WORK_MASTER_OF_MANANN"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

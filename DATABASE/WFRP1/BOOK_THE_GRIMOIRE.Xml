@@ -1,0 +1,833 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"GRM1"</CODE_BOOK>
+<BOOK>"BOOK THE GRIMOIRE"</BOOK>
+<BOOKNAME>"THE GRIMOIRE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"The Grimoire - New Spells For Warhammer Fantasy Roleplay, version 2.0, by David Peterson. Fan-made material, kept for private use. Warhammer Fantasy Roleplay is (c) Copyright Games Workshop Limited."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="GRM1-SPELL_PETTY_ANNOY">
+<Description language="ENGLISH">"Annoy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1 each"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"Instananeous"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_CANTRIP">
+<Description language="ENGLISH">"Cantrip"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_COMPREHEND_LANGUAGES">
+<Description language="ENGLISH">"Comprehend Languages"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Sight"</Range>
+<Duration>"d6 minutes"</Duration>
+<Ingredients>"The eyeball of any creature"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_DETECT_POISON">
+<Description language="ENGLISH">"Detect Poison"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A lump of oxidised copper"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_DISGUISE">
+<Description language="ENGLISH">"Disguise"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Small mask"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_ELVEN_SIGHT">
+<Description language="ENGLISH">"Elven Sight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A carrot - eaten as the spell is cast"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_FAERIE_FIRE">
+<Description language="ENGLISH">"Faerie Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"2d6 rounds"</Duration>
+<Ingredients>"A small piece of shiny metal"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_FEATHER_FALL">
+<Description language="ENGLISH">"Feather Fall"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"d6 turns"</Duration>
+<Ingredients>"A feather from any bird"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_ILLUSIONARY_PROJECTION">
+<Description language="ENGLISH">"Illusionary Projection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1 per turn"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"1+ turns"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_INSTANT_FORTUNE">
+<Description language="ENGLISH">"Instant Fortune"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"10 minutes"</Duration>
+<Ingredients>"A measure of iron pyrites"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_MENDING">
+<Description language="ENGLISH">"Mending"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"A pinch of flour and a drop of water"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_MESSAGE">
+<Description language="ENGLISH">"Message"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"1 round"</Duration>
+<Ingredients>"The claw of a pigeon"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_PETTY_ELEMENTAL_MANIFESTATION">
+<Description language="ENGLISH">"Petty Elemental Manifestation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"d3 rounds"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_PRESENT">
+<Description language="ENGLISH">"Present"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instananeous"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_PRESERVE">
+<Description language="ENGLISH">"Preserve"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"One month"</Duration>
+<Ingredients>"A pinch of salt"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_PYROTECHNICS">
+<Description language="ENGLISH">"Pyrotechnics"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"A pinch of gunpowder."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_SHOCK_SPIRIT">
+<Description language="ENGLISH">"Shock Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"1 round"</Duration>
+<Ingredients>"A shiny metal pin"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_UNSEEN_SERVANT">
+<Description language="ENGLISH">"Unseen Servant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Straw from a broom"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_PETTY_WIZARD_S_MARK">
+<Description language="ENGLISH">"Wizard’s Mark"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent or 1 hour"</Duration>
+<Ingredients>"A signet ring bearing the mark to be used - value 50 GC minimum."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_BANQUET">
+<Description language="ENGLISH">"Banquet"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A silver knife and fork"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_IMMUNITY_FROM_DISEASE">
+<Description language="ENGLISH">"Immunity From Disease"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"d6 x 10 turns per level of the caster"</Duration>
+<Ingredients>"A rat's skin"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_KNOCK">
+<Description language="ENGLISH">"Knock"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"1 yard"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>"A small gold key"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_LESSER_PENTAGRAM">
+<Description language="ENGLISH">"Lesser Pentagram"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"2 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"See below"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_SHOCKING_GRASP">
+<Description language="ENGLISH">"Shocking Grasp"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"d6 rounds"</Duration>
+<Ingredients>"An ebony ball and a ball of wool"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_SPIDER_CLIMB">
+<Description language="ENGLISH">"Spider Climb"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>"A drop of tar and a live spider, both of which are eaten."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_BATTLE_VALET">
+<Description language="ENGLISH">"Valet"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A scrap of silk"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_ANIMAL_ENMITY">
+<Description language="ENGLISH">"Animal Enmity"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"12 hours"</Duration>
+<Ingredients>"A drop of hunter's blood"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_BARKSKIN">
+<Description language="ENGLISH">"Barkskin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A piece of bark from any tree"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_BEAST_SUMMONING">
+<Description language="ENGLISH">"Beast Summoning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"96 yards per level of the caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Food appropriate to the animal to be summoned."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_BREATHE">
+<Description language="ENGLISH">"Breathe"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A live amphibian"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_DETECT_SNARES_AND_PITS">
+<Description language="ENGLISH">"Detect Snares And Pits"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A sprig of misletoe"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_FIND_PLANT">
+<Description language="ENGLISH">"Find Plant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A piece of the type of plant to be found"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_IDENTIFY_NATURE">
+<Description language="ENGLISH">"Identify Nature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A sprig of any natural herb and a hair from any natural animal"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_MESSENGER">
+<Description language="ENGLISH">"Messenger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"10 rounds per level of the caster"</Duration>
+<Ingredients>"Pigeon droppings"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_MIST_CLOUD">
+<Description language="ENGLISH">"Mist Cloud"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"3 turns"</Duration>
+<Ingredients>"A drop of water"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_PASS_WITHOUT_TRACE">
+<Description language="ENGLISH">"Pass Without Trace"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per level of the caster"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_PREDICT_WEATHER">
+<Description language="ENGLISH">"Predict Weather"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"2d6 turns"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_PURIFY_WATER">
+<Description language="ENGLISH">"Purify Water"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"A pinch of salt"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CALL_ENERGY">
+<Description language="ENGLISH">"Call Energy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Until the Druid leaves the circle"</Duration>
+<Ingredients>"The Druid's holy symbol."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CALL_LIGHTNING">
+<Description language="ENGLISH">"Call Lightning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"d6 rounds"</Duration>
+<Ingredients>"A forked twig."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CHAMELEON">
+<Description language="ENGLISH">"Chameleon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3 +1/hour"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"d6 hours"</Duration>
+<Ingredients>"A forked twig."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CURE_DISEASE">
+<Description language="ENGLISH">"Cure Disease"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A sprig of mistletoe"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_PROTECTION_FROM_LIGHTNING">
+<Description language="ENGLISH">"Protection From Lightning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal / Touch"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_STAMPEDE">
+<Description language="ENGLISH">"Stampede"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"The jawbone of a snake or the skull of a wolf"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_TRANSMUTE_METAL_TO_WOOD">
+<Description language="ENGLISH">"Transmute Metal To Wood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"d6 rounds, or until an item is affected"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_TREE">
+<Description language="ENGLISH">"Tree"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"A sprig of mistletoe and a piece of freshly picked bark"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_COMMUNE_WITH_NATURE">
+<Description language="ENGLISH">"Commune With Nature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"2d6 turns"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CONTROL_WINDS">
+<Description language="ENGLISH">"Control Winds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4 per 10 minutes spent casting"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CORRODE">
+<Description language="ENGLISH">"Corrode"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A piece of iron and a drop of water"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_HEAT_METAL">
+<Description language="ENGLISH">"Heat Metal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"A piece of armour taken from a defiler of forests."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_PLANT_DOOR">
+<Description language="ENGLISH">"Plant Door"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"A sprig of mistletoe"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_STEAM_CLOUD">
+<Description language="ENGLISH">"Steam Cloud"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"A drop of water and a burning torch within 12 yards"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_STOUTSTAFF">
+<Description language="ENGLISH">"Stoutstaff"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_SUMMON_SWARM">
+<Description language="ENGLISH">"Summon Swarm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8 per hour"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"1+ hours"</Duration>
+<Ingredients>"A preserved part of the type of creature summoned"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_ANIMATE_ROCK">
+<Description language="ENGLISH">"Animate Rock"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_CONTROL_WEATHER">
+<Description language="ENGLISH">"Control Weather"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_DRAWING_DOWN_THE_MOON">
+<Description language="ENGLISH">"Drawing Down The Moon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>"Two moonstones (value 10gp each)"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_ENTANGLEMENT">
+<Description language="ENGLISH">"Entanglement"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"d6+1 turns"</Duration>
+<Ingredients>"A pinch of dung and a sprig of Bloodsedge"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_NATURALISE">
+<Description language="ENGLISH">"Naturalise"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_QUENCH_FIRE">
+<Description language="ENGLISH">"Quench Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A flask of water gathered from the dew formed within a stone circle"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_RAINBOW_BRIDGE">
+<Description language="ENGLISH">"Rainbow Bridge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"4 turns"</Duration>
+<Ingredients>"A wooden miniature sculptured bridge, painted with the colours of the rainbow"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_REPEL_WOOD">
+<Description language="ENGLISH">"Repel Wood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_SUNBEAM">
+<Description language="ENGLISH">"Sunbeam"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A 1" diameter disc of burnished copper"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DRUIDIC_WALL_OF_THORNS">
+<Description language="ENGLISH">"Wall of Thorns"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"6 hours"</Duration>
+<Ingredients>"A live hedgehog"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_LESSER_PENTAGRAM">
+<Description language="ENGLISH">"Lesser Pentagram"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"2 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"See below"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_PERSUADE">
+<Description language="ENGLISH">"Persuade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"One summoning"</Duration>
+<Ingredients>"A rare or valueable item or sacrifice suitable for the summoned being"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_SUMMON_HUNTING_BEAST">
+<Description language="ENGLISH">"Summon Hunting Beast"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"2 hours per level of the summoner"</Duration>
+<Ingredients>"A scrap of flesh from a humanoid creature"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_WATCHER">
+<Description language="ENGLISH">"Watcher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"6 hours"</Duration>
+<Ingredients>"The corpse of a domestic dog"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_COERCE">
+<Description language="ENGLISH">"Coerce"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"One summoning"</Duration>
+<Ingredients>"A whip fashioned from a daemon's hide"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_CONTACT_DEMONIC_POWER">
+<Description language="ENGLISH">"Contact Demonic Power"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_HELL_BOLT">
+<Description language="ENGLISH">"Hell Bolt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A sliver of warpstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_MANIFESTATION_OF_THE_EYE">
+<Description language="ENGLISH">"Manifestation of the Eye"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"240 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A fimir's eye"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_COMPEL">
+<Description language="ENGLISH">"Compel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"One summoning"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_CONTAGION">
+<Description language="ENGLISH">"Contagion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"The hand of a leper, filled with ichor from a daemon of Nurgle"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_HELL_BLAST">
+<Description language="ENGLISH">"Hell Blast"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A sliver of bone from a daemon of alignment opposite to those to be affected."</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_GREATER_PENTAGRAM">
+<Description language="ENGLISH">"Greater Pentagram"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"See below"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_SUMMON_DAEMON_PACK">
+<Description language="ENGLISH">"Summon Daemon Pack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"2 hours per level of the summoner"</Duration>
+<Ingredients>"The heart of any humanoid creature, torn from its living body"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_TRAP_THE_SOUL">
+<Description language="ENGLISH">"Trap The Soul"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"An enchanted object enscribed with the daemon's Truename"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_MENTAL_DOMINATION">
+<Description language="ENGLISH">"Mental Domination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_PLANAR_TRAVEL">
+<Description language="ENGLISH">"Planar Travel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"(v.expensive ingredients - full length mirror w/ warpstone backing to become portal?)"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_SERVITUDE">
+<Description language="ENGLISH">"Servitude"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+<SpellV1 id="GRM1-SPELL_DEMONIC_SPIRITWRACK">
+<Description language="ENGLISH">"Spiritwrack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"?"</Range>
+<Duration>"?"</Duration>
+<Ingredients>"?"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

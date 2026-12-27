@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ILK1"</CODE_BOOK>
+<BOOK>"BOOK FAN ILLEK SPELLS"</BOOK>
+<BOOKNAME>"FAN ILLEK SPECIAL SPELLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="ILK1-SPELL_ILLEK_S_TURNSKIN">
+<Description language="ENGLISH">"Illek's TurnSkin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"9"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ILK1-SPELL_ILLEK_S_MINDCRUSHER">
+<Description language="ENGLISH">"Illek's MindCrusher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NBM1"</CODE_BOOK>
+<BOOK>"BOOK FAN NEW BATTLE MAGIC SPELLS"</BOOK>
+<BOOKNAME>"FAN NEW BATTLE MAGIC SPELLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"New Battle Magic Spells by Olav Marstokk (rec.games.frp, 1991). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="NBM1-SPELL_FLYING_FIST">
+<Description language="ENGLISH">"Flying Fist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yds"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"a glove"</Ingredients>
+</SpellV1>
+<SpellV1 id="NBM1-SPELL_SIXTH_SENSE">
+<Description language="ENGLISH">"Sixth Sense"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>"a mirror"</Ingredients>
+</SpellV1>
+<SpellV1 id="NBM1-SPELL_STABILIZE">
+<Description language="ENGLISH">"Stabilize"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4 per hour"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"a small stone"</Ingredients>
+</SpellV1>
+<SpellV1 id="NBM1-SPELL_CURE_HEAVY_WOUNDS">
+<Description language="ENGLISH">"Cure Heavy Wounds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"One dose of Tarrabeth"</Ingredients>
+</SpellV1>
+<SpellV1 id="NBM1-SPELL_MAGIC_AURA">
+<Description language="ENGLISH">"Magic Aura"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>"an amethyst(value 30GC)"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

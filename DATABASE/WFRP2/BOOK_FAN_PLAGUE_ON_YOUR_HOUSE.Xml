@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"PLAG"</CODE_BOOK>
+<BOOK>"BOOK FAN PLAGUE ON YOUR HOUSE"</BOOK>
+<BOOKNAME>"FAN PLAGUE ON YOUR HOUSE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"A Plague on Your House, a fan article for Warhammer Fantasy Roleplay 2nd Edition by Dan White. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="PLAG-T_DARK_LORE__MISFORTUNE">
+<Description language="ENGLISH">"Dark Lore (Misfortune)"</Description>
+<Generique>"RULES-T_DARK_LORE__*"</Generique>
+</Talent>
+<Talent id="PLAG-T_LESSER_MAGIC__DISPEL_CURSE">
+<Description language="ENGLISH">"Lesser Magic (Dispel Curse)"</Description>
+<Generique>"RULES-T_LESSER_MAGIC__*"</Generique>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_SPELL_V2>
+<SpellV2 id="PLAG-SPEL_DETECT_CURSE">
+<Description language="ENGLISH">"Detect Curse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Petty Magic (Divine, Hedge or Arcane)"</Lore>
+<CastingNumber>"6"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A mirror (+1)"</Ingredient>
+<Duration>"1 round"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_DISPEL_CURSE">
+<Description language="ENGLISH">"Dispel Curse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lesser Magic"</Lore>
+<CastingNumber>"See description"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"None"</Ingredient>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_SCHOLAR_DENOUNCED">
+<Description language="ENGLISH">"Curse of the Scholar Denounced"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A scholarly book (+2)"</Ingredient>
+<SpellLists>"Mystical"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_TRAITOROUS_TONGUE">
+<Description language="ENGLISH">"Curse of the Traitorous Tongue"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A cuckoo's egg (+2)"</Ingredient>
+<SpellLists>"Mystical, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_CRAWLING_DOMICILE">
+<Description language="ENGLISH">"Curse of the Crawling Domicile"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A leech (+1)"</Ingredient>
+<SpellLists>"Elemental"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"20 yards (10 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_INFECTED_WOUNDS">
+<Description language="ENGLISH">"Curse of Infected Wounds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A rusty knife (+2)"</Ingredient>
+<SpellLists>"Elemental, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_TEARS_UNENDING">
+<Description language="ENGLISH">"Curse of Tears Unending"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"25"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A pickled foetus (+3)"</Ingredient>
+<SpellLists>"Mystical"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_FLEEING_MOUSE">
+<Description language="ENGLISH">"Curse of the Fleeing Mouse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A mouse (+2)"</Ingredient>
+<SpellLists>"Elemental"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_FINGERS_AND_THUMBS">
+<Description language="ENGLISH">"Curse of Fingers and Thumbs"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A knob of butter (+2)"</Ingredient>
+<SpellLists>"Elemental, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_WOOD_PRIMEVAL">
+<Description language="ENGLISH">"Curse of the Wood Primeval"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A piece of lightning struck oak (+2)"</Ingredient>
+<SpellLists>"Elemental, Mystical"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_PERPETUAL_HUNGER">
+<Description language="ENGLISH">"Curse of Perpetual Hunger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A pound of beef (+2)"</Ingredient>
+<SpellLists>"Elemental, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_SLEEPER_DAMNED">
+<Description language="ENGLISH">"Curse of the Sleeper Damned"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"An hourglass (+2)"</Ingredient>
+<SpellLists>"Mystical, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_JUDAS_GOAT">
+<Description language="ENGLISH">"Curse of the Judas Goat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A fishing lure (+2)"</Ingredient>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_INVADER_UNSEEN_BUT_FELT">
+<Description language="ENGLISH">"Curse of the Invader Unseen but Felt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A doll of the victim (+2)"</Ingredient>
+<SpellLists>"Elemental, Mystical"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"Within sight"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_THE_MAZE">
+<Description language="ENGLISH">"Curse of the Maze"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A list of groceries (+2)"</Ingredient>
+<SpellLists>"Mystical"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_CURSE_OF_REPULSION">
+<Description language="ENGLISH">"Curse of Repulsion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A leper's bandage (+2)"</Ingredient>
+<SpellLists>"Mystical, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"10 yards (5 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_DUST_OF_AGES">
+<Description language="ENGLISH">"Dust of Ages"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"Dust from a grave (+1)"</Ingredient>
+<SpellLists>"Elemental"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"20 yards"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_GOURMETS_REVENGE">
+<Description language="ENGLISH">"Gourmet's Revenge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A sprinkle of excrement (+2)"</Ingredient>
+<SpellLists>"Elemental"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_MARK_OF_THE_MALEFICENT">
+<Description language="ENGLISH">"Mark of the Maleficent"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A brand (+1)"</Ingredient>
+<SpellLists>"Mystical, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_MISFORTUNE_OF_HOUSE_AND_HEIRS">
+<Description language="ENGLISH">"Misfortune of House and Heirs"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A heraldic banner (+3)"</Ingredient>
+<SpellLists>"Mystical, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_NURGLES_HARVEST">
+<Description language="ENGLISH">"Nurgle's Harvest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"10 minutes"</CastingTime>
+<Ingredient>"A handful of salt (+2)"</Ingredient>
+<SpellLists>"Elemental, Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"Touch"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_STRIKE_DUMB">
+<Description language="ENGLISH">"Strike Dumb"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Misfortune"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A muzzle (+3)"</Ingredient>
+<SpellLists>"Cardinal"</SpellLists>
+<Duration>"Permanent, until lifted or the caster dies"</Duration>
+<Range>"6 yards (3 squares)"</Range>
+</SpellV2>
+<SpellV2 id="PLAG-SPEL_PALL_OF_EROSION">
+<Description language="ENGLISH">"Pall of Erosion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"12 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Oral tradition only – must be taught"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"300"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="PLAG-SPEL_DETECT_CURSE">
+<Talent>"RULES-T_PETTY_MAGIC__DIVINE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_DETECT_CURSE">
+<Talent>"RULES-T_PETTY_MAGIC__HEDGE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_DETECT_CURSE">
+<Talent>"RULES-T_PETTY_MAGIC__ARCANE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_DISPEL_CURSE">
+<Talent>"PLAG-T_LESSER_MAGIC__DISPEL_CURSE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_SCHOLAR_DENOUNCED">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_TRAITOROUS_TONGUE">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_CRAWLING_DOMICILE">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_INFECTED_WOUNDS">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_TEARS_UNENDING">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_FLEEING_MOUSE">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_FINGERS_AND_THUMBS">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_WOOD_PRIMEVAL">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_PERPETUAL_HUNGER">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_SLEEPER_DAMNED">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_JUDAS_GOAT">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_INVADER_UNSEEN_BUT_FELT">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_THE_MAZE">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_CURSE_OF_REPULSION">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_DUST_OF_AGES">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_GOURMETS_REVENGE">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_MARK_OF_THE_MALEFICENT">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_MISFORTUNE_OF_HOUSE_AND_HEIRS">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_NURGLES_HARVEST">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+<Sort id="PLAG-SPEL_STRIKE_DUMB">
+<Talent>"PLAG-T_DARK_LORE__MISFORTUNE"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+</DATA_BOOK>

@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"BTC1"</CODE_BOOK>
+<BOOK>"BOOK FAN BATTLE CASTINGS"</BOOK>
+<BOOKNAME>"FAN BATTLE CASTINGS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="BTC1-SPELL_ACCELERATE_FLESH">
+<Description language="ENGLISH">"Accelerate Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch condensers with focus"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Air and fire herbal condensers"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ACCELERATE_HEALING">
+<Description language="ENGLISH">"Accelerate Healing"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch subject with focus"</Range>
+<Duration>"1d6 rounds"</Duration>
+<Ingredients>"Earth and water herbal condensers"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ACCELERATE_SELF">
+<Description language="ENGLISH">"Accelerate Self"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"Air and fire herbal condensers"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_COMMAND">
+<Description language="ENGLISH">"Command"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"WP at GM's discretion"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DESPAIR">
+<Description language="ENGLISH">"Despair"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"12 hours"</Duration>
+<Ingredients>"Common"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DETECT_MAGICK_TRANCE">
+<Description language="ENGLISH">"Detect Magick Trance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Common"</Ingredients>
+<AreaOfEffect>"BMP yards radius"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_EARTHBALL">
+<Description language="ENGLISH">"Earthball"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2 per earthball"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth sublimates"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ELECTRIC_TOUCH">
+<Description language="ENGLISH">"Electric Touch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Air and fire sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FAR_SLEEP">
+<Description language="ENGLISH">"Far Sleep"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"1 dose deleriant*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FAST_DRAW">
+<Description language="ENGLISH">"Fast Draw"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"One carried object"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FLIGHT_MINOR">
+<Description language="ENGLISH">"Flight Minor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3 (+3 MP per extension)"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 round (extendible)"</Duration>
+<Ingredients>"Durable Air*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_HARMONIZE_MINDS">
+<Description language="ENGLISH">"Harmonize Minds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2 MP"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"None/Intelligence"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_HOSTILITY">
+<Description language="ENGLISH">"Hostility"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Fire herbal condensers"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ICEBALL">
+<Description language="ENGLISH">"Iceball"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per iceball"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"water sublimates"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LEADFOOT">
+<Description language="ENGLISH">"Leadfoot"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LESSER_SQUARE">
+<Description language="ENGLISH">"Lesser Square"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4 (+4 MP per each 24-hour period of extended duration)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"2 yd. square, 3 yd. high"</AreaOfEffect>
+<Resistance>"NA"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LESSER_TRIANGLE">
+<Description language="ENGLISH">"Lesser Triangle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4 (+4 MP per each 24-hour period of extended duration)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"2 yards square; 3 yards high"</AreaOfEffect>
+<Resistance>"NA"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LEVITATE">
+<Description language="ENGLISH">"Levitate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 (+1 MP per extension)"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 round (extendible)"</Duration>
+<Ingredients>"Durable Air*"</Ingredients>
+<AreaOfEffect>"Man-sized subject or object"</AreaOfEffect>
+<Resistance>"WP (at subject's option)"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LIGHTBALL">
+<Description language="ENGLISH">"Lightball"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per lightball"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Air sublimates"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_MUSCLEMIGHT">
+<Description language="ENGLISH">"MuscleMight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch subject with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Earth herbal condenser"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_OPEN_LOCK">
+<Description language="ENGLISH">"Open Lock"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Earth sublimates"</Ingredients>
+<AreaOfEffect>"One lock, bolt, or latch"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_PAINMIND">
+<Description language="ENGLISH">"PainMind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ROCK_CLIMBINGS">
+<Description language="ENGLISH">"Rock Climbings"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3 per turn"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 turn per 3 MP spent"</Duration>
+<Ingredients>"Earth and water sublimates*, preserved spider tissues"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SPIRITSHIELD">
+<Description language="ENGLISH">"SpiritShield"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"See below"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_THROW_VOICE">
+<Description language="ENGLISH">"Throw Voice"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 round"</Duration>
+<Ingredients>"Air Sublimates*"</Ingredients>
+<AreaOfEffect>"One creature"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_TOXICBLOOM">
+<Description language="ENGLISH">"Toxicbloom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"1 dose of a specific toxin*"</Ingredients>
+<AreaOfEffect>"6 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_WILDWIND">
+<Description language="ENGLISH">"WildWind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air Sublimates*"</Ingredients>
+<AreaOfEffect>"6 yard by BMP yard column, movable"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_AETHYR_GRAPPLE">
+<Description language="ENGLISH">"Aethyr Grapple"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4 to cast; 1 or more per round"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>"Water and fire sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_AETHYRWARD">
+<Description language="ENGLISH">"Aethyrward"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_BREAK_SHIELD">
+<Description language="ENGLISH">"Break Shield"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4 (+3 per enchantment or 10% of breakage, see below)"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth Sublimates* or Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"One shield"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_BUTTERFINGERS">
+<Description language="ENGLISH">"Butterfingers"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DIMWIT">
+<Description language="ENGLISH">"DimWit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_EXCITE_PANIC">
+<Description language="ENGLISH">"Excite Panic"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FLESHFRENZY">
+<Description language="ENGLISH">"Fleshfrenzy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch condensers with focus"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Air &amp; fire herbal condensers"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FLIGHT_MAJOR">
+<Description language="ENGLISH">"Flight Major"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5 (+5 per extension)"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds (extendible)"</Duration>
+<Ingredients>"Air elemental sublimates*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_GREATER_PENTAGRAM">
+<Description language="ENGLISH">"Greater Pentagram"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6 (+4 per extension)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*, Elemental Sublimates*"</Ingredients>
+<AreaOfEffect>"Area 4x4 yards square, 3 yards high"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_INSPIRE_HEROISM">
+<Description language="ENGLISH">"Inspire Heroism"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"Preserved Hero Blood*, fire and earth herbal condensers"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LIGHTNING">
+<Description language="ENGLISH">"Lightning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2 per bolt"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 round"</Duration>
+<Ingredients>"Air and Fire Sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_LUNGFIREBLOOM">
+<Description language="ENGLISH">"Lungfirebloom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Corrosive compounds"</Ingredients>
+<AreaOfEffect>"4 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_PRECIPITATE_PLASM">
+<Description language="ENGLISH">"Precipitate Plasm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"4 yard x 3 yard area"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SAP_WILL">
+<Description language="ENGLISH">"Sap Will"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SCALD_FLESH">
+<Description language="ENGLISH">"Scald Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Water and fire sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SHATTER_ELEMENTAL_BONDS">
+<Description language="ENGLISH">"Shatter Elemental Bonds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Strike with focus"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth sublimates*"</Ingredients>
+<AreaOfEffect>"Point of contact"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SHATTER_FLESH">
+<Description language="ENGLISH">"Shatter Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth and fire sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_AETHYRBLAST">
+<Description language="ENGLISH">"Aethyrblast"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Deleriants (1 dose)"</Ingredients>
+<AreaOfEffect>"All subjects within range"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_CHAOS_WORMHOLE">
+<Description language="ENGLISH">"Chaos Wormhole"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void Salts"</Ingredients>
+<AreaOfEffect>"2 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_CORROSIONBLOOM">
+<Description language="ENGLISH">"Corrosionbloom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Common, corrosive compounds"</Ingredients>
+<AreaOfEffect>"6 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DARKEN_REFLECTION">
+<Description language="ENGLISH">"Darken Reflection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air and earth sublimates*"</Ingredients>
+<AreaOfEffect>"10 yards diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ENCHANT_LESSER_ARMOR">
+<Description language="ENGLISH">"Enchant Lesser Armor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"2 MP per armor enchanted"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Essential Earths*"</Ingredients>
+<AreaOfEffect>"1 item per 2 MP"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ENCHANT_LESSER_WEAPON">
+<Description language="ENGLISH">"Enchant Lesser Weapon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Essential Earths*"</Ingredients>
+<AreaOfEffect>"1 weapon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_ENSORCEL_MINDS">
+<Description language="ENGLISH">"Ensorcel Minds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Deleriants"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_EXCITE_TERROR">
+<Description language="ENGLISH">"Excite Terror"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FREEZE_MIND">
+<Description language="ENGLISH">"Freeze Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Deleriants"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_GREATER_CIRCLE">
+<Description language="ENGLISH">"Greater Circle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6 (+ 4MP per each 24-hour period of extended duration)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"Area 4x4 yards square, 3 yards high"</AreaOfEffect>
+<Resistance>"NA"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_PRECIPITATE_FIERY_PLASM">
+<Description language="ENGLISH">"Precipitate Fiery Plasm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"2 measures each Void Salts and Fire sublimates"</Ingredients>
+<AreaOfEffect>"6 yard by 4 yard area"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_PRECIPITATE_PLASM_BRIDGE">
+<Description language="ENGLISH">"Precipitate Plasm Bridge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Touch of caster's focus"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"4 measures each Void Salts and Earth sublimates"</Ingredients>
+<AreaOfEffect>"12 yard by 6 yard area"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SHATTER_BONE">
+<Description language="ENGLISH">"Shatter Bone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void Salts*, thigh bone from magickal creature"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"(Toughness + Wounds) * 5"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SPEAK_IN_MIND">
+<Description language="ENGLISH">"Speak in Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One subject each round"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_VOIDFLARE">
+<Description language="ENGLISH">"Voidflare"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_VOIDLINK_MESSAGE">
+<Description language="ENGLISH">"Voidlink Message"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Indefinite"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Void Salts"</Ingredients>
+<AreaOfEffect>"Chosen focus of caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_WINDDEFLECTION">
+<Description language="ENGLISH">"Winddeflection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air Sublimates"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_BLOCK_EMOTION">
+<Description language="ENGLISH">"Block Emotion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_CALCIFICATION">
+<Description language="ENGLISH">"Calcification"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Preserved earth elemental tissues*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_CONVULSE_AETHYR">
+<Description language="ENGLISH">"Convulse Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr salts*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DRAIN_SPIRIT">
+<Description language="ENGLISH">"Drain Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_DREADWAVE">
+<Description language="ENGLISH">"DreadWave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Deleriants (1 dose)"</Ingredients>
+<AreaOfEffect>"All subjects within range"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_FORTIFY_FLESH">
+<Description language="ENGLISH">"Fortify Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"Variable"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Ogre generative organs*, herbal condensers, aethyr salts*"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_GREATER_SQUARE">
+<Description language="ENGLISH">"Greater Square"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6 (+4 MP per each 24-hour period of extended duration)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"Area 4x4 yards square, 3 yards high"</AreaOfEffect>
+<Resistance>"NA"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_GREATER_TRIANGLE">
+<Description language="ENGLISH">"Greater Triangle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6 (+4 MP per each 24-hour period of extended duration)"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"24 hours (extendible)"</Duration>
+<Ingredients>"Void Salts*"</Ingredients>
+<AreaOfEffect>"Area 4x4 yards square, 3 yards high"</AreaOfEffect>
+<Resistance>"NA"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_IGNITE_VAPORBLOOM">
+<Description language="ENGLISH">"Ignite Vaporbloom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Air and fire sublimates*"</Ingredients>
+<AreaOfEffect>"6 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_NULL_AETHYR">
+<Description language="ENGLISH">"Null Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"Aethyr salts*, void salts*"</Ingredients>
+<AreaOfEffect>"4 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_REGENERATION">
+<Description language="ENGLISH">"Regeneration"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Troll generative organs*, aethyr salts*"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SEAL_AETHYR">
+<Description language="ENGLISH">"Seal Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"Aethyr salts*, void salts*"</Ingredients>
+<AreaOfEffect>"8 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_SPIRITWALK">
+<Description language="ENGLISH">"SpiritWalk"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8 (6 per extension)"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+6 minutes (extendible)"</Duration>
+<Ingredients>"Aethyr Salts*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_STRENGTHEN_MIND">
+<Description language="ENGLISH">"Strengthen Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 hours"</Duration>
+<Ingredients>"Air, fire, water, earth herbal condensers and 1 dose deleriant"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="BTC1-SPELL_VOIDTRAVEL">
+<Description language="ENGLISH">"VoidTravel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts* (1 measure per focus treated)"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

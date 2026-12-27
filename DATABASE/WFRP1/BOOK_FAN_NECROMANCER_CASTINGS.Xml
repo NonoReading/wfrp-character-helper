@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NEC1"</CODE_BOOK>
+<BOOK>"BOOK FAN NECROMANCER CASTINGS"</BOOK>
+<BOOKNAME>"FAN NECROMANCER CASTINGS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="NEC1-SPELL_ANIMATE_CORPSE">
+<Description language="ENGLISH">"Animate Corpse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"Anima mundi*, void salts*, preserved humanoid blood"</Ingredients>
+<AreaOfEffect>"One humanoid corpse"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_ANIMATE_LESSER_SKELETON">
+<Description language="ENGLISH">"Animate Lesser Skeleton"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"Anima mundi*, void salts*, preserved humanoid blood"</Ingredients>
+<AreaOfEffect>"One humanoid skeleton"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_BANISH_HAUNT_SPECTRE">
+<Description language="ENGLISH">"Banish Haunt/Spectre"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*, aethyr salts*, graveroot condenser"</Ingredients>
+<AreaOfEffect>"One haunt or spectre"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_DISRUPT_ANIMATION">
+<Description language="ENGLISH">"Disrupt Animation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr salts*, graveroot condenser"</Ingredients>
+<AreaOfEffect>"One lesser skeleton or animated corpse"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_FEIGN_DEATH">
+<Description language="ENGLISH">"Feign Death"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 hours"</Duration>
+<Ingredients>"Zombie flesh calcinate"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_FOUNTAIN_OF_BLOOD">
+<Description language="ENGLISH">"Fountain of Blood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>"Earth sublimate*, leech-bloodworm compound"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_GASH_SPIRIT_MINOR">
+<Description language="ENGLISH">"Gash Spirit Minor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Deleriant (1/20 dose), aethyr salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_GHOSTLY_SHROUD">
+<Description language="ENGLISH">"Ghostly Shroud"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"See text"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyrial undead essences*"</Ingredients>
+<AreaOfEffect>"One victim per round"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SEAL_WOUND">
+<Description language="ENGLISH">"Seal Wound"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr salts*, anima mundi*"</Ingredients>
+<AreaOfEffect>"One hit location"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SENSE_LIFE">
+<Description language="ENGLISH">"Sense Life"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Aethyr salts*, preserved undead essences*"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SPIRITWARD">
+<Description language="ENGLISH">"Spiritward"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriant (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_ANIMATE_GREATER_SKELETON">
+<Description language="ENGLISH">"Animate Greater Skeleton"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"See below"</Duration>
+<Ingredients>"Anima mundi*, void salts*, earth sublimates*, preserved humanoid blood"</Ingredients>
+<AreaOfEffect>"One skeleton of a zombie"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_CAPTURE_HUMANOID_SPIRIT">
+<Description language="ENGLISH">"Capture Humanoid Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"1 (4 if captured from void; 10 if bound as a greater haunt)"</MagicPoints>
+<Range>"BMP yards (see Magick Effects)"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>"Aethyr salts*, void salts*, deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One humanoid spirit"</AreaOfEffect>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_CREATE_ZOMBIE">
+<Description language="ENGLISH">"Create Zombie"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Aethyr salt*, manbane and graveroot"</Ingredients>
+<AreaOfEffect>"One humanoid corpse and spirit"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_DAUNT_SPIRIT">
+<Description language="ENGLISH">"Daunt Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Caster's focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriant (1/20 dose), graveroot"</Ingredients>
+<AreaOfEffect>"BMP yards radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_DIRE_SURGERY">
+<Description language="ENGLISH">"Dire Surgery"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Anima mundi*, preserved humanoid blood, earth sublimates*"</Ingredients>
+<AreaOfEffect>"One hit location"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_DISRUPT_ZOMBIE_GREATER_SKELETON">
+<Description language="ENGLISH">"Disrupt Zombie/Greater Skeleton"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr salts*, graveroot"</Ingredients>
+<AreaOfEffect>"One zombie or greater skeleton"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_EVIL_EYE">
+<Description language="ENGLISH">"Evil Eye"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"4 yards"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Deleriants (1/20 dose), aethyr salts*"</Ingredients>
+<AreaOfEffect>"One humanoid being"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SPECTRAL_TOUCH">
+<Description language="ENGLISH">"Spectral Touch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"2d6 turns"</Duration>
+<Ingredients>"Aethyr salts*, spectral essences*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_VAMPIRIC_WIND">
+<Description language="ENGLISH">"Vampiric Wind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr salts*"</Ingredients>
+<AreaOfEffect>"10 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_VOIDSEND_SPIRIT_COMMUNICATION">
+<Description language="ENGLISH">"Voidsend Spirit Communication"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void salts*, aethyr salts*, (anima mundi* of subject sought)"</Ingredients>
+<AreaOfEffect>"One deceased spirit"</AreaOfEffect>
+<Resistance>"Automatic if so desired"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_WITHER_LIFE">
+<Description language="ENGLISH">"Wither Life"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr salts*, anima mundi*, graveroot"</Ingredients>
+<AreaOfEffect>"One living being or plant"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_ANNIHILATE_ANIMATED_UNDEAD">
+<Description language="ENGLISH">"Annihilate Animated Undead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"Focus"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"4 measures aethyr salts*, graveroot"</Ingredients>
+<AreaOfEffect>"BMP yards radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_CREATE_LESSER_GOLEM">
+<Description language="ENGLISH">"Create Lesser Golem"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One humanoid corpse and one humanoid spirit"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_CREATE_WIGHT">
+<Description language="ENGLISH">"Create Wight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Aethyr salts*, void salts*, anima mundi*"</Ingredients>
+<AreaOfEffect>"One spirit of a deceased humanoid"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_GASH_SPIRIT_MAJOR">
+<Description language="ENGLISH">"Gash Spirit Major"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Deleriant (1 dose), 4 measures aethyr salts*"</Ingredients>
+<AreaOfEffect>"All humanoids within range"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_HAND_OF_THE_WRAITH">
+<Description language="ENGLISH">"Hand of the Wraith"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr Salts*, preserved wraith essences*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_PRESERVE_VITALITY">
+<Description language="ENGLISH">"Preserve Vitality"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 day"</Duration>
+<Ingredients>"4 measures fresh, healthy blood of caster's species, 2 measures anima mundi*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SEVER_SPIRIT">
+<Description language="ENGLISH">"Sever Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1 dose), aethyr salts*"</Ingredients>
+<AreaOfEffect>"One humanoid"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SOUL_SLAVE">
+<Description language="ENGLISH">"Soul Slave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Deleriants (1 dose), aethyr salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_BLIGHT_LIFE">
+<Description language="ENGLISH">"Blight Life"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Caster's focus"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"4 measures aethyr salt*, anima mundi*, graveroot"</Ingredients>
+<AreaOfEffect>"8 yards radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_CREATE_GREATER_GOLEM">
+<Description language="ENGLISH">"Create Greater Golem"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One humanoid corpse and its associated humanoid spirit"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_DESICCATE_FLESH">
+<Description language="ENGLISH">"Desiccate Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 hours"</Duration>
+<Ingredients>"Aethyr salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"Toughness"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_LICHELIFE">
+<Description language="ENGLISH">"Lichelife"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"30"</MagicPoints>
+<Range>"Contact with host body"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"Caster and host"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_POSSESSION">
+<Description language="ENGLISH">"Possession"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards of caster's focus"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Aethyr salts*, anima mundi*, deleriants (1 dose)"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_STEAL_VITALITY">
+<Description language="ENGLISH">"Steal Vitality"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"2 measures aethyr salts*, earth essences*, deleriants (1 dose)"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SUMMON_KNOWN_SPIRIT">
+<Description language="ENGLISH">"Summon Known Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards (see Magick Effects)"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"Void salts*, aethyr salts*, (anima mundi* of subject sought)"</Ingredients>
+<AreaOfEffect>"One spirit of a deceased humanoid"</AreaOfEffect>
+<Resistance>"Automatic if desired"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_SUSPEND_ANIMATION">
+<Description language="ENGLISH">"Suspend Animation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1d6+3 days"</Duration>
+<Ingredients>"Aethyr salts*, herbal earth condensers*"</Ingredients>
+<AreaOfEffect>"One creature"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="NEC1-SPELL_WEEPING_WOUNDS">
+<Description language="ENGLISH">"Weeping Wounds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"Caster's focus"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Aethyr salts*, earth sublimates*, leech-bloodworm compound"</Ingredients>
+<AreaOfEffect>"6 yards radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

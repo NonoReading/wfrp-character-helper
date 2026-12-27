@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SCHEMA_WFRP2.xsd
+  Schema of DATABASE/WFRP2/*.Xml (WFRP V2).
+  It INCLUDES SCHEMA_COMMON.xsd: the V2 data that has the same shape as in V4 (characteristics,
+  skills, talents) uses the V4 blocks (DATA_ATTRIBUT, DATA_SKILL, DATA_TALENT); only the
+  V2-specific additions remain here (single-level career, spells, equipment, races).
+
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+  <xs:include schemaLocation="SCHEMA_COMMON.xsd"/>
+
+  <xs:complexType name="CareerV2Type">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Explanation" type="LangString"/>
+      <!-- Profiles as text, as in the book: non-zero gains only ("WS +5%, Ag +5%"), "-" if none. -->
+      <xs:element name="MainProfile" type="xs:string"/>
+      <xs:element name="SecondaryProfile" type="xs:string"/>
+      <!-- Advance scheme as data: one line per non-zero gain of the two profiles, name =
+           characteristic (RULES-ATTR_*), value as in the book (5 = +5 %, 2 = +2 Wounds). -->
+      <xs:element name="Advances" minOccurs="0">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="Advance" maxOccurs="unbounded">
+              <xs:complexType>
+                <xs:simpleContent>
+                  <xs:extension base="xs:string">
+                    <xs:attribute name="name" type="xs:string" use="required"/>
+                  </xs:extension>
+                </xs:simpleContent>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+      <!-- Plain-text lists, as the book gives them ("A or B" kept). -->
+      <!-- Absent when the book gives none (Daemon Prince, careers without equipment). -->
+      <xs:element name="Skills" type="xs:string" minOccurs="0"/>
+      <xs:element name="Talents" type="xs:string" minOccurs="0"/>
+      <xs:element name="Trappings" type="xs:string" minOccurs="0"/>
+      <!-- Structured starting equipment (V4 form: Item name=code or text, level "1", optional quantity), entered for a few careers. -->
+      <!-- Starting money in coins (formula in gold crowns: "15CO", "1d10CO"), in place of the "15 gc" lines of the equipment. -->
+      <xs:element name="StartMoney" type="xs:string" minOccurs="0"/>
+      <xs:element name="SUBCHAPTER_ITEM" type="SubchapterItem" minOccurs="0"/>
+      <!-- Career skills and talents as codes: Skill/Talent name=code ("A/B" = choice, "CODE_*" = to be chosen), value "1". -->
+      <xs:element name="SUBCHAPTER_SKILL" type="SubchapterSkill" minOccurs="0"/>
+      <xs:element name="SUBCHAPTER_TALENT" type="SubchapterTalent" minOccurs="0"/>
+      <!-- No entries or exits in the career: the links between careers are in DATA_CAREER_LINK_V2. -->
+      <!-- "1" for the 60 BASIC careers of the Core (Table 3-2); absent otherwise. -->
+      <xs:element name="Basic" type="xs:string" minOccurs="0"/>
+      <!-- Source book of a career reprinted in the Career Compendium: "ToS 194". -->
+      <xs:element name="Source" type="xs:string" minOccurs="0"/>
+      <!-- Races (or ethnic groups) the career is open to: one Specie per race code (Codex Greenskins: CGRK-SPECIE_*). -->
+      <xs:element name="Specie" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="Page" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataCareerV2Type">
+    <xs:sequence>
+      <xs:element name="Career" type="CareerV2Type" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- CAREER 1 > CAREER 2 LINK (same principle as in V1): one moves from the career name (code) to the one whose code is the value. Entries = links that arrive, exits = links that leave. A link is stored in the book that brings the most recent career. -->
+  <xs:complexType name="CareerLinkV2Type">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="DataCareerLinkV2Type">
+    <xs:sequence>
+      <xs:element name="Link" type="CareerLinkV2Type" minOccurs="0" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- V2 skill (Core, chapter IV): everything as text. Description = name, Explanation = text of the book. -->
+  <!-- V2 skill: V4 form (SkillType) plus RelatedTalents, specific to V2. V2 talents
+       use TalentType of SCHEMA_COMMON.xsd as is. -->
+  <xs:complexType name="SkillV2Type">
+    <xs:sequence>
+      <!-- Empty for a skill without a fixed characteristic (Trade Various): WinLivre does not write the empty tag. -->
+      <xs:element name="Attribut" type="PlainString" minOccurs="0"/>
+      <!-- Same meaning as in SkillType (SCHEMA_COMMON.xsd): "1" on the generic entry = free specialisation. -->
+      <xs:element name="FreeSpecialisation" type="PlainString" minOccurs="0"/>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Explanation" type="LangString" minOccurs="0"/>
+      <xs:element name="Basic" type="PlainString" minOccurs="0"/>
+      <xs:element name="RelatedTalents" type="PlainString" minOccurs="0"/>
+      <xs:element name="Page" type="PlainString" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataSkillV2Type">
+    <xs:sequence>
+      <xs:element name="Skill" type="SkillV2Type" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="SpellV2Type">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Explanation" type="LangString"/>
+      <xs:element name="Lore" type="xs:string"/>
+      <xs:element name="CastingNumber" type="xs:string"/>
+      <xs:element name="CastingTime" type="xs:string"/>
+      <xs:element name="Ingredient" type="xs:string"/>
+      <xs:element name="Page" type="xs:string" minOccurs="0"/>
+      <xs:element name="SpellLists" type="xs:string" minOccurs="0"/>
+      <!-- Tome of Salvation: duration, range and cult (empty for the prayers of all priests) -->
+      <xs:element name="Duration" type="xs:string" minOccurs="0"/>
+      <xs:element name="Range" type="xs:string" minOccurs="0"/>
+      <xs:element name="Cult" type="xs:string" minOccurs="0"/>
+      <!-- Rituals (Lore "Rituals"): fields specific to a ritual sheet -->
+      <xs:element name="RitualType" type="xs:string" minOccurs="0"/>
+      <xs:element name="ArcaneLanguage" type="xs:string" minOccurs="0"/>
+      <xs:element name="MagicMin" type="xs:string" minOccurs="0"/>
+      <xs:element name="XPCost" type="xs:string" minOccurs="0"/>
+      <xs:element name="Conditions" type="xs:string" minOccurs="0"/>
+      <xs:element name="Consequences" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataSpellV2Type">
+    <xs:sequence>
+      <xs:element name="SpellV2" type="SpellV2Type" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:complexType name="EquipmentV2Type">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Category" type="xs:string"/>
+      <xs:element name="SubCategory" type="xs:string" minOccurs="0"/>
+      <xs:element name="Cost" type="xs:string" minOccurs="0"/>
+      <xs:element name="CostWeek" type="xs:string" minOccurs="0"/>
+      <xs:element name="Share" type="xs:string" minOccurs="0"/>
+      <xs:element name="Encumbrance" type="xs:string" minOccurs="0"/>
+      <xs:element name="Group" type="xs:string" minOccurs="0"/>
+      <xs:element name="Damage" type="xs:string" minOccurs="0"/>
+      <xs:element name="Range" type="xs:string" minOccurs="0"/>
+      <xs:element name="Reload" type="xs:string" minOccurs="0"/>
+      <xs:element name="Qualities" type="xs:string" minOccurs="0"/>
+      <xs:element name="Locations" type="xs:string" minOccurs="0"/>
+      <xs:element name="ArmourPoints" type="xs:string" minOccurs="0"/>
+      <xs:element name="Availability" type="xs:string" minOccurs="0"/>
+      <xs:element name="Profile" type="xs:string" minOccurs="0"/>
+      <xs:element name="Skills" type="xs:string" minOccurs="0"/>
+      <xs:element name="Talents" type="xs:string" minOccurs="0"/>
+      <xs:element name="SpecialRules" type="xs:string" minOccurs="0"/>
+      <xs:element name="Note" type="xs:string" minOccurs="0"/>
+      <xs:element name="Page" type="xs:string" minOccurs="0"/>
+      <!-- Potions (Realms of Sorcery): crafting -->
+      <xs:element name="LagTime" type="xs:string" minOccurs="0"/>
+      <xs:element name="Volatility" type="xs:string" minOccurs="0"/>
+      <xs:element name="IngredientCost" type="xs:string" minOccurs="0"/>
+      <xs:element name="IngredientLocale" type="xs:string" minOccurs="0"/>
+      <xs:element name="IngredientDifficulty" type="xs:string" minOccurs="0"/>
+      <xs:element name="CreationDifficulty" type="xs:string" minOccurs="0"/>
+      <xs:element name="CreationTime" type="xs:string" minOccurs="0"/>
+      <!-- Magic items (Realms of Sorcery) -->
+      <xs:element name="AcademicKnowledge" type="xs:string" minOccurs="0"/>
+      <xs:element name="Powers" type="xs:string" minOccurs="0"/>
+      <xs:element name="SideEffects" type="xs:string" minOccurs="0"/>
+      <xs:element name="History" type="xs:string" minOccurs="0"/>
+      <!-- Runes (Realms of Sorcery, chapter VIII) -->
+      <xs:element name="RuneType" type="xs:string" minOccurs="0"/>
+      <xs:element name="InscriptionNumber" type="xs:string" minOccurs="0"/>
+      <xs:element name="Empowerment" type="xs:string" minOccurs="0"/>
+      <xs:element name="PermanentEffect" type="xs:string" minOccurs="0"/>
+      <xs:element name="TemporaryEffect" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataEquipmentV2Type">
+    <xs:sequence>
+      <xs:element name="EquipmentV2" type="EquipmentV2Type" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Marks of the Gods (Tome of Salvation, optional rule p.242-247): divine mutations, same
+       principle as DATA_CORRUPTION_TABLE_PHYSICAL/MENTAL of V4, but one table PER GOD. Lore = the
+       divine lore (label RULES-SPELLV2_LORE_OF_*); it designates the character's table through its
+       Divine Lore talent. Numeric and permanent effects are ModifyCarac; the rest is text. -->
+  <xs:complexType name="DivineMarkEntryType">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Explanation" type="LangString"/>
+      <xs:element name="Lore" type="xs:string"/>
+      <xs:group ref="ModificateursEffets" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="Page" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="name" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataCorruptionTableDivineType">
+    <xs:annotation>
+      <xs:documentation xml:lang="en">MARKS OF THE GODS (Tome of Salvation): catalogue, one Corruption per mark, name = code, Lore = divine lore (RULES-SPELLV2_LORE_OF_*), which designates the character's table through its Divine Lore talent.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Corruption" type="DivineMarkEntryType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- D100 range -> code of a mark, for a given divine lore. -->
+  <xs:complexType name="DivineMarkChanceType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+        <xs:attribute name="lore" type="xs:string" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="DataCorruptionDivineChanceType">
+    <xs:annotation>
+      <xs:documentation xml:lang="en">D100 RANGES OF THE MARKS OF THE GODS: one Chance per range (name) and per lore (lore attribute), value = code of a Corruption of DATA_CORRUPTION_TABLE_DIVINE.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Chance" type="DivineMarkChanceType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Chaos Mutations (Tome of Corruption, chapter III, table 3-1 p.28-29): a single D1000 roll.
+       Description = name, Explanation = text of the mutation, Fear = fear points (text: "1", "0-1",
+       "1/2/3", "Varies"), MutationType = "Single" or "Multiple N" (number of takings), Variations = variants
+       and sub-tables as text, Cosmetic = "1" for a purely cosmetic mutation. Numeric effects
+       without dice remain to be read into ModifyCarac (not yet filled). -->
+  <xs:complexType name="MutationEntryType">
+    <xs:sequence>
+      <xs:element name="Description" type="LangString"/>
+      <xs:element name="Explanation" type="LangString"/>
+      <xs:element name="Fear" type="xs:string"/>
+      <xs:element name="MutationType" type="xs:string" minOccurs="0"/>
+      <xs:element name="MutationBase" type="xs:string" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation xml:lang="en">Mutation with different effects depending on the number of the taking (Growth, Shrink): the entries of rank 2, 3... carry the code of the base mutation here. They do NOT appear in the chance table; their order in the book gives the rank (the 1st linked entry = 2nd taking). At taking N, the character receives the entry of rank N; the effects of the takings add up.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="Variations" type="LangString" minOccurs="0"/>
+      <xs:element name="Cosmetic" type="xs:string" minOccurs="0"/>
+      <xs:group ref="ModificateursEffets" minOccurs="0" maxOccurs="unbounded"/>
+      <xs:element name="Page" type="xs:string" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="name" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataCorruptionTableMutationType">
+    <xs:annotation>
+      <xs:documentation xml:lang="en">CHAOS MUTATIONS (Tome of Corruption, table 3-1): catalogue, one Corruption per mutation, name = code. Fear = fear points (text), MutationType = Single or Multiple N, Cosmetic = 1 if cosmetic, MutationBase = base mutation of a taking of rank 2, 3... (Growth, Shrink).</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Corruption" type="MutationEntryType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- D1000 range (name attribute, "001-005") -> code of a mutation. Optional lore attribute: absent for
+       table 3-1, name of the god (Khorne, Nurgle, Slaanesh, Tzeentch) for tables 3-2 to 3-5 (d100 ranges). -->
+  <xs:complexType name="MutationChanceType">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+        <xs:attribute name="lore" type="xs:string" use="optional"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="DataCorruptionMutationChanceType">
+    <xs:annotation>
+      <xs:documentation xml:lang="en">CHAOS MUTATION RANGES: one Chance per range (name, 001-005 for the d1000 of table 3-1; lore attribute = god for the d100 tables 3-2 to 3-5), value = code of a Corruption of DATA_CORRUPTION_TABLE_MUTATION.</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="Chance" type="MutationChanceType" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <xs:element name="DATA_BOOK">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="CODE_BOOK" type="xs:string"/>
+        <xs:element name="BOOK" type="xs:string"/>
+        <xs:element name="BOOKNAME" type="xs:string" minOccurs="0"/>
+        <xs:element name="language" type="xs:string"/>
+        <xs:element name="VERSION" type="xs:string"/>
+        <xs:element name="OFFICIAL" type="xs:string"/>
+        <xs:element name="COMPLETE" type="xs:string"/>
+        <xs:element name="DISCLAIMER" type="xs:string" minOccurs="0"/>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DATA_CAREER" type="DataCareerV2Type"/>
+          <xs:element name="DATA_CAREER_LINK_V2" type="DataCareerLinkV2Type"/>
+          <xs:element name="DATA_ATTRIBUT" type="DataAttributType"/>
+          <xs:element name="DATA_SKILL" type="DataSkillV2Type"/>
+          <xs:element name="DATA_SKILL_SPECIALIZATION" type="DataSkillSpecializationType"/>
+          <xs:element name="DATA_TALENT" type="DataTalentType"/>
+          <xs:element name="DATA_TALENT_SPECIALIZATION" type="DataTalentSpecializationType"/>
+          <xs:element name="DATA_SPELL_V2" type="DataSpellV2Type"/>
+          <xs:element name="DATA_SPELL_TALENT" type="DataSpellTalentType"/>
+          <xs:element name="DATA_EQUIPMENT_V2" type="DataEquipmentV2Type"/>
+          <xs:element name="DATA_LABEL" type="DataLabelType"/>
+          <xs:element name="DATA_CONDITION" type="DataConditionType"/>
+          <xs:element name="DATA_WEAPON_BONUS" type="DataWeaponBonusType"/>
+          <xs:element name="DATA_WEAPON" type="DataWeaponType"/>
+          <xs:element name="DATA_ARMOR" type="DataArmorType"/>
+          <xs:element name="DATA_ARMOR_BONUS" type="DataArmorBonusType"/>
+          <xs:element name="DATA_SPECIE" type="DataSpecieType"/>
+          <xs:element name="DATA_RACE" type="DataRaceType"/>
+          <xs:element name="DATA_RANDOM_TALENT" type="DataRandomTalentType"/>
+          <xs:element name="DATA_PERSONAL_TABLE" type="DataPersonalTableType"/>
+          <xs:element name="DATA_RULE" type="DataRuleType"/>
+          <xs:element name="DATA_RULE_SPECIE" type="DataRuleSpecieType"/>
+          <xs:element name="DATA_RULE_BACKGROUND" type="DataRuleBackgroundType"/>
+          <xs:element name="DATA_RULE_BACKGROUND_COUNT" type="DataRuleBackgroundCountType"/>
+          <xs:element name="DATA_RULE_SKILL_ROLL" type="DataRuleSkillRollType"/>
+          <xs:element name="DATA_RULE_TALENT_ROLL" type="DataRuleTalentRollType"/>
+          <xs:element name="DATA_CAREER_ROLL" type="DataCareerRollType"/>
+          <xs:element name="DATA_CAREER_BONUS" type="DataCareerBonusType"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_DIVINE" type="DataCorruptionTableDivineType"/>
+          <xs:element name="DATA_CORRUPTION_DIVINE_CHANCE" type="DataCorruptionDivineChanceType"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_MUTATION" type="DataCorruptionTableMutationType"/>
+          <xs:element name="DATA_CORRUPTION_MUTATION_CHANCE" type="DataCorruptionMutationChanceType"/>
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

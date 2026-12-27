@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ORM1"</CODE_BOOK>
+<BOOK>"BOOK FAN ORCISH MAGIC"</BOOK>
+<BOOKNAME>"FAN ORCISH MAGIC"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Orcish Magic, Warhammer Fantasy Roleplay spells adapted by Hal 'ECHO' Eccles. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="ORM1-SPELL_EADBUTT">
+<Description language="ENGLISH">"'Eadbutt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"36 yards"</Range>
+<Duration>"instantaneous"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_MORK_SAVE_US">
+<Description language="ENGLISH">"Mork save us!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"12 yard radius"</Range>
+<Duration>"One hour/level of caster OR until caster moves"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_MORK_WANTS_YA">
+<Description language="ENGLISH">"Mork wants ya"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4 per turn"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Until caster stops or until victim escapes"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_DIE_YER_GIT">
+<Description language="ENGLISH">"Die Yer Git"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per Fire ball"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>"Ball of Sulphur"</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_I_M_WELL_ARD">
+<Description language="ENGLISH">"I'm well 'ard"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"D6x10 turns"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_EAT_DIS">
+<Description language="ENGLISH">"Eat Dis"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per ball"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_YOU_YELLA_BUGGER">
+<Description language="ENGLISH">"You yella bugger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"2D6 rounds"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_BOOOMM">
+<Description language="ENGLISH">"BOOOMM!!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_BURP_CURRY_BREATH">
+<Description language="ENGLISH">"BURP!!! curry breath"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Hand-to-Hand combat only"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>"A Large Squig curry which is hastily eaten"</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_BRAIN_BURSTA">
+<Description language="ENGLISH">"Brain Bursta"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_ERE_WE_GO">
+<Description language="ENGLISH">"'Ere we go"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"60 yards"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_FISTS_OF_GORK">
+<Description language="ENGLISH">"Fists of Gork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Hand-to-Hand"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_GAZE_OF_MORK">
+<Description language="ENGLISH">"Gaze of Mork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_THE_HAND_OF_GORK">
+<Description language="ENGLISH">"The hand of Gork"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"20 yards (moves 200 yards)"</Range>
+<Duration>"Instant (moves at M5 running)"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_DA_KRUNCH">
+<Description language="ENGLISH">"Da Krunch"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"35 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_WAAAAAGH">
+<Description language="ENGLISH">"WAAAAAGH!"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"all"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="ORM1-SPELL_DIZPEL">
+<Description language="ENGLISH">"Dizpel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

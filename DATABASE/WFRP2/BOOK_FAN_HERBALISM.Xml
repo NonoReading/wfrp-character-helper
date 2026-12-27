@@ -1,0 +1,692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"HPOW"</CODE_BOOK>
+<BOOK>"BOOK FAN HERBALISM"</BOOK>
+<BOOKNAME>"HERBALISM AND PHARMACY IN THE OLD WORLD - UNOFFICIAL SUPPLEMENT - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Herbalism and Pharmacy in the Old World, unofficial supplement by Daniel White with additional material by Erik Walraven. Fan-made material, kept for private use. Warhammer Fantasy Roleplay is (c) Copyright Games Workshop Limited."</DISCLAIMER>
+<DATA_EQUIPMENT_V2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ALDER">
+<Description language="ENGLISH">"Alder"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"14"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ANGELICA">
+<Description language="ENGLISH">"Angelica"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"14"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ANISE">
+<Description language="ENGLISH">"Anise"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"14"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_APPLE">
+<Description language="ENGLISH">"Apple"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ARNICA">
+<Description language="ENGLISH">"Arnica"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BARLEY">
+<Description language="ENGLISH">"Barley"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BASIL">
+<Description language="ENGLISH">"Basil"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BLESSED_THISTLE">
+<Description language="ENGLISH">"Blessed Thistle"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BUCKBEAN">
+<Description language="ENGLISH">"Buckbean"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BURNET_SAXIFRAGE">
+<Description language="ENGLISH">"Burnet Saxifrage"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BUTTERBUR">
+<Description language="ENGLISH">"Butterbur"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CAPER">
+<Description language="ENGLISH">"Caper"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CENTAURY">
+<Description language="ENGLISH">"Centaury"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"15"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CAMOMILE">
+<Description language="ENGLISH">"Camomile"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CHERVIL">
+<Description language="ENGLISH">"Chervil"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CHICKWEED">
+<Description language="ENGLISH">"Chickweed"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CHIVES">
+<Description language="ENGLISH">"Chives"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_COLTSFOOT">
+<Description language="ENGLISH">"Coltsfoot"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_COMMON_COMFREY">
+<Description language="ENGLISH">"Common Comfrey"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CORIANDER">
+<Description language="ENGLISH">"Coriander"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_COWBANE">
+<Description language="ENGLISH">"Cowbane"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_COWSLIP">
+<Description language="ENGLISH">"Cowslip"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CYPRESS">
+<Description language="ENGLISH">"Cypress"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"16"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_DEADLY_NIGHTSHADE">
+<Description language="ENGLISH">"Deadly Nightshade"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_DILL">
+<Description language="ENGLISH">"Dill"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ELECAMPANE">
+<Description language="ENGLISH">"Elecampane"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_FENNEL">
+<Description language="ENGLISH">"Fennel"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_FOXS_CLOTE">
+<Description language="ENGLISH">"Fox's Clote"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_FOXGLOVE">
+<Description language="ENGLISH">"Foxglove"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GARLIC">
+<Description language="ENGLISH">"Garlic"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GINGER">
+<Description language="ENGLISH">"Ginger"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GREAT_MULLEIN">
+<Description language="ENGLISH">"Great Mullein"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HAZEL_NUT">
+<Description language="ENGLISH">"Hazel Nut"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"17"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HENBANE">
+<Description language="ENGLISH">"Henbane"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HOPS">
+<Description language="ENGLISH">"Hops"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_IRIS">
+<Description language="ENGLISH">"Iris"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_JOHANNS_WORT">
+<Description language="ENGLISH">"Johann's Wort"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_JUNIPER">
+<Description language="ENGLISH">"Juniper"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_LAUREL">
+<Description language="ENGLISH">"Laurel"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_LEMON_BALM">
+<Description language="ENGLISH">"Lemon Balm"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_LILIES">
+<Description language="ENGLISH">"Lilies"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_LOVAGE">
+<Description language="ENGLISH">"Lovage"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_MALLOW">
+<Description language="ENGLISH">"Mallow"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"18"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_MARIGOLD">
+<Description language="ENGLISH">"Marigold"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_MINT">
+<Description language="ENGLISH">"Mint"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_MUGWORT">
+<Description language="ENGLISH">"Mugwort"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_NETTLE">
+<Description language="ENGLISH">"Nettle"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_NUTMEG">
+<Description language="ENGLISH">"Nutmeg"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_OAK">
+<Description language="ENGLISH">"Oak"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_POPPY">
+<Description language="ENGLISH">"Poppy"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ROCKET">
+<Description language="ENGLISH">"Rocket"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ROSEMARY">
+<Description language="ENGLISH">"Rosemary"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_ROSE">
+<Description language="ENGLISH">"Rose"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"19"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SAFFRON">
+<Description language="ENGLISH">"Saffron"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SAGE">
+<Description language="ENGLISH">"Sage"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SOAPWORT">
+<Description language="ENGLISH">"Soapwort"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SORREL">
+<Description language="ENGLISH">"Sorrel"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SOUTHERNWOOD">
+<Description language="ENGLISH">"Southernwood"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SQUILL">
+<Description language="ENGLISH">"Squill"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SWEET_MARJORAM">
+<Description language="ENGLISH">"Sweet Marjoram"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_THYME">
+<Description language="ENGLISH">"Thyme"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_VALERIAN">
+<Description language="ENGLISH">"Valerian"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_WHITE_WILLOW">
+<Description language="ENGLISH">"White Willow"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"20"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_YARROW">
+<Description language="ENGLISH">"Yarrow"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BLOODTHORN_CREEPER">
+<Description language="ENGLISH">"Bloodthorn Creeper"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BLACK_CACKLER">
+<Description language="ENGLISH">"Black Cackler"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_BLACK_HOVE">
+<Description language="ENGLISH">"Black Hove"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CAPTAINS_HEART">
+<Description language="ENGLISH">"Captain's Heart"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_CRIMSON_PEPPER_CACTUS">
+<Description language="ENGLISH">"Crimson Pepper Cactus"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_DEAD_MANS_FINGERS">
+<Description language="ENGLISH">"Dead Mans Fingers"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"21"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_DRAGON_TOOTH_LILY">
+<Description language="ENGLISH">"Dragon Tooth Lily"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HARFY">
+<Description language="ENGLISH">"Harfy"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HELLEN_AUGE">
+<Description language="ENGLISH">"Hellen-Auge"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GALENAANA">
+<Description language="ENGLISH">"Galenaana"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GELBENWURZEL">
+<Description language="ENGLISH">"Gelbenwurzel"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GESUNDHEIT">
+<Description language="ENGLISH">"Gesundheit"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GRAVEROOT">
+<Description language="ENGLISH">"Graveroot"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"22"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_GYLVIR">
+<Description language="ENGLISH">"Gylvir"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HALLORNS_REST">
+<Description language="ENGLISH">"Hallorn's Rest"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_HELTHA">
+<Description language="ENGLISH">"Heltha"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_JUCK">
+<Description language="ENGLISH">"Juck"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_JUTH">
+<Description language="ENGLISH">"Juth"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_KULPERAD">
+<Description language="ENGLISH">"Kulperad"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_LEMSANG">
+<Description language="ENGLISH">"Lemsang"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"23"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_NURGLES_CROWN">
+<Description language="ENGLISH">"Nurgle's Crown"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_PANGWOOD">
+<Description language="ENGLISH">"Pangwood"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_PECULIAR_BREW">
+<Description language="ENGLISH">"Peculiar Brew"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_PURPLE_UTTERHAT">
+<Description language="ENGLISH">"Purple Utterhat"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_REIKSTARG">
+<Description language="ENGLISH">"Reikstarg"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SALWORT">
+<Description language="ENGLISH">"Salwort"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SPIDERLEAF">
+<Description language="ENGLISH">"Spiderleaf"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_SPRITZEL">
+<Description language="ENGLISH">"Spritzel"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+<Page>"24"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_STIRLAND_BINDWEED">
+<Description language="ENGLISH">"Stirland Bindweed"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+<Page>"25"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_TOEDERLICH_ARKA">
+<Description language="ENGLISH">"Toederlich Arka"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"25"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_TRINKWORT">
+<Description language="ENGLISH">"Trinkwort"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"25"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_TELL_TALE_HEART">
+<Description language="ENGLISH">"Tell Tale Heart"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+<Page>"25"</Page>
+</EquipmentV2>
+<EquipmentV2 id="HPOW-EQUI_PLANT_THE_WALKER_PLANT">
+<Description language="ENGLISH">"The Walker Plant"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+<Page>"25"</Page>
+</EquipmentV2>
+</DATA_EQUIPMENT_V2>
+</DATA_BOOK>

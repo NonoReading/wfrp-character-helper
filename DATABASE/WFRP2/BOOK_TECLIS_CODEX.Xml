@@ -1,0 +1,975 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"TECL"</CODE_BOOK>
+<BOOK>"BOOK TECLIS CODEX"</BOOK>
+<BOOKNAME>"TECLIS CODEX - UNOFFICIAL SPELL SUPPLEMENT - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Teclis Codex (Beasts, Death, Fire, Light), unofficial Spell Supplement by Alexander J Bateman. Fan-made material, kept for private use. Warhammer Fantasy Roleplay is (c) Copyright Games Workshop Limited."</DISCLAIMER>
+<DATA_SPELL_V2>
+<SpellV2 id="TECL-SPEL_AMBER_TRANCE">
+<Description language="ENGLISH">"Amber Trance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Bead of Amber (+2)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_AMBER_WARNING">
+<Description language="ENGLISH">"The Amber Warning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"4"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A smouldering piece of Antler (+1)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_AWAKENING_OF_THE_WOOD">
+<Description language="ENGLISH">"Awakening of the Wood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A handful of Acorns (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BANE_OF_REASON">
+<Description language="ENGLISH">"Bane of Reason"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A feather found in a Blizzard (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BEAR_S_ANGER">
+<Description language="ENGLISH">"Bear’s Anger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"26"</CastingNumber>
+<CastingTime>"2 Full Action"</CastingTime>
+<Ingredient>"The Heart of a Bear (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BELLY_OF_THE_BEAR">
+<Description language="ENGLISH">"Belly of the Bear"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"3"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A spoon full of Honey (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BITING_MAELSTROM">
+<Description language="ENGLISH">"Biting Maelstrom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Necklace made of Wolf Teeth (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CURSE_OF_ANRAHEIR">
+<Description language="ENGLISH">"Curse of Anraheir"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Claw from a Manticore (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_EAGLE_S_CRY">
+<Description language="ENGLISH">"Eagle’s Cry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Bones of an Eagle (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_HUNTER_OF_SOULS">
+<Description language="ENGLISH">"Hunter of Souls"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Skull of an Animal (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_HUNTER_S_SPEAR">
+<Description language="ENGLISH">"Hunter’s Spear"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Javelin dipped in fresh Blood (+1)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_KING_OF_THE_BEASTS">
+<Description language="ENGLISH">"King of the Beasts"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"The Antlers of a Stag (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_PERFECT_HUNTER">
+<Description language="ENGLISH">"Perfect Hunter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A piece of Amber (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_QUILLS_OF_THE_BRISTLEHOG">
+<Description language="ENGLISH">"Quills of the Bristlehog"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Bristlehog Spine (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SAVAGE_BEAST_OF_HORROS">
+<Description language="ENGLISH">"Savage Beast of Horros"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"34"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"The full Pelt from a Bear (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_TANGLING_THORN">
+<Description language="ENGLISH">"Tangling Thorn"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Crown formed of Bloodsedge (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_TOTEM_SENSE">
+<Description language="ENGLISH">"Totem Sense"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A bowl of Nachtspinner venom (+3)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_VENGEFUL_HOOD">
+<Description language="ENGLISH">"Vengeful Hood"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A swatch of raw Silk (+3)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_WOLF_HUNTS">
+<Description language="ENGLISH">"The Wolf Hunts"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Pelt of a Wolf (+2)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_WRITHING_WORM">
+<Description language="ENGLISH">"The Writhing Worm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Beasts"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Wings of a Moth (+2)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_ALTER_ALLEGIANCE">
+<Description language="ENGLISH">"Alter Allegiance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A Contract signed by the Target (+3)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_AMARANTH">
+<Description language="ENGLISH">"Amaranth"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"25"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"Amaranth Blossom (+3)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BALEFIRE_OF_JUDGEMENT">
+<Description language="ENGLISH">"Balefire of Judgement"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A handful of powdered Amethyst (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_CARESS_OF_LANIPH">
+<Description language="ENGLISH">"The Caress of Laniph"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"27"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Black Rose (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_CHOKING_FOE">
+<Description language="ENGLISH">"The Choking Foe"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"Full Action + Half Action"</CastingTime>
+<Ingredient>"A Vial of Fuligan Liquid (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_DARK_HAND_OF_DEATH">
+<Description language="ENGLISH">"Dark Hand of Death"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"Ash from a Cremated Witch (+1)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_DOOM_AND_DARKNESS">
+<Description language="ENGLISH">"Doom and Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Glass of Red Wine (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_FATE_OF_BJUNA">
+<Description language="ENGLISH">"The Fate of Bjuna"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"31"</CastingNumber>
+<CastingTime>"3 Full actions"</CastingTime>
+<Ingredient>"The Heart of a Raven (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_FORTITUDE">
+<Description language="ENGLISH">"Fortitude"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"Ash gathered from a Pyre (+1)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_HOLSEHER_S_MIND_LINK">
+<Description language="ENGLISH">"Holseher's Mind Link"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Carrion Bird’s Tongue (+1)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_IYRTU_S_EMBRACE">
+<Description language="ENGLISH">"Iyrtu’s Embrace"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"Ivy cut from a Tombstone (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_PURPLE_SUN_OF_XEREUS">
+<Description language="ENGLISH">"Purple Sun of Xereus"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"35"</CastingNumber>
+<CastingTime>"3 Full Actions"</CastingTime>
+<Ingredient>"A Corundum Globe full of Incense (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SOUL_SHARE">
+<Description language="ENGLISH">"Soul Share"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A ring beset with an Amethyst (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SOUL_STEEL">
+<Description language="ENGLISH">"Soul Steel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A broken Blacksmith’s Hammer (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SPEED_OF_LYKOS">
+<Description language="ENGLISH">"Speed of Lykos"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A miniature Silver Dagger (+2)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SPIRIT_CONTROL">
+<Description language="ENGLISH">"Spirit Control"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"29"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A full sized coffin (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_STEAL_SOUL">
+<Description language="ENGLISH">"Steal Soul"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A small Silver Skull (+2)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_WALKING_DEATH">
+<Description language="ENGLISH">"Walking Death"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"27"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"Jewellery from a Wight’s Grave (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_WHISPERED_WARNINGS">
+<Description language="ENGLISH">"Whispered Warnings"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A Guardsman’s Skull (+2)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_WILD_KIN_OF_ZANDOX">
+<Description language="ENGLISH">"Wild Kin of Zandox"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Death"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Stiffened Velvet Tube (+3)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_ASHEN_PATH">
+<Description language="ENGLISH">"The Ashen Path"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Leather Boot (+1)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BRIGHT_KEY">
+<Description language="ENGLISH">"Bright Key"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"A Silver Key (+3)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BURNING_FEVER">
+<Description language="ENGLISH">"Burning Fever"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A pound of Black Pepper or Spice (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_BURNING_HEAD">
+<Description language="ENGLISH">"The Burning Head"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Fire Blackened Skull (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CRIMSON_BANDS">
+<Description language="ENGLISH">"Crimson Bands"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"25"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Ring of Copper (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_FIRES_OF_PASSION">
+<Description language="ENGLISH">"Fires of Passion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"1 Full Action"</CastingTime>
+<Ingredient>"A shot of a Strong Spirit (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_FLAMENSTRIKE_S_FLIGHT">
+<Description language="ENGLISH">"Flamenstrike’s Flight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Dragon Statue (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_FLAMING_HANDS">
+<Description language="ENGLISH">"Flaming Hands"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"Metal scraped from a Poker (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_FLAMESTORM">
+<Description language="ENGLISH">"Flamestorm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"34"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A Bone from a Bright Mage (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_GLAMOUR_OF_FIRE">
+<Description language="ENGLISH">"Glamour of Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"9"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A dish of lit Alcohol (+1)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_HEISSFEUER_S_APOCALYPTIC_ASCENT">
+<Description language="ENGLISH">"Heissfeuer's Apocalyptic Ascent"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Jacinth Gemstone (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_IGNITE_MISSILES">
+<Description language="ENGLISH">"Ignite Missiles"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A vial of Oil infused with Sulphur (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_OPEN_THE_WINDOW">
+<Description language="ENGLISH">"Open the Window"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Key that fits no lock (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_PIERCING_BOLTS_OF_BURNING">
+<Description language="ENGLISH">"Piercing Bolts of Burning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"33"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"Arrow Head of Thrice-Forged Steel (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_POWER_OF_AQSHY">
+<Description language="ENGLISH">"Power of Aqshy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"An Aqshy Candle (+1)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_POWER_OF_THE_PHOENIX">
+<Description language="ENGLISH">"Power of the Phoenix"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Heart of a Firebird (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_PYROKINESIS">
+<Description language="ENGLISH">"Pyrokinesis"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"Varies"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"An iron Poker (+1)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SANGUINE_SWORDS">
+<Description language="ENGLISH">"Sanguine Swords"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"Six Miniature Scimitars (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_SWIFT_WIND">
+<Description language="ENGLISH">"Swift Wind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"a powdered Ruby (+2)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_WINGS_OF_FIRE">
+<Description language="ENGLISH">"Wings of Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Fire"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A Firebird's Feather (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_ABULLA_S_SNARE">
+<Description language="ENGLISH">"Abulla’s Snare"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"Ithilmar Wire (+2)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BANISH_FEAR">
+<Description language="ENGLISH">"Banish Fear"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"The Heart of a Lion (+2)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BARRIER_OF_LIGHT">
+<Description language="ENGLISH">"Barrier of Light"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Lizard’s Tail (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_BIND_DAEMON">
+<Description language="ENGLISH">"Bind Daemon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Gold Circlet (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CLAW_OF_APEK">
+<Description language="ENGLISH">"Claw of Apek"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Silver-plated Bird’s Talon (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CLEANSING_FLARE">
+<Description language="ENGLISH">"Cleansing Flare"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A silver sculpture of a Hand (+3)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CONVERSING_CANDLE">
+<Description language="ENGLISH">"Conversing Candle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"3"</CastingNumber>
+<CastingTime>"Special"</CastingTime>
+<Ingredient>"A silver Saucer (+1)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_CREVASSE">
+<Description language="ENGLISH">"Crevasse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"1 to 10 Half Actions"</CastingTime>
+<Ingredient>"An alabaster Dragon Statue (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_DAGGERS_OF_BANISHMENT">
+<Description language="ENGLISH">"Daggers of Banishment"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A miniature Silver Dagger (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_DEATHLY_SHARDS">
+<Description language="ENGLISH">"Deathly Shards"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A piece of broken Glass (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_DEFANG_THE_COBRA">
+<Description language="ENGLISH">"Defang the Cobra"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Snake’s Fang (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_DWELLERS_BELOW">
+<Description language="ENGLISH">"The Dwellers Below"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"25"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A six-holed Ivory Flute (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_HANDS_OF_KARKORA">
+<Description language="ENGLISH">"Hands of Karkora"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Hand formed from silver (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_LAMP_OF_LEARNING">
+<Description language="ENGLISH">"Lamp of Learning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"1 Minute"</CastingTime>
+<Ingredient>"Pint of Best Craftsmanship Lamp Oil (+2)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_THE_LIGHT_OF_BATTLE">
+<Description language="ENGLISH">"The Light of Battle"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Lumen Stone (+3)"</Ingredient>
+<Page>"5"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_MACE_OF_YEARS">
+<Description language="ENGLISH">"Mace of Years"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"An Hourglass (+2)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_NET_OF_AMYNTOK">
+<Description language="ENGLISH">"Net of Amyntok"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Fishing Net (+2)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_PHA_S_ILLUMINATION">
+<Description language="ENGLISH">"Pha’s Illumination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Golden Crook (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_REGENERATION">
+<Description language="ENGLISH">"Regeneration"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"27"</CastingNumber>
+<CastingTime>"3 Full Actions"</CastingTime>
+<Ingredient>"Bone Marrow from a Stone Troll (+3)"</Ingredient>
+<Page>"6"</Page>
+</SpellV2>
+<SpellV2 id="TECL-SPEL_RESTORE_LIFE">
+<Description language="ENGLISH">"Restore Life"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Lore of Light"</Lore>
+<CastingNumber>"33"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A fossilised Leaf (+3)"</Ingredient>
+<Page>"7"</Page>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="TECL-SPEL_AMBER_TRANCE">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_AMBER_WARNING">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_AWAKENING_OF_THE_WOOD">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BANE_OF_REASON">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BEAR_S_ANGER">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BELLY_OF_THE_BEAR">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BITING_MAELSTROM">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CURSE_OF_ANRAHEIR">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_EAGLE_S_CRY">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_HUNTER_OF_SOULS">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_HUNTER_S_SPEAR">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_KING_OF_THE_BEASTS">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_PERFECT_HUNTER">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_QUILLS_OF_THE_BRISTLEHOG">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SAVAGE_BEAST_OF_HORROS">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_TANGLING_THORN">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_TOTEM_SENSE">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_VENGEFUL_HOOD">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_WOLF_HUNTS">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_WRITHING_WORM">
+<Talent>"RULES-T_ARCANE_LORE__BEASTS"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_ALTER_ALLEGIANCE">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_AMARANTH">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BALEFIRE_OF_JUDGEMENT">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_CARESS_OF_LANIPH">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_CHOKING_FOE">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_DARK_HAND_OF_DEATH">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_DOOM_AND_DARKNESS">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_FATE_OF_BJUNA">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_FORTITUDE">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_HOLSEHER_S_MIND_LINK">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_IYRTU_S_EMBRACE">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_PURPLE_SUN_OF_XEREUS">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SOUL_SHARE">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SOUL_STEEL">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SPEED_OF_LYKOS">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SPIRIT_CONTROL">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_STEAL_SOUL">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_WALKING_DEATH">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_WHISPERED_WARNINGS">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_WILD_KIN_OF_ZANDOX">
+<Talent>"RULES-T_ARCANE_LORE__DEATH"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_ASHEN_PATH">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BRIGHT_KEY">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BURNING_FEVER">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_BURNING_HEAD">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CRIMSON_BANDS">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_FIRES_OF_PASSION">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_FLAMENSTRIKE_S_FLIGHT">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_FLAMING_HANDS">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_FLAMESTORM">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_GLAMOUR_OF_FIRE">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_HEISSFEUER_S_APOCALYPTIC_ASCENT">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_IGNITE_MISSILES">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_OPEN_THE_WINDOW">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_PIERCING_BOLTS_OF_BURNING">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_POWER_OF_AQSHY">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_POWER_OF_THE_PHOENIX">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_PYROKINESIS">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SANGUINE_SWORDS">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_SWIFT_WIND">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_WINGS_OF_FIRE">
+<Talent>"RULES-T_ARCANE_LORE__FIRE"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_ABULLA_S_SNARE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BANISH_FEAR">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BARRIER_OF_LIGHT">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_BIND_DAEMON">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CLAW_OF_APEK">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CLEANSING_FLARE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CONVERSING_CANDLE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_CREVASSE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_DAGGERS_OF_BANISHMENT">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_DEATHLY_SHARDS">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_DEFANG_THE_COBRA">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_DWELLERS_BELOW">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_HANDS_OF_KARKORA">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_LAMP_OF_LEARNING">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_THE_LIGHT_OF_BATTLE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_MACE_OF_YEARS">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_NET_OF_AMYNTOK">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_PHA_S_ILLUMINATION">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_REGENERATION">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+<Sort id="TECL-SPEL_RESTORE_LIFE">
+<Talent>"RULES-T_ARCANE_LORE__LIGHT"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+</DATA_BOOK>

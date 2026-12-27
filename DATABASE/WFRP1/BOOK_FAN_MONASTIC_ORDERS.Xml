@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"MOW1"</CODE_BOOK>
+<BOOK>"BOOK FAN MONASTIC ORDERS"</BOOK>
+<BOOKNAME>"FAN MONASTIC ORDERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 1st Edition, Monastic Orders in the Old World v2.0 (Natascha Chrobok and other authors named in each career). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="MOW1-COMP_LIBRARY_USE">
+<Description language="ENGLISH">"Library Use"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="MOW1-COMP_LITERATURE">
+<Description language="ENGLISH">"Literature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="MOW1-COMP_PHILOSOPHY">
+<Description language="ENGLISH">"Philosophy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="MOW1-COMP_VINICULTURE">
+<Description language="ENGLISH">"Viniculture"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_CAREER_V1>
+<Career id="MOW1-WORK_COPYIST">
+<Description language="ENGLISH">"Copyist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language-Magick, Art, Cryptography, History, Linguistics, Literature, Read/Write, Scroll Lore, Secret Language-Classical, Speak additional Language, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="MOW1-COMP_LITERATURE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Writing equipment"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_DIPLOMAT">
+<Description language="ENGLISH">"Diplomat (MOW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"40"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Court Intrigue, Cryptography, Diplomacy, Dynastic Knowledge, Etiquette, Heraldry, Influence, Law, Linguistics, Read/Write, Secret Language-Classical, Speak additional Language"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="APOCN-COMP_COURT_INTRIGUE">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="BOTR-COMP_DIPLOMACY">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Codebook, Diplomatic papers, Writing Equipment, Scribe, Escorts (guards, possibly a spy, servants), Coach"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Codebook">"1"</Item>
+<Item name="Diplomatic papers">"1"</Item>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+<Item name="Scribe">"1"</Item>
+<Item name="Escorts">"1"</Item>
+<Item name="RULES-EQUIP_TRANSPORT_VEHICLE_COACH">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_FALCONER">
+<Description language="ENGLISH">"Falconer (MOW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Animal Training, Charm Animal, Game Hunting"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hunting Bird, Leather Jerkin, Hunting Knife, Falconry Glove, Jesses (leather bands with a ring attached to the bird's legs), Cerance (leather leash attached to the Jesses), Hood (leather hood that covers the bird's eyes)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hunting Bird">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Hunting Knife">"1"</Item>
+<Item name="Falconry Glove">"1"</Item>
+<Item name="Jesses">"1"</Item>
+<Item name="Cerance">"1"</Item>
+<Item name="Hood">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_FARMER">
+<Description language="ENGLISH">"Farmer (MOW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Agriculture, Animal Care, Dodge Blow, Identify Plant, Drive Cart, 25% chance of Very Resilient, 25% chance of Very Strong"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="DSS-COMP_AGRICULTURE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"25"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Farming house, shed, fields, 1d10 sacks full of seeds (wheat, barley, oats etc), cock and 1d6+2 hens, 50% chance of 1d8+2 cows, 50% chance of 1d10+1 pigs, plough and ox, set of farmer tools (scythe, shovel, etc.), Cart"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Farming house">"1"</Item>
+<Item name="shed">"1"</Item>
+<Item name="fields">"1"</Item>
+<Item name="1d10 sacks full of seeds">"1"</Item>
+<Item name="cock and 1d6+2 hens">"1"</Item>
+<Item name="plough and ox">"1"</Item>
+<Item name="set of farmer tools">"1"</Item>
+<Item name="RULES-EQUIP_TRANSPORT_VEHICLE_CART">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_FLAGELLANT">
+<Description language="ENGLISH">"Flagellant (MOW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Frenzied Attack, Specialist Weapon-Flail Weapons, Sing-Chorales, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Bloodied robes, Flail or Morning Star, Copy of Sigmar's Word of Atonement: the Scourge of Love"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Bloodied robes">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL/RULES-EQUIP_WEAPON_MELEE_MORNING_STAR">"1"</Item>
+<Item name="Copy of Sigmar's Word of Atonement: the Scourge of Love">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_LIBRARIAN">
+<Description language="ENGLISH">"Librarian"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language-Magick, History, Library Use, Literature, Linguistics, Magical Sense, Read/Write, Scroll Lore, Secret Language-Classical"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="MOW1-COMP_LIBRARY_USE">"100"</Skill>
+<Skill name="MOW1-COMP_LITERATURE">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="WRDM-COMP_SENSE_MAGIC">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Writing Equipment, Library catalogue"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+<Item name="Library catalogue">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_MISSIONARY">
+<Description language="ENGLISH">"Missionary"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Cartography, Drive Cart, Etiquette, Heraldry, Immunity to Disease, Intimidate, Linguistics, Public Speaking, Read/Write, Ride-Horse, Speak additional Language, Story Telling, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Broad brimmed hat and robes of appropriate clerical order/deity, D6 Blank maps (to be filled in), Horse, Saddle and Harness, Theological/Religious texts, Writing equipment, 2d6 followers including: a scribe, Hunter, Scout, Initiate(s), d3 muleskinners and mules, 500GC in the form of jewellery and gaudy trinkets"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Broad brimmed hat and robes of appropriate clerical order/deity">"1"</Item>
+<Item name="Blank maps">"1"</Item>
+<Item name="Horse">"1"</Item>
+<Item name="Saddle and Harness">"1"</Item>
+<Item name="Theological/Religious texts">"1"</Item>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_NOVICE">
+<Description language="ENGLISH">"Novice"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write, Scroll Lore, Secret Language-Classical, Sing-Chorales, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Robes, Religious Symbol, Prayer Book"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Robes">"1"</Item>
+<Item name="Religious Symbol">"1"</Item>
+<Item name="Prayer Book">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_PHILOSOPHER">
+<Description language="ENGLISH">"Philosopher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Philosophy, History, Read/Write, Secret Language-Classical, Story Telling, Super Numerate, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="MOW1-COMP_PHILOSOPHY">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Appropriate clothing (maybe a beret, nez pinces), Books, Paper, Pen"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Appropriate clothing">"1"</Item>
+<Item name="Books">"1"</Item>
+<Item name="Paper">"1"</Item>
+<Item name="Pen">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="MOW1-WORK_WINEGROWER">
+<Description language="ENGLISH">"Winegrower"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Cook, Etiquette, Herb Lore, Identify Plant, Manufacture (Herbal) Drugs, Silent Move-Rural, Story Telling, Viniculture, Carpentry"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="MOW1-COMP_VINICULTURE">"100"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Leather Jerkin, Pruning Tools, Wine Barrels, Underground Storage (Cave)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Pruning Tools">"1"</Item>
+<Item name="Wine Barrels">"1"</Item>
+<Item name="Underground Storage">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_ARTISAN">"MOW1-WORK_COPYIST"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_COPYIST"</Link>
+<Link name="RULES-WORK_SCRIBE">"MOW1-WORK_COPYIST"</Link>
+<Link name="RULES-WORK_STUDENT">"MOW1-WORK_COPYIST"</Link>
+<Link name="MOW1-WORK_COPYIST">"APOC2-WORK_ASTROLOGER"</Link>
+<Link name="MOW1-WORK_COPYIST">"RULES-WORK_CLERIC_1"</Link>
+<Link name="MOW1-WORK_COPYIST">"MOW1-WORK_LIBRARIAN"</Link>
+<Link name="MOW1-WORK_COPYIST">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="MOW1-WORK_COPYIST">"RULES-WORK_SCHOLAR"</Link>
+<Link name="RULES-WORK_CHARLATAN">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_CLERIC_1">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_DEMAGOGUE">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_EXPLORER">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_MERCHANT">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_NOBLE">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_SCHOLAR">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="BOTR-WORK_SPY">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="MOW1-WORK_DIPLOMAT">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="MOW1-WORK_DIPLOMAT">"RULES-WORK_LAWYER"</Link>
+<Link name="MOW1-WORK_DIPLOMAT">"RULES-WORK_MERCHANT"</Link>
+<Link name="MOW1-WORK_DIPLOMAT">"RULES-WORK_NOBLE"</Link>
+<Link name="RULES-WORK_DRUID">"MOW1-WORK_FALCONER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"MOW1-WORK_FALCONER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"MOW1-WORK_FALCONER"</Link>
+<Link name="RULES-WORK_HUNTER">"MOW1-WORK_FALCONER"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_FALCONER"</Link>
+<Link name="RULES-WORK_SQUIRE">"MOW1-WORK_FALCONER"</Link>
+<Link name="MOW1-WORK_FALCONER">"RULES-WORK_GAMEKEEPER"</Link>
+<Link name="MOW1-WORK_FALCONER">"RULES-WORK_OUTLAW"</Link>
+<Link name="MOW1-WORK_FALCONER">"RULES-WORK_SCOUT"</Link>
+<Link name="MOW1-WORK_FALCONER">"RULES-WORK_TARGETEER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"MOW1-WORK_FARMER"</Link>
+<Link name="RULES-WORK_LABOURER">"MOW1-WORK_FARMER"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_FARMER"</Link>
+<Link name="RULES-WORK_SERVANT">"MOW1-WORK_FARMER"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_DRUID"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_HERBALIST"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_MILITIAMAN"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_OUTLAW"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_RUSTLER"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_SCOUT"</Link>
+<Link name="MOW1-WORK_FARMER">"RULES-WORK_WOODSMAN"</Link>
+<Link name="RULES-WORK_CLERIC_1">"MOW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_INITIATE">"MOW1-WORK_FLAGELLANT"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_TEMPLAR">"MOW1-WORK_FLAGELLANT"</Link>
+<Link name="MOW1-WORK_FLAGELLANT">"RULES-WORK_INITIATE"</Link>
+<Link name="MOW1-WORK_FLAGELLANT">"RULES-WORK_BEGGAR"</Link>
+<Link name="RULES-WORK_SCHOLAR">"MOW1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_SCRIBE">"MOW1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_STUDENT">"MOW1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"MOW1-WORK_LIBRARIAN"</Link>
+<Link name="MOW1-WORK_LIBRARIAN">"MOW1-WORK_COPYIST"</Link>
+<Link name="MOW1-WORK_LIBRARIAN">"RULES-WORK_LAWYER"</Link>
+<Link name="MOW1-WORK_LIBRARIAN">"RULES-WORK_SCHOLAR"</Link>
+<Link name="MOW1-WORK_LIBRARIAN">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="RULES-WORK_CLERIC_1">"MOW1-WORK_MISSIONARY"</Link>
+<Link name="RULES-WORK_EXPLORER">"MOW1-WORK_MISSIONARY"</Link>
+<Link name="RULES-WORK_NOBLE">"MOW1-WORK_MISSIONARY"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_MISSIONARY"</Link>
+<Link name="RULES-WORK_SCHOLAR">"MOW1-WORK_MISSIONARY"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"RULES-WORK_CLERIC_1"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"MOW1-WORK_DIPLOMAT"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"RULES-WORK_EXPLORER"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"RULES-WORK_SLAVER"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"RULES-WORK_MERCHANT"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"BOTR-WORK_SPY"</Link>
+<Link name="MOW1-WORK_MISSIONARY">"RULES-WORK_NOBLE"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_ALCHEMISTS_APPRENTICE"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_ARTISANS_APPRENTICE"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_CLERIC_1"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_GAMEKEEPER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_HERBALIST"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_HERDSMAN"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_HUNTER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_LABOURER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_PHARMACIST"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_PHYSICIANS_STUDENT"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_RAT_CATCHER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_SCRIBE"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_SEER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_SERVANT"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_STUDENT"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_TRAPPER"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="MOW1-WORK_NOVICE">"RULES-WORK_WOODSMAN"</Link>
+<Link name="BOTR-WORK_AGITATOR">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_DEMAGOGUE">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_LAWYER">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_RACONTEUR">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_SCHOLAR">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_CHARLATAN">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_PHILOSOPHER"</Link>
+<Link name="MOW1-WORK_PHILOSOPHER">"APOC2-WORK_ASTROLOGER"</Link>
+<Link name="MOW1-WORK_PHILOSOPHER">"RULES-WORK_CLERIC_1"</Link>
+<Link name="MOW1-WORK_PHILOSOPHER">"RULES-WORK_RACONTEUR"</Link>
+<Link name="MOW1-WORK_PHILOSOPHER">"RULES-WORK_SCHOLAR"</Link>
+<Link name="RULES-WORK_ALCHEMISTS_APPRENTICE">"MOW1-WORK_WINEGROWER"</Link>
+<Link name="RULES-WORK_HERBALIST">"MOW1-WORK_WINEGROWER"</Link>
+<Link name="RULES-WORK_INITIATE">"MOW1-WORK_WINEGROWER"</Link>
+<Link name="MOW1-WORK_NOVICE">"MOW1-WORK_WINEGROWER"</Link>
+<Link name="RULES-WORK_PHARMACIST">"MOW1-WORK_WINEGROWER"</Link>
+<Link name="MOW1-WORK_WINEGROWER">"RULES-WORK_ENTERTAINER"</Link>
+<Link name="MOW1-WORK_WINEGROWER">"RULES-WORK_RACONTEUR"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

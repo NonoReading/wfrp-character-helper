@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"DMC1"</CODE_BOOK>
+<BOOK>"BOOK FAN DAEMONOLOGY CASTINGS"</BOOK>
+<BOOKNAME>"FAN DAEMONOLOGY CASTINGS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="DMC1-SPELL_CREATE_INSTABILITY">
+<Description language="ENGLISH">"Create Instability"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*"</Ingredients>
+<AreaOfEffect>"One daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_DAEMONFIRE">
+<Description language="ENGLISH">"Daemonfire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*"</Ingredients>
+<AreaOfEffect>"One daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_HOLD_DAEMON">
+<Description language="ENGLISH">"Hold Daemon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void salts*"</Ingredients>
+<AreaOfEffect>"4 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_IMP">
+<Description language="ENGLISH">"Summon Imp"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void salts*, 2 measures fresh caster's blood"</Ingredients>
+<AreaOfEffect>"One imp"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_DAEMON_STEED">
+<Description language="ENGLISH">"Summon Daemon Steed"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>"Void salts*, 3 fresh measures caster's blood"</Ingredients>
+<AreaOfEffect>"One daemon steed"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_BANISH_DAEMON_HORDE">
+<Description language="ENGLISH">"Banish Daemon Horde"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"2 measures void salts*"</Ingredients>
+<AreaOfEffect>"BMP yards radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_EXTEND_SERVICE">
+<Description language="ENGLISH">"Extend Service"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 hour per measure of fresh caster blood"</Duration>
+<Ingredients>"One or more measures of fresh caster's blood"</Ingredients>
+<AreaOfEffect>"1 imp, daemon steed, or daemon creature"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_FIENDISH_HORDE">
+<Description language="ENGLISH">"Fiendish Horde"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void salts*, 1 measure fresh caster blood"</Ingredients>
+<AreaOfEffect>"1d6 daemon creatures"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_DAEMONIC_ENERGY">
+<Description language="ENGLISH">"Summon Daemonic Energy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*, 1 measure fresh caster's blood"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_DAEMON_CREATURE">
+<Description language="ENGLISH">"Summon Daemon Creature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"Void salts*, 3 measures caster's blood"</Ingredients>
+<AreaOfEffect>"One daemon creature"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUPPRESS_INSTABILITY">
+<Description language="ENGLISH">"Suppress Instability"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Indefinite; maximum, 1 hour"</Duration>
+<Ingredients>"Void salts*, aethyr salts*"</Ingredients>
+<AreaOfEffect>"One daemonic being"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_BIND_DAEMON">
+<Description language="ENGLISH">"Bind Daemon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_DAEMONWRACK">
+<Description language="ENGLISH">"Daemonwrack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*"</Ingredients>
+<AreaOfEffect>"One daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_DESTROY_SPIRIT">
+<Description language="ENGLISH">"Destroy Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>"Void salts*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_GREATER_POWER">
+<Description language="ENGLISH">"Summon Greater Power"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"NA"</Range>
+<Duration>"1d6+6 minutes"</Duration>
+<Ingredients>"Void salts*, deleriants (1 dose), earth, air, fire, and water sublimates*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_SORCEROUS_AID">
+<Description language="ENGLISH">"Summon Sorcerous Aid"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Void salts*, 2 measures of fresh caster's blood"</Ingredients>
+<AreaOfEffect>"One lesser daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_BANISH_GREATER_DAEMON">
+<Description language="ENGLISH">"Banish Greater Daemon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"25"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"4 measures void salts*"</Ingredients>
+<AreaOfEffect>"One greater daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_DAEMONIC_PORTAL">
+<Description language="ENGLISH">"Daemonic Portal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"4 measures void salts*, 4 measures of fresh caster's blood"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_SUMMON_DJINN">
+<Description language="ENGLISH">"Summon Djinn"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"25"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Void salts*, air, earth, fire, water essences and spirits*"</Ingredients>
+<AreaOfEffect>"One Djinn"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="DMC1-SPELL_WELCOME_POSSESSION">
+<Description language="ENGLISH">"Welcome Possession"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"24 hours"</Duration>
+<Ingredients>"Void salts*, earth, air, fire, water sublimates*"</Ingredients>
+<AreaOfEffect>"One daemon"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

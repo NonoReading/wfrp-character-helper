@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ILC1"</CODE_BOOK>
+<BOOK>"BOOK FAN ILLUSIONIST CASTINGS"</BOOK>
+<BOOKNAME>"FAN ILLUSIONIST CASTINGS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="ILC1-SPELL_DARKSCREENS">
+<Description language="ENGLISH">"Darkscreens"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"4-by-2-yard screen Ingredients: Air sublimates*, lampblack"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_DISRUPT_IMAGE">
+<Description language="ENGLISH">"Disrupt Image"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One illusion magick effect Ingredients: Air sublimates*"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_DIVERT_ATTENTIONS">
+<Description language="ENGLISH">"Divert Attentions"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants (1/20 dose)"</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_FRIENDLY_DEMEANOR">
+<Description language="ENGLISH">"Friendly Demeanor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"10 yard radius sphere Ingredients: Deleriants (1/10 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_HALLUCINATION">
+<Description language="ENGLISH">"Hallucination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants (1/10 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MASK">
+<Description language="ENGLISH">"Mask"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"Caster's face Ingredients: Air sublimates*, pigmented glazes"</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MUDDLE_MIND">
+<Description language="ENGLISH">"Muddle Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants* (1/20 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_OBSCURE_DETAILS">
+<Description language="ENGLISH">"Obscure Details"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1d6+3 hours"</Duration>
+<Ingredients>"Air sublimates*, gum arabic"</Ingredients>
+<AreaOfEffect>"One object or surface"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_READ_SOUND">
+<Description language="ENGLISH">"Read Sound"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One subject Ingredients: Deleriants (1/10 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_VENTRILOQUISM">
+<Description language="ENGLISH">"Ventriloquism"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air Sublimates*"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_EXUDE_CHARM">
+<Description language="ENGLISH">"Exude Charm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Deleriants (1/5 dose)"</Ingredients>
+<AreaOfEffect>"10 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_HYPNOTIC_COMMAND">
+<Description language="ENGLISH">"Hypnotic Command"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6 hours"</Duration>
+<Ingredients>"Deleriants* (full dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_IMPROVISED_IMAGE">
+<Description language="ENGLISH">"Improvised Image"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air sublimates*, pigmented glazes, air herbal condensers"</Ingredients>
+<AreaOfEffect>"4-by-2-yard frame"</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_INSPIRE_TRUSTS">
+<Description language="ENGLISH">"Inspire Trusts"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_INVISIBILITY">
+<Description language="ENGLISH">"Invisibility"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Air sublimates*, deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_LIGHTSCREEN">
+<Description language="ENGLISH">"Lightscreen"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air essences*"</Ingredients>
+<AreaOfEffect>"4-by-2 yard screen"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_READ_MIND">
+<Description language="ENGLISH">"Read Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_READ_VISION">
+<Description language="ENGLISH">"Read Vision"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Deleriants* (1/10 dose)"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_REHEARSED_IMAGE">
+<Description language="ENGLISH">"Rehearsed Image"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air sublimates*, pigmented glazes, air herbal condensers"</Ingredients>
+<AreaOfEffect>"4-by-2-yard frame"</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_STAMPEDE">
+<Description language="ENGLISH">"Stampede"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 turns"</Duration>
+<Ingredients>"Chaotic magickal creature extracts*, air sublimates*"</Ingredients>
+<AreaOfEffect>"Herd animals in 10 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_SUGGESTION">
+<Description language="ENGLISH">"Suggestion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Indefinite"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"WP/hour"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_TAUNTS">
+<Description language="ENGLISH">"Taunts"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Diced snotling tongue"</Ingredients>
+<AreaOfEffect>"10 yard radius sphere"</AreaOfEffect>
+<Resistance>"Leadership"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_TRANQUILLITY">
+<Description language="ENGLISH">"Tranquillity"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4/hour"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour/4 MP"</Duration>
+<Ingredients>"Holy water of Shallya*"</Ingredients>
+<AreaOfEffect>"12 yard radius sphere"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_WARY_MIND">
+<Description language="ENGLISH">"Wary Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6 hours"</Duration>
+<Ingredients>"Deleriants (1/20 dose)"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_DREAM_SENDING">
+<Description language="ENGLISH">"Dream Sending"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One subject Ingredients: Deleriants (1 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_IMPROVISED_EIDOLON">
+<Description language="ENGLISH">"Improvised Eidolon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>""</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MANIFEST_FALSE_AETHYR">
+<Description language="ENGLISH">"Manifest False Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"Caster Ingredients: Aethyr salts*, deleriants (1/20 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MANFORM">
+<Description language="ENGLISH">"ManForm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 turns"</Duration>
+<Ingredients>"Air sublimates*, pigmented glazes"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MASK_AETHYR">
+<Description language="ENGLISH">"Mask Aethyr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"BMP yards radius sphere Ingredients: Aethyr salts*"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MISDIRECTION">
+<Description language="ENGLISH">"Misdirection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 hours"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants, fimir's eye*"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_PAINWAVE">
+<Description language="ENGLISH">"PainWave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"BMP radius sphere Ingredients: Deleriants, aethyr salts*"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_PROJECTED_ILLUSION">
+<Description language="ENGLISH">"Projected Illusion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants (one dose)"</AreaOfEffect>
+<Resistance>"None/WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_REHEARSED_EIDOLON">
+<Description language="ENGLISH">"Rehearsed Eidolon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"9"</MagicPoints>
+<Range>"BMP yds"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>""</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MANPUPPET">
+<Description language="ENGLISH">"ManPuppet"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants (1 dose), aethyr salts*"</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_MONSTERFORM">
+<Description language="ENGLISH">"MonsterForm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>""</AreaOfEffect>
+<Resistance>"See Magick Effects"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_PHANTASM">
+<Description language="ENGLISH">"Phantasm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>""</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_PROJECTED_ILLUSION_SEQUENCE">
+<Description language="ENGLISH">"Projected Illusion Sequence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"One victim Ingredients: Deleriants (1 dose)"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_SLEEPWAVE">
+<Description language="ENGLISH">"SleepWave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6 hours"</Duration>
+<Ingredients>""</Ingredients>
+<AreaOfEffect>"BMP yards radius sphere Ingredients: Deleriants (3 doses), aethyr salts*"</AreaOfEffect>
+<Resistance>"None/Cool"</Resistance>
+</SpellV1>
+<SpellV1 id="ILC1-SPELL_VOIDSEND_MIND">
+<Description language="ENGLISH">"Voidsend Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"Aethyr Salts*, Void Salts*"</Ingredients>
+<AreaOfEffect>"BMP radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

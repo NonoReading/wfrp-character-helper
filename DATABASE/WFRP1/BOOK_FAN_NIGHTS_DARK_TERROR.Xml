@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NDT1"</CODE_BOOK>
+<BOOK>"BOOK FAN NIGHTS DARK TERROR"</BOOK>
+<BOOKNAME>"FAN NIGHTS DARK TERROR"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Animist career and animistic magic from the fan-made Warhammer Fantasy Roleplay 1st Edition conversion of Night's Dark Terror. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="NDT1-COMP_SPIRIT_LORE">
+<Description language="ENGLISH">"Spirit Lore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"42"</Page>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_CAREER_V1>
+<Career id="NDT1-WORK_ANIMIST_1">
+<Description language="ENGLISH">"Animist, level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Level>"1"</Level>
+<MagicSchool>"Animist"</MagicSchool>
+<EntryCost>"100"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Animist 1, Identify Plants, Heal Wounds, Magical Sense, Musicianship, Spirit Lore"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP">"100"</Skill>
+<Skill name="NDT1-COMP_SPIRIT_LORE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Staff, Khodvas"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Staff">"1"</Item>
+<Item name="Khodvas">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"41"</Page>
+</Career>
+<Career id="NDT1-WORK_ANIMIST_2">
+<Description language="ENGLISH">"Animist, level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Level>"2"</Level>
+<MagicSchool>"Animist"</MagicSchool>
+<EntryCost>"200"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Animist 2, Charm Animal, Identify Undead, Herb Lore, Hypnotise, Magical Awareness, Meditation"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_UNDEAD">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_HYPNOTISE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_MEDITATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"41"</Page>
+</Career>
+<Career id="NDT1-WORK_ANIMIST_3">
+<Description language="ENGLISH">"Animist, level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Level>"3"</Level>
+<MagicSchool>"Animist"</MagicSchool>
+<EntryCost>"300"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Animist 3, Divination, Identify Magical Artefact, Prepare Poison"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_DIVINING">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"41"</Page>
+</Career>
+<Career id="NDT1-WORK_ANIMIST_4">
+<Description language="ENGLISH">"Animist, level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Level>"4"</Level>
+<MagicSchool>"Animist"</MagicSchool>
+<EntryCost>"400"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"40"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Animist 4, Manufacture Potions"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_POTIONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"41"</Page>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_DEMONOLOGIST_1">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_DEMONOLOGIST_2">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_DEMONOLOGIST_3">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_DEMONOLOGIST_4">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ELEMENTALIST_1">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ELEMENTALIST_2">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ELEMENTALIST_3">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ELEMENTALIST_4">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ILLUSIONIST_1">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ILLUSIONIST_2">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ILLUSIONIST_3">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_ILLUSIONIST_4">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_NECROMANCER_1">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_NECROMANCER_2">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_NECROMANCER_3">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_NECROMANCER_4">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_WIZARD_1">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_WIZARD_2">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_WIZARD_3">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="RULES-WORK_WIZARD_4">"NDT1-WORK_ANIMIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"NDT1-WORK_ANIMIST_2"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"RULES-WORK_DEMONOLOGIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"RULES-WORK_ELEMENTALIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"RULES-WORK_ILLUSIONIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"RULES-WORK_NECROMANCER_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_1">"RULES-WORK_WIZARD_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"NDT1-WORK_ANIMIST_3"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"RULES-WORK_DEMONOLOGIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"RULES-WORK_ELEMENTALIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"RULES-WORK_ILLUSIONIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"RULES-WORK_NECROMANCER_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_2">"RULES-WORK_WIZARD_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"NDT1-WORK_ANIMIST_4"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"RULES-WORK_DEMONOLOGIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"RULES-WORK_ELEMENTALIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"RULES-WORK_ILLUSIONIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"RULES-WORK_NECROMANCER_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_3">"RULES-WORK_WIZARD_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_4">"RULES-WORK_DEMONOLOGIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_4">"RULES-WORK_ELEMENTALIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_4">"RULES-WORK_ILLUSIONIST_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_4">"RULES-WORK_NECROMANCER_1"</Link>
+<Link name="NDT1-WORK_ANIMIST_4">"RULES-WORK_WIZARD_1"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_MAGIC_POINT_GAIN_V1>
+<Gain>
+<Race>"RULES-SPECIE_HUMAN"</Race>
+<Career>"NDT1-WORK_ANIMIST"</Career>
+<Dice>"4D4"</Dice>
+</Gain>
+<Gain>
+<Race>"RULES-SPECIE_ELF"</Race>
+<Career>"NDT1-WORK_ANIMIST"</Career>
+<Dice>"4D4"</Dice>
+</Gain>
+<Gain>
+<Race>"RULES-SPECIE_DWARF"</Race>
+<Career>"NDT1-WORK_ANIMIST"</Career>
+<Dice>"2D4"</Dice>
+</Gain>
+<Gain>
+<Race>"RULES-SPECIE_HALFLING"</Race>
+<Career>"NDT1-WORK_ANIMIST"</Career>
+<Dice>"2D4"</Dice>
+</Gain>
+</DATA_MAGIC_POINT_GAIN_V1>
+<DATA_SPELL_V1>
+<SpellV1 id="NDT1-SPELL_CALL_SPIRITS">
+<Description language="ENGLISH">"Call Spirits"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"880 yards"</Range>
+<Duration>"2D6 rounds"</Duration>
+<Ingredients>"Carved bone pointer inscribed with arcane symbols, salwort and anthracite"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_CONTROL_ANIMAL_SPIRIT">
+<Description language="ENGLISH">"Control Animal Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per spirit"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Until next sunrise"</Duration>
+<Ingredients>"Teeth or beak of the relevant animal, slowmind and lodestone"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_ABSORPTION">
+<Description language="ENGLISH">"Effigy of Absorption"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until effigy is destroyed"</Duration>
+<Ingredients>"Wolverine fur, valerian, gypsum"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_REPEL_SPIRIT">
+<Description language="ENGLISH">"Repel Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"Until sunrise"</Duration>
+<Ingredients>"Snake's teeth, salwort, coal"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_STEAL_SOUL">
+<Description language="ENGLISH">"Steal Soul"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"6 yards"</Range>
+<Duration>"Until sunrise"</Duration>
+<Ingredients>"Poisonous spider, nightshade, obsidian"</Ingredients>
+<MagicTest>"RULES-V1YESNO_OUI"</MagicTest>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_CONTROL_ANCESTOR_SPIRIT">
+<Description language="ENGLISH">"Control Ancestor Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2 per spirit"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Until next sunrise"</Duration>
+<Ingredients>"Bone or skin of a member of the same race as the spirit, slowmind and lodestone"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_FOCUS">
+<Description language="ENGLISH">"Effigy of Focus"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until used as a conduit"</Duration>
+<Ingredients>"Skull, madman's cap and coal"</Ingredients>
+<Page>"43"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_STORAGE">
+<Description language="ENGLISH">"Effigy of Storage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 day"</Duration>
+<Ingredients>"Glass bottle, adder root, amethyst"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EXORCISE_SPIRIT">
+<Description language="ENGLISH">"Exorcise Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Skull, graveroot and topaz"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_ZONE_OF_WARDING">
+<Description language="ENGLISH">"Zone of Warding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>"Shield"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_ASTRAL_PROJECTION">
+<Description language="ENGLISH">"Astral Projection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"1 per round"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"See text"</Duration>
+<Ingredients>"Cobweb, mage-leaf and obsidian"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_BIND_SPIRIT_FAMILIAR">
+<Description language="ENGLISH">"Bind Spirit Familiar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"880 yards"</Range>
+<Duration>"2D6 rounds"</Duration>
+<Ingredients>"Food of the relevant animal, valerian and quartz"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_PROTECTION">
+<Description language="ENGLISH">"Effigy of Protection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until effigy is destroyed"</Duration>
+<Ingredients>"Bear claw, nightshade, gypsum"</Ingredients>
+<Page>"44"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_WHIRLWIND">
+<Description language="ENGLISH">"Whirlwind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Until dispelled"</Duration>
+<Ingredients>"A brass horn"</Ingredients>
+<Page>"44-45"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_CONTROL">
+<Description language="ENGLISH">"Effigy of Control"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"45"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until effigy is destroyed"</Duration>
+<Ingredients>"Hair and blood of the victim, bark of a treeman and lapis lazuli"</Ingredients>
+<MagicTest>"RULES-V1YESNO_OUI"</MagicTest>
+<Page>"45"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_INVULNERABILITY">
+<Description language="ENGLISH">"Effigy of Invulnerability"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"50"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until effigy is destroyed"</Duration>
+<Ingredients>"Jabberwock's eyes, wood from a vampire's coffin and a diamond"</Ingredients>
+<Page>"45"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_EFFIGY_OF_WOUNDING">
+<Description language="ENGLISH">"Effigy of Wounding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"45"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until effigy is destroyed"</Duration>
+<Ingredients>"Hair and blood of the victim, driftwood from a shipwreck, and a ruby"</Ingredients>
+<MagicTest>"RULES-V1YESNO_OUI"</MagicTest>
+<Page>"45"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_POSSESSION">
+<Description language="ENGLISH">"Possession (NDT1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"35"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until spirit is expelled"</Duration>
+<Ingredients>"Hand of a vampire, slowmind and garnet"</Ingredients>
+<MagicTest>"RULES-V1YESNO_OUI"</MagicTest>
+<Page>"45"</Page>
+</SpellV1>
+<SpellV1 id="NDT1-SPELL_TRANSFER_MIND">
+<Description language="ENGLISH">"Transfer Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Animistic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"40"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"Brain of an elf, spellwort and emerald"</Ingredients>
+<Page>"45"</Page>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

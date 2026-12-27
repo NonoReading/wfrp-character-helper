@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ROUGH"</CODE_BOOK>
+<BOOK>"BOOK ROUGH NIGHTS AND HARD DAYS"</BOOK>
+<BOOKNAME>"ROUGH NIGHTS AND HARD DAYS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"1"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording or otherwise without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2019. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_RACE>
+<Race id="ROUGH-SPECIE_GNOME">
+<Description language="ENGLISH">"Gnome"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"10d10+20"</Age>
+<Height>"40+d10"</Height>
+<EyeRolls>"1"</EyeRolls>
+<Eye name="Pale Blue">"2"</Eye>
+<Eye name="Blue">"3"</Eye>
+<Eye name="Deep Blue">"4"</Eye>
+<Eye name="Turquoise">"5-7"</Eye>
+<Eye name="Pale Green">"8-11"</Eye>
+<Eye name="Hazel">"12-14"</Eye>
+<Eye name="Pale Brown">"15-17"</Eye>
+<Eye name="Brown">"18"</Eye>
+<Eye name="Dark Brown">"19"</Eye>
+<Eye name="Violet">"20"</Eye>
+<Hair name="Black">"2"</Hair>
+<Hair name="Dark Brown">"3"</Hair>
+<Hair name="Auburn">"4"</Hair>
+<Hair name="Brown">"5-7"</Hair>
+<Hair name="Light Brown">"8-11"</Hair>
+<Hair name="Ginger">"12-14"</Hair>
+<Hair name="Red Blond">"15-17"</Hair>
+<Hair name="Golden Blond">"18"</Hair>
+<Hair name="White Blond">"19"</Hair>
+<Hair name="White">"20"</Hair>
+</SUBCHAPTER_PHYSICAL>
+<Page>87</Page>
+</Race>
+</DATA_RACE>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="ROUGH-BOOK ROUGH NIGHTS AND HARD DAYS">"Rough Nights &amp; Hard Days"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="ROUGH-BOOK ROUGH NIGHTS AND HARD DAYS">"Rough Nights &amp; Hard Days"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SPECIE>
+<Specie id="ROUGH-RACE_GNOME">
+<Description language="ENGLISH">"Gnome"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"ROUGH-SPECIE_GNOME"</Ethnic>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_S">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_T">"2d10+15"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+15"</Attribut>
+<Attribut name="RULES-ATTR_Fate">"2"</Attribut>
+<Attribut name="RULES-ATTR_Resil">"0"</Attribut>
+<Attribut name="RULES-ATTR_Wound">"0xBATTR_S+2xBATTR_T+1xBATTR_WP"</Attribut>
+<Attribut name="RULES-ATTR_Supp">"2"</Attribut>
+<Attribut name="RULES-ATTR_Move">"3"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_NAMES>
+<NamePattern>"Forename Clan"</NamePattern>
+<Name part="Forename" sex="F" name="Elowen">"1"</Name>
+<Name part="Forename" sex="F" name="Ia">"2"</Name>
+<Name part="Forename" sex="F" name="Kerra">"3"</Name>
+<Name part="Forename" sex="F" name="Ladoca">"4"</Name>
+<Name part="Forename" sex="F" name="Metheven">"5"</Name>
+<Name part="Forename" sex="F" name="Morwen">"6"</Name>
+<Name part="Forename" sex="F" name="Steren">"7"</Name>
+<Name part="Forename" sex="F" name="Tryfena">"8"</Name>
+<Name part="Forename" sex="M" name="Breward">"1"</Name>
+<Name part="Forename" sex="M" name="Daveth">"2"</Name>
+<Name part="Forename" sex="M" name="Gwinear">"3"</Name>
+<Name part="Forename" sex="M" name="Mawnan">"4"</Name>
+<Name part="Forename" sex="M" name="Meriasek">"5"</Name>
+<Name part="Forename" sex="M" name="Nivet">"6"</Name>
+<Name part="Forename" sex="M" name="Talan">"7"</Name>
+<Name part="Forename" sex="M" name="Ythel">"8"</Name>
+<Name part="Clan" name="Annearil">"1"</Name>
+<Name part="Clan" name="Frayne">"2"</Name>
+<Name part="Clan" name="Hawken">"3"</Name>
+<Name part="Clan" name="Landweth">"4"</Name>
+<Name part="Clan" name="Peddlar">"5"</Name>
+<Name part="Clan" name="Scantleburn">"6"</Name>
+<Name part="Clan" name="Thorne">"7"</Name>
+<Name part="Clan" name="Trethewey">"8"</Name>
+<Name part="Clan" name="Mudfoot">"9"</Name>
+<Name part="Clan" name="Glittereye">"10"</Name>
+<Name part="Clan" name="Soleheart">"11"</Name>
+<Name part="Clan" name="Patchcloak">"12"</Name>
+</SUBCHAPTER_NAMES>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_CHANNELLING__ULGU"</Skill>
+  <Skill>"RULES-COMP_CHARM"</Skill>
+  <Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+  <Skill>"RULES-COMP_DODGE"</Skill>
+  <Skill>"RULES-COMP_ENTERTAIN__*"</Skill>
+  <Skill>"RULES-COMP_GOSSIP"</Skill>
+  <Skill>"RULES-COMP_HAGGLE"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__GHASSALLY"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__MAGICK"</Skill>
+  <Skill>"RULES-COMP_LANGUAGE__WASTELANDER"</Skill>
+  <Skill>"RULES-COMP_OUTDOOR_SURVIVAL"</Skill>
+  <Skill>"RULES-COMP_STEALTH__*"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent>"RULES-T_BENEATH_NOTICE/WINDS-T_SUFFUSE_WITH__OMBRE"</Talent>
+  <Talent>"RULES-T_LUCK/RULES-T_MIMIC"</Talent>
+  <Talent>"RULES-T_NIGHT_VISION"</Talent>
+  <Talent>"RULES-T_FISHERMAN/RULES-T_READ_WRITE"</Talent>
+  <Talent>"RULES-T_SECOND_SIGHT/RULES-T_SIXTH_SENSE"</Talent>
+  <Talent>"RULES-T_SMALL"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_CAREER>
+<Career name="RULES-WORK_APOTHECARY">"1"</Career>
+  <Career name="RULES-WORK_LAWYER">"1"</Career>
+  <Career name="RULES-WORK_PHYSICIAN">"2"</Career>
+  <Career name="RULES-WORK_PRIEST">"1"</Career>
+  <Career name="RULES-WORK_SCHOLAR">"2"</Career>
+  <Career name="RULES-WORK_WIZARD">"7"</Career>
+  <Career name="RULES-WORK_AGITATOR">"1"</Career>
+  <Career name="RULES-WORK_ARTISAN">"2"</Career>
+  <Career name="RULES-WORK_BEGGAR">"1"</Career>
+  <Career name="RULES-WORK_INVESTIGATOR">"1"</Career>
+  <Career name="RULES-WORK_MERCHANT">"2"</Career>
+  <Career name="RULES-WORK_RAT_CATCHER">"1"</Career>
+  <Career name="RULES-WORK_TOWNSMAN">"6"</Career>
+  <Career name="RULES-WORK_WATCHMAN">"1"</Career>
+  <Career name="RULES-WORK_ADVISOR">"1"</Career>
+  <Career name="RULES-WORK_ARTIST">"1"</Career>
+  <Career name="RULES-WORK_ENVOY">"1"</Career>
+  <Career name="RULES-WORK_NOBLE">"1"</Career>
+  <Career name="RULES-WORK_SERVANT">"2"</Career>
+  <Career name="RULES-WORK_SPY">"5"</Career>
+  <Career name="RULES-WORK_WARDEN">"2"</Career>
+  <Career name="RULES-WORK_BAILIFF">"1"</Career>
+  <Career name="RULES-WORK_HERBALIST">"1"</Career>
+  <Career name="RULES-WORK_HUNTER">"2"</Career>
+  <Career name="RULES-WORK_MINER">"8"</Career>
+  <Career name="RULES-WORK_SCOUT">"4"</Career>
+  <Career name="RULES-WORK_VILLAGER">"4"</Career>
+  <Career name="RULES-WORK_BOUNTY_HUNTER">"1"</Career>
+  <Career name="RULES-WORK_ENTERTAINER">"5"</Career>
+  <Career name="RULES-WORK_MESSENGER">"1"</Career>
+  <Career name="RULES-WORK_PEDLAR">"6"</Career>
+  <Career name="RULES-WORK_BOATMAN">"1"</Career>
+  <Career name="RULES-WORK_RIVERWOMAN">"4"</Career>
+  <Career name="RULES-WORK_SMUGGLER">"3"</Career>
+  <Career name="RULES-WORK_BAWD">"2"</Career>
+  <Career name="RULES-WORK_CHARLATAN">"5"</Career>
+  <Career name="RULES-WORK_FENCE">"1"</Career>
+  <Career name="RULES-WORK_OUTLAW">"1"</Career>
+  <Career name="RULES-WORK_RACKETEER">"2"</Career>
+  <Career name="RULES-WORK_THIEF">"4"</Career>
+  <Career name="RULES-WORK_GUARD">"1"</Career>
+  <Career name="RULES-WORK_SOLDIER">"1"</Career>
+  </SUBCHAPTER_CAREER>
+<Page>86</Page>
+</Specie>
+</DATA_SPECIE>
+<DATA_RANDOM_SPECIE>
+<Specie name="RULES-RACE_HUM">"01-89"</Specie>
+<Specie name="RULES-RACE_HALF">"90-93"</Specie>
+<Specie name="RULES-RACE_DWAR">"94-97"</Specie>
+<Specie name="ROUGH-RACE_GNOME">"98"</Specie>
+<Specie name="RULES-RACE_HELF">"99"</Specie>
+<Specie name="RULES-RACE_WELF">"100"</Specie>
+</DATA_RANDOM_SPECIE>
+<DATA_CORRUPTION_PHYSICAL>
+<Specie name="ROUGH-RACE_GNOME">"01-50"</Specie>
+</DATA_CORRUPTION_PHYSICAL>
+<DATA_CORRUPTION_MENTAL>
+<Specie name="ROUGH-RACE_GNOME">"51-100"</Specie>
+</DATA_CORRUPTION_MENTAL>
+</DATA_BOOK>

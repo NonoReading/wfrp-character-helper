@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ROM1"</CODE_BOOK>
+<BOOK>"BOOK FAN ROM"</BOOK>
+<BOOKNAME>"FAN ROM"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 1st Edition, from The Rom in the Old World. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="ROM1-COMP_CLAIRAUDIENCE">
+<Description language="ENGLISH">"Clairaudience"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="ROM1-COMP_CLAIRVOYANCE">
+<Description language="ENGLISH">"Clairvoyance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="ROM1-COMP_EMPATHY">
+<Description language="ENGLISH">"Empathy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="ROM1-COMP_PSYCHOMETRY">
+<Description language="ENGLISH">"Psychometry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_CAREER_V1>
+<Career id="ROM1-WORK_RUFFIAN_ROM">
+<Description language="ENGLISH">"Ruffian (Rom)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Specialist Weapon - Fist Weapon, Specialist Weapon - Throwing Weapons, Street Fighting, Strike Mighty Blow, Gamble (50 %), Very Resilient (25 %), Very Strong (25 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__THROWING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"50"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"25"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Club, d6 Daggers, Knuckle-dusters"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Club">"1"</Item>
+<Item name="d6 Daggers">"1"</Item>
+<Item name="Knuckle-dusters">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"10"</Page>
+</Career>
+<Career id="ROM1-WORK_SENSITIVE">
+<Description language="ENGLISH">"Sensitive"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"one of Clairaudience, Clairvoyance, Empathy or Psychometry, Magical Awareness, Sixth Sense, Meditation (50 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="ROM1-COMP_CLAIRAUDIENCE/ROM1-COMP_CLAIRVOYANCE/ROM1-COMP_EMPATHY/ROM1-COMP_PSYCHOMETRY">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_MEDITATION">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"10"</Page>
+</Career>
+<Career id="ROM1-WORK_WITCH_WARLOCK">
+<Description language="ENGLISH">"Witch (Warlock)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Magick, Cast Spells - Petty Magic only, Herb Lore, Identify Plant, Palmistry"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_PALMISTRY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Cauldron or Small Pot, Dagger, Mortar and Pestle, d6 Vials filled with Herbs"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Cauldron or Small Pot">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Mortar and Pestle">"1"</Item>
+<Item name="d6 Vials filled with Herbs">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"13"</Page>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_LABOURER">"ROM1-WORK_RUFFIAN_ROM"</Link>
+<Link name="ROM1-WORK_RUFFIAN_ROM">"RULES-WORK_BAWD"</Link>
+<Link name="ROM1-WORK_RUFFIAN_ROM">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="ROM1-WORK_RUFFIAN_ROM">"RULES-WORK_RACKETEER"</Link>
+<Link name="ROM1-WORK_RUFFIAN_ROM">"RULES-WORK_THIEF"</Link>
+<Link name="ROM1-WORK_SENSITIVE">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="RULES-WORK_DRUID">"ROM1-WORK_WITCH_WARLOCK"</Link>
+<Link name="RULES-WORK_HERBALIST">"ROM1-WORK_WITCH_WARLOCK"</Link>
+<Link name="ROM1-WORK_WITCH_WARLOCK">"RULES-WORK_DRUID"</Link>
+<Link name="ROM1-WORK_WITCH_WARLOCK">"RULES-WORK_HERBALIST"</Link>
+<Link name="ROM1-WORK_WITCH_WARLOCK">"RULES-WORK_SEER"</Link>
+<Link name="ROM1-WORK_WITCH_WARLOCK">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ROM1-WORK_RUFFIAN_ROM">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ROM1-WORK_SENSITIVE">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="ROM1-WORK_WITCH_WARLOCK">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+<DATA_MAGIC_POINT_GAIN_V1>
+<Gain>
+<Race>"RULES-SPECIE_HUMAN"</Race>
+<Career>"ROM1-WORK_WITCH_WARLOCK"</Career>
+<Dice>"2D4"</Dice>
+</Gain>
+</DATA_MAGIC_POINT_GAIN_V1>
+</DATA_BOOK>

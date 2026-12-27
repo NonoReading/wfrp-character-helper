@@ -1,0 +1,992 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"TCHN"</CODE_BOOK>
+<BOOK>"BOOK TALENT CHAINS"</BOOK>
+<BOOKNAME>"WFRP 2ND TALENT CHAINS - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DATA_TALENT>
+<Talent id="TCHN-T_EAVESDROPPER">
+<Description language="ENGLISH">"Eavesdropper"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_BLIND_FIGHTING">
+<Description language="ENGLISH">"Blind Fighting"</Description>
+<Short language="ENGLISH">"Half penalties when fighting in darkness or obscured vision (upgrades Acute Hearing)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_IRON_CONCENTRATION">
+<Description language="ENGLISH">"Iron Concentration"</Description>
+<Short language="ENGLISH">"Make quick Magical Sense tests as a Free Action (upgrades Aethyric Attunement)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_NATURAL_CHANNELING">
+<Description language="ENGLISH">"Natural Channeling"</Description>
+<Short language="ENGLISH">"Make Channelling tests as a Free Action (upgrades Aethyric Attunement)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_FACE_IN_THE_CROWD">
+<Description language="ENGLISH">"Face in the Crowd"</Description>
+<Short language="ENGLISH">"+10% to Concealment, Shadowing and Silent Move in crowded areas (upgrades Alley Cat)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_UNREMARKABLE">
+<Description language="ENGLISH">"Unremarkable"</Description>
+<Short language="ENGLISH">"Others get -20% to remember you; +10% to Disguise (upgrades Alley Cat)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_TWO_WEAPON_FIGHTING">
+<Description language="ENGLISH">"Two-Weapon Fighting"</Description>
+<Short language="ENGLISH">"Turn your free parry into an extra attack (upgrades Ambidextrous)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_DUELLIST">
+<Description language="ENGLISH">"Duellist"</Description>
+<Short language="ENGLISH">"Gain both an extra free attack and a parry when fighting with two weapons."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_COMBAT_FORMATION">
+<Description language="ENGLISH">"Combat Formation"</Description>
+<Short language="ENGLISH">"Use Intelligence instead of Agility when rolling initiative (upgrades Armoured Casting)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_HOLY_WORDS">
+<Description language="ENGLISH">"Holy Words"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_PRACTICAL_ART">
+<Description language="ENGLISH">"Practical Art"</Description>
+<Short language="ENGLISH">"+5% bonus on all Trade tests (upgrades Artistic)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_MASTERWORK">
+<Description language="ENGLISH">"Masterwork"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_ACROBAT">
+<Description language="ENGLISH">"Acrobat"</Description>
+<Short language="ENGLISH">"+10% to Balance, Jump and Scale Sheer Surface tests (upgrades Contortionist)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_QUICK_AND_WEIRD">
+<Description language="ENGLISH">"Quick and Weird"</Description>
+<Short language="ENGLISH">"+10% to Dodge Blow (upgrades Contortionist)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_MENTAL_FORTRESS">
+<Description language="ENGLISH">"Mental Fortress"</Description>
+<Short language="ENGLISH">"Spend a Fortune Point to automatically pass a Will Power test (upgrades Coolheaded)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_UNSHAKABLE_FAITH">
+<Description language="ENGLISH">"Unshakable Faith"</Description>
+<Short language="ENGLISH">"May re-roll failed Fear tests (upgrades Coolheaded)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TCHN-T_BLESSED_BY_THE_GODS">
+<Description language="ENGLISH">"Blessed by the Gods"</Description>
+<Short language="ENGLISH">"Gain an extra Fortune Point that stacks with Luck (upgrades Controlled Corruption)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_MASTER_MUTATOR">
+<Description language="ENGLISH">"Master Mutator"</Description>
+<Short language="ENGLISH">"Roll three times and choose a mutation; no -10% penalty to resist mutations."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_DARK_SOUL">
+<Description language="ENGLISH">"Dark Soul"</Description>
+<Short language="ENGLISH">"Spend your own Wounds as a casting bonus, always gaining one Corruption point."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_DARK_PACT">
+<Description language="ENGLISH">"Dark Pact"</Description>
+<Short language="ENGLISH">"+10% to all tests when dealing with daemons or dark gods (upgrades Dark Magic)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_FAST_TALK">
+<Description language="ENGLISH">"Fast Talk"</Description>
+<Short language="ENGLISH">"Use Blather to sell an item worth 10s or less to a receptive target (upgrades Dealmaker)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_SHREWD_NEGOTIATOR">
+<Description language="ENGLISH">"Shrewd Negotiator"</Description>
+<Short language="ENGLISH">"Resisting your Haggle attempts suffers a -20% penalty (upgrades Dealmaker)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_FLOURISH">
+<Description language="ENGLISH">"Flourish"</Description>
+<Short language="ENGLISH">"On a successful Disarm, send the weapon 1d5 yards away, or take it with 3+ DoS."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_CHASTISE">
+<Description language="ENGLISH">"Chastise"</Description>
+<Short language="ENGLISH">"Successful Disarm also deals damage equal to Strength Bonus; choose this or Flourish."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_AIR_OF_AUTHORITY">
+<Description language="ENGLISH">"Air of Authority"</Description>
+<Short language="ENGLISH">"+10% to Command and Intimidate against those of higher rank (upgrades Etiquette)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_UNSHAKEABLE_DECORUM">
+<Description language="ENGLISH">"Unshakeable Decorum"</Description>
+<Short language="ENGLISH">"+10% to resist noble Charm, Command, Gossip or Intimidate tests (upgrades Etiquette)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_PERCEPTIVE">
+<Description language="ENGLISH">"Perceptive"</Description>
+<Short language="ENGLISH">"+10% to Search tests and Secret Signs (upgrades Excellent Vision)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_NIGHT_VISION">
+<Description language="ENGLISH">"Night Vision"</Description>
+<Short language="ENGLISH">"See well in natural darkness to 30 yards, needs starlight (upgrades Excellent Vision)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_LIGHTNING_TOUCH">
+<Description language="ENGLISH">"Lightning Touch"</Description>
+<Short language="ENGLISH">"Your touch spells cannot be parried (upgrades Fast Hands)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"2"</Page>
+</Talent>
+<Talent id="TCHN-T_COMBAT_CASTER">
+<Description language="ENGLISH">"Combat Caster"</Description>
+<Short language="ENGLISH">"+10% to Dodge Blow tests (upgrades Fast Hands)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_FLAGELLANT">
+<Description language="ENGLISH">"Flagellant"</Description>
+<Short language="ENGLISH">"Wound yourself once daily to gain +10% Will Power against magic (upgrades Fearless)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_MINDNUMB">
+<Description language="ENGLISH">"Mindnumb"</Description>
+<Short language="ENGLISH">"Never flee from anything, but still gain Insanity points (upgrades Fearless)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_EXPEDITIOUS_RETREAT">
+<Description language="ENGLISH">"Expeditious Retreat"</Description>
+<Short language="ENGLISH">"Add Agility Bonus to the rounds that Flee! is in effect (upgrades Flee!)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_HARD_TARGET">
+<Description language="ENGLISH">"Hard Target"</Description>
+<Short language="ENGLISH">"Enemies get -10% to hit you while you move faster than a charge (upgrades Flee!)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_SPRINT">
+<Description language="ENGLISH">"Sprint"</Description>
+<Short language="ENGLISH">"One double move in a combat (upgrades Fleet Footed)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_ASSASSIN_STRIKE">
+<Description language="ENGLISH">"Assassin Strike"</Description>
+<Short language="ENGLISH">"Move up to your Movement after a successful attack, once a round (upgrades Fleet Footed)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_BERSERKER_CHARGE">
+<Description language="ENGLISH">"Berserker Charge"</Description>
+<Short language="ENGLISH">"+20% to hit on a charge instead of +10% (upgrades Frenzy)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_BATTLE_RAGE">
+<Description language="ENGLISH">"Battle Rage"</Description>
+<Short language="ENGLISH">"+1 Attack while in a Frenzy (upgrades Frenzy)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_IRON_JAW">
+<Description language="ENGLISH">"Iron Jaw"</Description>
+<Short language="ENGLISH">"May re-roll failed blood loss tests (upgrades Hardy)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_DIE_HARD">
+<Description language="ENGLISH">"Die Hard"</Description>
+<Short language="ENGLISH">"+10% Toughness while Heavily Wounded (upgrades Hardy)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_CONTROL_THE_HEDGE">
+<Description language="ENGLISH">"Control the Hedge"</Description>
+<Short language="ENGLISH">"Hedge die counts as an additional casting die, not only for Tzeentch's Curse."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_POTIONMASTER">
+<Description language="ENGLISH">"Potionmaster"</Description>
+<Short language="ENGLISH">"+20% to making potions, plus Apothecary and Herbalism trades (upgrades Hedge Magic)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_HIDDEN_DISFIGUREMENT">
+<Description language="ENGLISH">"Hidden Disfigurement"</Description>
+<Short language="ENGLISH">"+20% to Disguise hiding mutations or illegal cult marks (upgrades Inured to Chaos)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_DEMON_WHISPER">
+<Description language="ENGLISH">"Demon whisper"</Description>
+<Short language="ENGLISH">"Speak Arcane Language (Daemonic) counts as a Basic Skill (upgrades Inured to Chaos)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_COUNTER_ATTACK">
+<Description language="ENGLISH">"Counter-Attack"</Description>
+<Short language="ENGLISH">"Free attack after a successful parry, once per round (upgrades Lightning Parry)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_WALL_OF_STEEL">
+<Description language="ENGLISH">"Wall of Steel"</Description>
+<Short language="ENGLISH">"Gain an extra parry if the first one succeeds (upgrades Lightning Parry)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_CATFALL">
+<Description language="ENGLISH">"Catfall"</Description>
+<Short language="ENGLISH">"Reduce falling damage by 3 yards (upgrades Lightning Reflexes)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_LEAP_UP">
+<Description language="ENGLISH">"Leap up"</Description>
+<Short language="ENGLISH">"Stand up from prone as a Free Action (upgrades Lightning Reflexes)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="TCHN-T_NATURAL_LINGUIST">
+<Description language="ENGLISH">"Natural Linguist"</Description>
+<Short language="ENGLISH">"Language skills cost 50 xp instead of 100; Arcane Languages excluded."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_POLYGLOT">
+<Description language="ENGLISH">"Polyglot"</Description>
+<Short language="ENGLISH">"All Speak Language skills count as Basic Skills for you."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_SECOND_CHANCE">
+<Description language="ENGLISH">"Second Chance"</Description>
+<Short language="ENGLISH">"Spending a Fortune Point: on a roll of 10 the point is kept, but you still re-roll."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_UNCANNY_TRAIT">
+<Description language="ENGLISH">"Uncanny trait"</Description>
+<Short language="ENGLISH">"Spend a Fortune Point to use a different characteristic for one test."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_INDEPENDENT_TARGETING">
+<Description language="ENGLISH">"Independent Targeting"</Description>
+<Short language="ENGLISH">"Shoot at several targets over 10m apart without penalties."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_STEADY_SHOT">
+<Description language="ENGLISH">"Steady shot"</Description>
+<Short language="ENGLISH">"No penalty for shooting into a melee."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_GUNSLINGER">
+<Description language="ENGLISH">"Gunslinger"</Description>
+<Short language="ENGLISH">"On a misfire, free Agility test to drop the weapon and avoid the mishap."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_UNJAM">
+<Description language="ENGLISH">"Unjam"</Description>
+<Short language="ENGLISH">"Unjam weapons at -20 Int without Gunsmith, or +20 if you have it."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_COMMANDER">
+<Description language="ENGLISH">"Commander"</Description>
+<Short language="ENGLISH">"+10% to Charm and Command against those of lower rank."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_AURA_OF_AWE">
+<Description language="ENGLISH">"Aura of Awe"</Description>
+<Short language="ENGLISH">"Unless fleeing, those who see or hear you get +10% against Fear, Terror, mind control."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_CALMING_THE_WINDS">
+<Description language="ENGLISH">"Calming the Winds"</Description>
+<Short language="ENGLISH">"In a ritual, one chosen die is ignored for Tzeentch's Curse."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_FAVOURED_BY_THE_WINDS">
+<Description language="ENGLISH">"Favoured by the winds"</Description>
+<Short language="ENGLISH">"Roll twice on Chaos Manifestation or Wrath of the Gods; GM picks the better."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_FEARFUL_COUNTENANCE">
+<Description language="ENGLISH">"Fearful Countenance"</Description>
+<Short language="ENGLISH">"Full Action: cause Fear for a round in a nearby target, once per reasonable time."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_MASTER_TORTURER">
+<Description language="ENGLISH">"Master Torturer"</Description>
+<Short language="ENGLISH">"Resisting your Torture is a Hard (-20%) test."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_WIDEN_MAGIC">
+<Description language="ENGLISH">"Widen Magic"</Description>
+<Short language="ENGLISH">"All your spells last 50% longer."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_FORCE_OF_WILL">
+<Description language="ENGLISH">"Force of Will"</Description>
+<Short language="ENGLISH">"Willpower tests to resist your spells suffer -20%."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"4"</Page>
+</Talent>
+<Talent id="TCHN-T_PENETRATING_SHOT">
+<Description language="ENGLISH">"Penetrating Shot"</Description>
+<Short language="ENGLISH">"On Ulric's Fury with a missile, ignore Toughness and non-magical armour, no extra damage."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_AIMED_SHOT">
+<Description language="ENGLISH">"Aimed Shot"</Description>
+<Short language="ENGLISH">"Aim actions add half your BS Bonus to damage, up to full bonus after two."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_ANIMAL_SOUNDS">
+<Description language="ENGLISH">"Animal Sounds"</Description>
+<Short language="ENGLISH">"Mimic animals; +10% to Animal Care, Training and Charm Animal when vocal."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_WORD_MASTER">
+<Description language="ENGLISH">"Word Master"</Description>
+<Short language="ENGLISH">"+10% to all Language tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_EXPERT_GUIDE">
+<Description language="ENGLISH">"Expert Guide"</Description>
+<Short language="ENGLISH">"Shorter overland journeys by 10% when leading, plus +10% Outdoor Survival."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_MAZE_MASTER">
+<Description language="ENGLISH">"Maze Master"</Description>
+<Short language="ENGLISH">"Retrace maze steps freely, +10% to navigate mazes and Scale Sheer Surface."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_INSPIRE_WRATH">
+<Description language="ENGLISH">"Inspire Wrath"</Description>
+<Short language="ENGLISH">"Use Intimidate instead of Charm to rouse a crowd with angry, hateful speech."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_IRON_DISCIPLINE">
+<Description language="ENGLISH">"Iron Discipline"</Description>
+<Short language="ENGLISH">"Hirelings re-roll failed Fear and Terror tests while seeing you and you are not fleeing."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_STRIKING_DRAW">
+<Description language="ENGLISH">"Striking draw"</Description>
+<Short language="ENGLISH">"Drawing and attacking in the same round gives +10% WS on the first attack."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_FURIOUS_ASSAULT">
+<Description language="ENGLISH">"Furious Assault"</Description>
+<Short language="ENGLISH">"All-Out Attacks deal +1 Damage."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_HIP_SHOOTING">
+<Description language="ENGLISH">"Hip shooting"</Description>
+<Short language="ENGLISH">"When charging or running, a free BS test to fire a one-handed missile weapon."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_QUICK_EYE">
+<Description language="ENGLISH">"Quick Eye"</Description>
+<Short language="ENGLISH">"You may move up to your Movement while making an Aim action."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_THE_GODS_PROTECTS">
+<Description language="ENGLISH">"The Gods protects"</Description>
+<Short language="ENGLISH">"You are Fearless against servants of Chaos."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_PURE_FAITH">
+<Description language="ENGLISH">"Pure Faith"</Description>
+<Short language="ENGLISH">"+10% to hit against servants of Chaos."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_CONVALESCENCE">
+<Description language="ENGLISH">"Convalescence"</Description>
+<Short language="ENGLISH">"Diseases last fewer days: half your Toughness Bonus, minimum 1."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"5"</Page>
+</Talent>
+<Talent id="TCHN-T_NATURAL_VACCINATION">
+<Description language="ENGLISH">"Natural Vaccination"</Description>
+<Short language="ENGLISH">"Surviving a natural disease makes you immune to it afterwards."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_DENIAL">
+<Description language="ENGLISH">"Denial"</Description>
+<Short language="ENGLISH">"Reduce Damage from spells that wound you by 1."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_STUBBORN">
+<Description language="ENGLISH">"Stubborn"</Description>
+<Short language="ENGLISH">"Re-roll failed Willpower tests to resist magic."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_DECADENCE">
+<Description language="ENGLISH">"Decadence"</Description>
+<Short language="ENGLISH">"Immune to addiction to drugs and alcohol, +10% to Consume Alcohol."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_POISON_MASTER">
+<Description language="ENGLISH">"Poison Master"</Description>
+<Short language="ENGLISH">"+10% to Prepare Poison, and resisting your poisons is at -10%."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_BLOODTRACKER">
+<Description language="ENGLISH">"Bloodtracker"</Description>
+<Short language="ENGLISH">"+20% to Follow Trail, Search and Shadowing against a known target."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_RANGER">
+<Description language="ENGLISH">"Ranger"</Description>
+<Short language="ENGLISH">"Follow Trail and Shadowing against you in the wilds are at -20%."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_TOTAL_RECALL">
+<Description language="ENGLISH">"Total Recall"</Description>
+<Short language="ENGLISH">"Make an Intelligence test to remember trivial facts and minor details."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_LOREMASTER">
+<Description language="ENGLISH">"Loremaster"</Description>
+<Short language="ENGLISH">"+10% to all Academic Knowledge tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_POKER_FACE">
+<Description language="ENGLISH">"Poker Face"</Description>
+<Short language="ENGLISH">"+10% to resist Charm, Command, Gossip and Intimidate from underworld members."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_GOOD_REPUTATION">
+<Description language="ENGLISH">"Good Reputation"</Description>
+<Short language="ENGLISH">"+10 bonus with one associated group of your choice."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_BEEN_AROUND_THE_BLOCK">
+<Description language="ENGLISH">"Been around the block"</Description>
+<Short language="ENGLISH">"All Common Knowledge skills count as Basic Skills for you."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_FRIENDS_IN_EVERY_CITY">
+<Description language="ENGLISH">"Friends in every city"</Description>
+<Short language="ENGLISH">"+10% to Charm and Gossip with the matching Common Knowledge skill."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_DEADEYE_SHOT">
+<Description language="ENGLISH">"Deadeye shot"</Description>
+<Short language="ENGLISH">"No penalties for long range shooting."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_PRECISE_SHOOTING">
+<Description language="ENGLISH">"Precise shooting"</Description>
+<Short language="ENGLISH">"No penalties for aimed shots at body locations."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_LIGHT_SLEEPER">
+<Description language="ENGLISH">"Light Sleeper"</Description>
+<Short language="ENGLISH">"You count as awake even when asleep."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_WITCH_SENSE">
+<Description language="ENGLISH">"Witch Sense"</Description>
+<Short language="ENGLISH">"Use Magical Sense as a Basic skill at -20%; with the skill, +10%."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_ARMS_MASTER">
+<Description language="ENGLISH">"Arms Master"</Description>
+<Short language="ENGLISH">"Use non-proficient weapons with only a -10 penalty."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"6"</Page>
+</Talent>
+<Talent id="TCHN-T_EXPERT">
+<Description language="ENGLISH">"Expert"</Description>
+<Short language="ENGLISH">"Taking the same weapon group twice grants +5 to hit with that group."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_DUTY_UNTO_DEATH">
+<Description language="ENGLISH">"Duty Unto Death"</Description>
+<Short language="ENGLISH">"Willpower test to ignore painful injury penalties until combat ends."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_BRAVEHEART_TCHN">
+<Description language="ENGLISH">"Braveheart"</Description>
+<Short language="ENGLISH">"Once a round, take a hit meant for an adjacent ally, who must pass Agility or fall."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_ROLL_WITH_THE_BLOWS">
+<Description language="ENGLISH">"Roll with the Blows"</Description>
+<Short language="ENGLISH">"Toughness Bonus +1 against unarmed attacks and improvised weapons."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_UNARMED_WARRIOR">
+<Description language="ENGLISH">"Unarmed Warrior"</Description>
+<Short language="ENGLISH">"Armour is no longer doubled against your unarmed attacks."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_AURA_OF_MENACE">
+<Description language="ENGLISH">"Aura of Menace"</Description>
+<Short language="ENGLISH">"+10% to Command, Haggle and Intimidate when dealing with the underworld."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_ILLICIT">
+<Description language="ENGLISH">"Illicit"</Description>
+<Short language="ENGLISH">"+20 to all tests for buying and selling illegal goods."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_OVERPOWERING_BLOW">
+<Description language="ENGLISH">"Overpowering Blow"</Description>
+<Short language="ENGLISH">"+10% to rolls that check for Ulric's Fury."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_BRUTAL_HIT">
+<Description language="ENGLISH">"Brutal hit"</Description>
+<Short language="ENGLISH">"Attempts to parry your attacks suffer -10%."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_CRIPPLING_STRIKE">
+<Description language="ENGLISH">"Crippling Strike"</Description>
+<Short language="ENGLISH">"On a Critical Hit, you may choose a result of 1 or 2 instead of rolling."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_PRECISE_BLOW">
+<Description language="ENGLISH">"Precise Blow"</Description>
+<Short language="ENGLISH">"No penalties for aimed melee blows at body locations."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_BLOWBACK">
+<Description language="ENGLISH">"Blowback"</Description>
+<Short language="ENGLISH">"On a hit, deal no damage and the target must pass Agility or fall."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_DISABLING_STRIKE">
+<Description language="ENGLISH">"Disabling Strike"</Description>
+<Short language="ENGLISH">"Strike to Stun attempts always ignore Armour Bonus on the location."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_JADED">
+<Description language="ENGLISH">"Jaded"</Description>
+<Short language="ENGLISH">"You never gain insanity from ordinary horrors."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"7"</Page>
+</Talent>
+<Talent id="TCHN-T_ARMOUR_OF_CONTEMPT">
+<Description language="ENGLISH">"Armour of Contempt"</Description>
+<Short language="ENGLISH">"+10% to resist Corruption points; first Malignancy at 10 instead of 8."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_ARMOURED">
+<Description language="ENGLISH">"Armoured"</Description>
+<Short language="ENGLISH">"You never suffer penalties from wearing armour."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_TRUE_GRIT">
+<Description language="ENGLISH">"True Grit"</Description>
+<Short language="ENGLISH">"You always reduce Critical Hit results by 1."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_SOOTHING">
+<Description language="ENGLISH">"Soothing"</Description>
+<Short language="ENGLISH">"After a friend fails Charm or Gossip, test at -10% to count it as a success."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_VEILED_THREATS">
+<Description language="ENGLISH">"Veiled Threats"</Description>
+<Short language="ENGLISH">"Treat Intimidate as a Fellowship skill against non-hostile targets."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_TARGET_WEAKNESS">
+<Description language="ENGLISH">"Target Weakness"</Description>
+<Short language="ENGLISH">"+1 Damage against unarmoured targets; stacks with Mighty Shot."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_ACCURATE_EYE">
+<Description language="ENGLISH">"Accurate eye"</Description>
+<Short language="ENGLISH">"No penalties for shooting at opponents with a shield or in light cover."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_DOCTOR">
+<Description language="ENGLISH">"Doctor"</Description>
+<Short language="ENGLISH">"Broken bones you treat heal in half the time."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_PHYSIOLOGIST">
+<Description language="ENGLISH">"Physiologist"</Description>
+<Short language="ENGLISH">"Treated patients get +20 on their next Toughness test against poison or disease."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_LOGIC_MIND">
+<Description language="ENGLISH">"Logic Mind"</Description>
+<Short language="ENGLISH">"+5% to all Academic Knowledge tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_VEHICLES">
+<Description language="ENGLISH">"Vehicles"</Description>
+<Short language="ENGLISH">"+10% to Drive, Row and Sail tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_DOUBLE_TEAM">
+<Description language="ENGLISH">"Double Team"</Description>
+<Short language="ENGLISH">"+10% to hit an enemy already struck by an ally."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_STEP_ASIDE">
+<Description language="ENGLISH">"Step Aside"</Description>
+<Short language="ENGLISH">"One extra dodge after a successful first dodge."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_TRAPSETTER">
+<Description language="ENGLISH">"Trapsetter"</Description>
+<Short language="ENGLISH">"+10% to set or conceal traps."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_TRAP_HEAD">
+<Description language="ENGLISH">"Trap-head"</Description>
+<Short language="ENGLISH">"You get a chance to notice traps even when not searching."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_HORSEMASTER_TCHN">
+<Description language="ENGLISH">"Horsemaster"</Description>
+<Short language="ENGLISH">"+10% to Animal Care, Training, Charm Animal and Ride, horses only."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"8"</Page>
+</Talent>
+<Talent id="TCHN-T_BORN_IN_THE_SADDLE">
+<Description language="ENGLISH">"Born in the Saddle"</Description>
+<Short language="ENGLISH">"+10% to hit when fighting from horseback."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_HOME_UNDER_STONE">
+<Description language="ENGLISH">"Home under Stone"</Description>
+<Short language="ENGLISH">"+10% to Willpower tests when underground."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_TUNNELFIGHTER">
+<Description language="ENGLISH">"Tunnelfighter"</Description>
+<Short language="ENGLISH">"+10% to hit in close combat in tunnels and caves."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_AURA_OF_DREAD">
+<Description language="ENGLISH">"Aura of Dread"</Description>
+<Short language="ENGLISH">"Anyone approaching or using a social skill on you must first pass Willpower."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_MONSTER">
+<Description language="ENGLISH">"Monster"</Description>
+<Short language="ENGLISH">"You cause fear in your opponents when in combat."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_ORTHOPROXY">
+<Description language="ENGLISH">"Orthoproxy"</Description>
+<Short language="ENGLISH">"+20% against Intimidate and Torture."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_FAST_HEALER">
+<Description language="ENGLISH">"Fast Healer"</Description>
+<Short language="ENGLISH">"You always recover Wounds as if Lightly Wounded."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_FORCEFUL">
+<Description language="ENGLISH">"Forceful"</Description>
+<Short language="ENGLISH">"+10% to lift or push things, and carry 20% more encumbrance."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_BULGING_BICEPS">
+<Description language="ENGLISH">"Bulging Biceps"</Description>
+<Short language="ENGLISH">"Weapons lose their Unbalanced and Unwieldy qualities for you."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_COMBAT_MASTER">
+<Description language="ENGLISH">"Combat Master"</Description>
+<Short language="ENGLISH">"Opponents get no bonus for outnumbering you."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_BLADEMASTER_TCHN">
+<Description language="ENGLISH">"Blademaster"</Description>
+<Short language="ENGLISH">"Re-roll one missed attack each round."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_PUNISHING_HOLD">
+<Description language="ENGLISH">"Punishing Hold"</Description>
+<Short language="ENGLISH">"Maintaining a grapple deals damage up to DoS plus Strength Bonus, minus Toughness."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+<Talent id="TCHN-T_TAKEDOWN">
+<Description language="ENGLISH">"Takedown"</Description>
+<Short language="ENGLISH">"Charging grapple gets +30% on the Strength test; both fall, target takes a hit."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"9"</Page>
+</Talent>
+</DATA_TALENT>
+</DATA_BOOK>

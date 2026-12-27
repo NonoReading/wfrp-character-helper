@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"CLT1"</CODE_BOOK>
+<BOOK>"BOOK FAN CULT SPELLS"</BOOK>
+<BOOKNAME>"FAN CULT SPELLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Cult Spells by Alfred Nunez (WFRP mailing list, 1995). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="CLT1-SPELL_MORR_S_PEACE">
+<Description language="ENGLISH">"Morr's Peace"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="CLT1-SPELL_SUMMON_UNDEAD_OF_MORR">
+<Description language="ENGLISH">"Summon Undead of Morr"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"25"</MagicPoints>
+<Range>"10 yards of cleric"</Range>
+<Duration>"Until next dawn"</Duration>
+<Ingredients>"Feather of a raven"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

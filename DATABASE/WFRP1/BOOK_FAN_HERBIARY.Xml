@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"HRB1"</CODE_BOOK>
+<BOOK>"BOOK FAN HERBIARY"</BOOK>
+<BOOKNAME>"FAN HERBIARY"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made herbs and drugs for Warhammer Fantasy Roleplay 1st Edition, from The Old Worlder Herbiary v1.5 by Morten Krog and Andreas Forsberg and More drugs of the Old World by Stefan Fuhs. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_EQUIPMENT_V1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_ANGVARS_HELP">
+<Description language="ENGLISH">"Angvars Help"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5/-"</Cost>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_BLACK_CACKLER">
+<Description language="ENGLISH">"Black Cackler"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5/-"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_BLACK_HOVE">
+<Description language="ENGLISH">"Black Hove"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"3GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_CAPTNS_HEART">
+<Description language="ENGLISH">"Capt'ns Heart"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"9/-"</Cost>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_DELIONA">
+<Description language="ENGLISH">"Deliona"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"2GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_DILS">
+<Description language="ENGLISH">"Dils"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"10/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_ERWURGWORT">
+<Description language="ENGLISH">"Erwurgwort"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"10GC"</Cost>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_FEUERKRAUT">
+<Description language="ENGLISH">"Feuerkraut"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"15/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_FENNEL">
+<Description language="ENGLISH">"Fennel"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"9/-"</Cost>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_FINKEL">
+<Description language="ENGLISH">"Finkel"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"8GC"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_FOXTAIL">
+<Description language="ENGLISH">"Foxtail"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"2GC"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_GELBENWURZEL">
+<Description language="ENGLISH">"Gelbenwurzel"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"3GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_GOATS_HORN">
+<Description language="ENGLISH">"Goats horn"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"15/-"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_GORFANG">
+<Description language="ENGLISH">"Gorfang"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"50GC"</Cost>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_HALLORNS_REST">
+<Description language="ENGLISH">"Hallorns rest"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"12/-"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_HELLEN_AUGE">
+<Description language="ENGLISH">"Hellen-Auge"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"2GC"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_HORSEFOOT">
+<Description language="ENGLISH">"Horsefoot"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"2/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_LATHIA">
+<Description language="ENGLISH">"Lathia"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5GC"</Cost>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_MAGE_SLEEP">
+<Description language="ENGLISH">"Mage-sleep"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"7GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_SKULLCAP">
+<Description language="ENGLISH">"Skullcap"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_SLOVEFOOT">
+<Description language="ENGLISH">"Slovefoot"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"6/-"</Cost>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_SORCERORS_BUTTERCUP">
+<Description language="ENGLISH">"Sorcerors Buttercup"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"8GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_SPLAYMOOK">
+<Description language="ENGLISH">"Splaymook"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_SPRITZEL">
+<Description language="ENGLISH">"Spritzel"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"4/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_STAMPFESLAAF">
+<Description language="ENGLISH">"Stampfeslaaf"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"3GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_STORINS_RELIEF">
+<Description language="ENGLISH">"Storins Relief"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"1GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_TOEDERLICH_ARKA">
+<Description language="ENGLISH">"Toederlich Arka"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5/-"</Cost>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_PURPLE_BUTTERHAT">
+<Description language="ENGLISH">"Purple Butterhat"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"12/-"</Cost>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_VEILBUD">
+<Description language="ENGLISH">"Veilbud"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"2GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_YELLOWFOOT">
+<Description language="ENGLISH">"Yellowfoot"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"15/-"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_WITCH_PIE">
+<Description language="ENGLISH">"Witch-Pie"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"5GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_REIKSWALD_MOSS">
+<Description language="ENGLISH">"Reikswald Moss"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"3/-"</Cost>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_WINTERDREAMS">
+<Description language="ENGLISH">"Winterdreams"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"8GC"</Cost>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="HRB1-EQUIP_MEDICAL_RAGE_OF_THE_BEAST_BLOODLETTER">
+<Description language="ENGLISH">"Rage of the Beast (Bloodletter)"</Description>
+<Category>"RULES-V1CAT_MEDICAL"</Category>
+<Cost>"1GC"</Cost>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Note>""</Note>
+</EquipmentV1>
+</DATA_EQUIPMENT_V1>
+</DATA_BOOK>

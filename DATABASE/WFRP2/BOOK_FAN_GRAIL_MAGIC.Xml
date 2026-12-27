@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"GRLM"</CODE_BOOK>
+<BOOK>"BOOK FAN GRAIL MAGIC"</BOOK>
+<BOOKNAME>"MAGIC OF THE GRAIL - UNOFFICIAL SUPPLEMENT - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Magic of the Grail, unofficial supplement by Jadrax. Fan-made material, kept for private use. Warhammer Fantasy Roleplay is (c) Copyright Games Workshop Limited."</DISCLAIMER>
+<DATA_SPELL_V2>
+<SpellV2 id="GRLM-SPEL_HOLY_LIGHT">
+<Description language="ENGLISH">"Holy Light"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"6"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Lady’s Hand Mirror (+1)"</Ingredient>
+<Page>"2"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_MERCY_OF_THE_LADY">
+<Description language="ENGLISH">"Mercy of the Lady"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A ladies scarf laced with Fleur de Lys perfume (+1)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_HEALING_HANDS">
+<Description language="ENGLISH">"Healing Hands"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>"A poultice of Fleur de Lys (+1)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_SHIELD_OF_FAITH">
+<Description language="ENGLISH">"Shield of Faith"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"Vial of lake water (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_WRATH_OF_RIGHTEOUSNESS">
+<Description language="ENGLISH">"Wrath of Righteousness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A Cameo of a Knight (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_VOICE_OF_COURAGE">
+<Description language="ENGLISH">"Voice of Courage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"13"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Bretonnian Knight’s Shield (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_STEED_OF_THE_LADY">
+<Description language="ENGLISH">"Steed of the Lady"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Silver Horse Shoe (+2)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_WHISPERS_OF_THE_LADY">
+<Description language="ENGLISH">"Whispers of the Lady"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A Crystal vial of Fleur de Lys perfume (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_MIST_OF_CHALONS">
+<Description language="ENGLISH">"Mist of Chalons"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A fresh bouquet of Fleur de Lys (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_BEGUILEMENT_OF_BLONDEL">
+<Description language="ENGLISH">"Beguilement of Blondel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A skin of wine that has been flavoured Fleur de Lys (+2)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_DOOM_OF_DOL">
+<Description language="ENGLISH">"Doom of Dol"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"24"</CastingNumber>
+<CastingTime>"2 full actions"</CastingTime>
+<Ingredient>"A fresh wreath of Fleur de Lys (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="GRLM-SPEL_SPITEFUL_GLANCE">
+<Description language="ENGLISH">"Spiteful Glance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Witch Lore (Grail)"</Lore>
+<CastingNumber>"28"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A fresh garland of Fleur de Lys (+3)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="GRLM-SPEL_HOLY_LIGHT">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_MERCY_OF_THE_LADY">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_HEALING_HANDS">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_SHIELD_OF_FAITH">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_WRATH_OF_RIGHTEOUSNESS">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_VOICE_OF_COURAGE">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_STEED_OF_THE_LADY">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_WHISPERS_OF_THE_LADY">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_MIST_OF_CHALONS">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_BEGUILEMENT_OF_BLONDEL">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_DOOM_OF_DOL">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+<Sort id="GRLM-SPEL_SPITEFUL_GLANCE">
+<Talent>"SOE-T_WITCH_LORE__GRAIL"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+</DATA_BOOK>

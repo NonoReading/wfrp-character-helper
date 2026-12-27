@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"SKO1"</CODE_BOOK>
+<BOOK>"BOOK FAN SKOMORROKH SONGS"</BOOK>
+<BOOKNAME>"FAN SONGS OF THE SKOMORROKH"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="SKO1-SPELL_BREATH_OF_MIDWINTER">
+<Description language="ENGLISH">"Breath of Midwinter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a fistful of snow"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_ICE_UNDERFOOT">
+<Description language="ENGLISH">"Ice Underfoot"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"a 5-yard diameter"</Range>
+<Duration>"2D10 turns"</Duration>
+<Ingredients>"ground must be damp or snowy + fistful of snow"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_MATUSHKA_ZEMLIA_CASTIGATION">
+<Description language="ENGLISH">"Matushka Zemlia Castigation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"a 2-yard diameter centred at the point of consecration"</Range>
+<Duration>"an hour"</Duration>
+<Ingredients>"a fair bit of the invoker's blood"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_ICE_JAVELIN">
+<Description language="ENGLISH">"Ice Javelin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a shard of ice or icicle"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_SPECTRE_OF_SUMMER">
+<Description language="ENGLISH">"Spectre of Summer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"D8 turns"</Duration>
+<Ingredients>"fistful of dead flies + a hawk's feather"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_FURY_OF_THE_NORTH">
+<Description language="ENGLISH">"Fury of the North"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"3 rounds +"</Duration>
+<Ingredients>"two fistfuls of snow"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKO1-SPELL_HAIL_THE_FIREBIRD_FATHER_BEAR">
+<Description language="ENGLISH">"Hail the Firebird…/Father Bear"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skomorrokh"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"the point of invocation"</Range>
+<Duration>"an hour"</Duration>
+<Ingredients>"a curved knife and a fair bit of the invoker's blood"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

@@ -1,0 +1,3733 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"FIC1"</CODE_BOOK>
+<BOOK>"BOOK FAN CAREERS VARIOUS"</BOOK>
+<BOOKNAME>"FAN CAREERS VARIOUS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 1st Edition by various authors (warhammerforever.com, Graeme Davis, Hal Case, Joe Kushner, Rasmus B. Nielsen, Nicolai L. Nielsen, G.G. Lepper, Ben Hudgins, Alfred Nunez and others). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="FIC1-COMP_ARCANE_SIGNS">
+<Description language="ENGLISH">"Arcane Signs"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_BARROOM_BRAWLING">
+<Description language="ENGLISH">"Barroom Brawling"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_CASCADE_OF_LIFE">
+<Description language="ENGLISH">"Cascade of Life"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_COMMERCE">
+<Description language="ENGLISH">"Commerce"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_DIVE">
+<Description language="ENGLISH">"Dive"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_DRAW_RUNE_POWER">
+<Description language="ENGLISH">"Draw Rune Power"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_FEINT">
+<Description language="ENGLISH">"Feint"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_HAMMER_OF_SIGMAR">
+<Description language="ENGLISH">"Hammer of Sigmar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_IDENTIFY_ANCIENT_RUNE">
+<Description language="ENGLISH">"Identify Ancient Rune"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_IDENTIFY_RUNES">
+<Description language="ENGLISH">"Identify Runes"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_INVESTIGATE">
+<Description language="ENGLISH">"Investigate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_LEADERSHIP">
+<Description language="ENGLISH">"Leadership"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_MEDITATE">
+<Description language="ENGLISH">"Meditate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_MYSTIC_SONGS">
+<Description language="ENGLISH">"Mystic Songs"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_NAVAL_TACTICS_AND_STRATEGY">
+<Description language="ENGLISH">"Naval Tactics and Strategy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_NAVIGATION">
+<Description language="ENGLISH">"Navigation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_NO_SENSE_OF_SMELL">
+<Description language="ENGLISH">"No Sense of Smell"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_PINKING">
+<Description language="ENGLISH">"Pinking"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_READ_WRITE_MUSIC">
+<Description language="ENGLISH">"Read/Write Music"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_RECITE_RULES">
+<Description language="ENGLISH">"Recite Rules"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_SEA_LORE">
+<Description language="ENGLISH">"Sea Lore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_STONE_CARVING">
+<Description language="ENGLISH">"Stone Carving"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_STONE_LORE">
+<Description language="ENGLISH">"Stone Lore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_STREET_MANOEUVRE">
+<Description language="ENGLISH">"Street Manoeuvre"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_TUNNEL_FIGHTING">
+<Description language="ENGLISH">"Tunnel Fighting"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_WARDANCE">
+<Description language="ENGLISH">"Wardance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_WEAPON_MASTERY">
+<Description language="ENGLISH">"Weapon Mastery"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FIC1-COMP_WEAVE_RUNIC_PATTERNS">
+<Description language="ENGLISH">"Weave Runic Patterns"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="FIC1-COMP_ARCANE_LANGUAGE__DAEMONIC">
+<Description language="ENGLISH">"Daemonic"</Description>
+<Generique>"RULES-COMP_ARCANE_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_ARCANE_LANGUAGE__NECROMANTIC">
+<Description language="ENGLISH">"Necromantic"</Description>
+<Generique>"RULES-COMP_ARCANE_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_ARCANE_LANGUAGE__RUNIC_CHANTER">
+<Description language="ENGLISH">"Runic Chanter"</Description>
+<Generique>"RULES-COMP_ARCANE_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__INQUISITION">
+<Description language="ENGLISH">"Inquisition"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__JUDGE_BROTHERHOOD">
+<Description language="ENGLISH">"Judge Brotherhood"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__ORDER">
+<Description language="ENGLISH">"Order"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__PROSTITUTE">
+<Description language="ENGLISH">"Prostitute"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__RAIKIN">
+<Description language="ENGLISH">"Raikin"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__RUNE_SMITH_S">
+<Description language="ENGLISH">"Rune Smith's"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_LANGUAGE__RUNIC_CHANTER">
+<Description language="ENGLISH">"Runic Chanter"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__ANCIENT_RUNES">
+<Description language="ENGLISH">"Ancient Runes"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__INQUISITION">
+<Description language="ENGLISH">"Inquisition"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__JUDGE_BROTHERHOOD">
+<Description language="ENGLISH">"Judge Brotherhood"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__KRYRNAA">
+<Description language="ENGLISH">"Kryrnaa"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__NAVY_SIGNAL_FLAGS">
+<Description language="ENGLISH">"Navy Signal Flags"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__ORDER">
+<Description language="ENGLISH">"Order"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__PROSTITUTE">
+<Description language="ENGLISH">"Prostitute"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SECRET_SIGNS__RUNE_SMITH_S">
+<Description language="ENGLISH">"Rune Smith's"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SPECIALIST_WEAPON__DUELLING">
+<Description language="ENGLISH">"Duelling"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SPECIALIST_WEAPON__MUSKET">
+<Description language="ENGLISH">"Musket"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SPECIALIST_WEAPON__PAIRED">
+<Description language="ENGLISH">"Paired"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SPECIALIST_WEAPON__TUNNEL_ARMOUR">
+<Description language="ENGLISH">"Tunnel Armour"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FIC1-COMP_SPECIALIST_WEAPON__URAITHEN">
+<Description language="ENGLISH">"Uraithen"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="FIC1-WORK_BOUNCER">
+<Description language="ENGLISH">"Bouncer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Ambidextrous, Barroom Brawling, Disarm, Dodge Blow, Intimidate, Specialist Weapon - Fist, Street Manoeuvre - Head butt, Strike to Injure, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="FIC1-COMP_BARROOM_BRAWLING">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="FIC1-COMP_STREET_MANOEUVRE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"2 Knives, Full-body leather armour, Knuckle-dusters"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="2 Knives">"1"</Item>
+<Item name="Full-body leather armour">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_KNUCKLE_DUSTER">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_EXECUTIONER">
+<Description language="ENGLISH">"Executioner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Drive Cart, Specialist Weapon - Flail, Specialist Weapon - Two-handed, Street Fighter, Strike Mighty Blow, Strike to Injure, 75% chance of Consume Alcohol, 50% chance of Very Strong"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"75"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Executioners Hood, Pair of Manacles, Two-handed Axe or Sword, Whip, Pouch with Salt"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Executioners Hood">"1"</Item>
+<Item name="Pair of Manacles">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_WHIP">"1"</Item>
+<Item name="Pouch with Salt">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_INQUISITOR">
+<Description language="ENGLISH">"Inquisitor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cartography, Charm, Cryptography, Daemon Lore, Heal Wounds, Heraldry, History, Hypnotise, Identify Magickal Artifact, Identify Plant, Identify Undead, Intimidate, Law, Manufacture Drugs, Necromantic Lore, Public Speaking, Ride, Secret Language - Inquisition, Secret Signs - Inquisition, Street Fighter, Theology, Torture"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_HYPNOTISE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_UNDEAD">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="WRDM-COMP_NECROMANTIC_LORE">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__INQUISITION">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__INQUISITION">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+<Skill name="RULES-COMP_TORTURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Black Inquisitor robe, Black leather gloves, Crossbow and ammunition, D10 Inquisition Acolytes, Holy symbol, Horse, Inquisitorial rosette, Lextalionis Excommunicatos (The Book of Exorcism), Mail coat, Torture tools (custom made)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Black Inquisitor robe">"1"</Item>
+<Item name="Black leather gloves">"1"</Item>
+<Item name="Crossbow and ammunition">"1"</Item>
+<Item name="D10 Inquisition Acolytes">"1"</Item>
+<Item name="Holy symbol">"1"</Item>
+<Item name="Horse">"1"</Item>
+<Item name="Inquisitorial rosette">"1"</Item>
+<Item name="Lextalionis Excommunicatos">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COAT">"1"</Item>
+<Item name="Torture tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_INVESTIGATOR">
+<Description language="ENGLISH">"Investigator"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Bribery, Charm, Disarm, Disguise, Dodge Blow, Flee!, Follow Trail, Investigate, Law, Lip Reading, Pick Lock, Pick Pocket, Read/Write, Scale Sheer Surface, Shadowing, Silent Move Urban, Street Fighter"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FLEE">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="FIC1-COMP_INVESTIGATE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_LIP_READING">"100"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"100"</Skill>
+<Skill name="RULES-COMP_PICK_POCKET">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Clothing for various occasions, Disguise theatre kit, Knife, Lock picking tools, Magnifying glass, Notebook and writing equipment, Small lantern, Townhouse for office (optional), Various disguises"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Clothing for various occasions">"1"</Item>
+<Item name="Disguise theatre kit">"1"</Item>
+<Item name="Knife">"1"</Item>
+<Item name="Lock picking tools">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_MAGNIFYING_GLASS">"1"</Item>
+<Item name="Notebook and writing equipment">"1"</Item>
+<Item name="Small lantern">"1"</Item>
+<Item name="Townhouse for office">"1"</Item>
+<Item name="Various disguises">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT">
+<Description language="ENGLISH">"Knight (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Disarm, Dodge Blow, Etiquette, Heraldry, Read/Write, Ride - Horse, Secret Language - Order, Secret Signs - Order, Specialist Weapon - Flail, Specialist Weapon - Lance, Strike Mighty Blow, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__ORDER">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__ORDER">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full Heavy Plate (5 AP), Horseman's Axe or Flail, Lance, Order Symbol, Shield, Warhorse with saddle and full harness"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full Heavy Plate">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HORSEMAN_S_AXE/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Order Symbol">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Warhorse with saddle and full harness">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_PROSTITUTE">
+<Description language="ENGLISH">"Prostitute (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing, Ambidextrous, Charm, Pick Pocket, Secret Language - Prostitute, Secret Signs - Prostitute, Specialist Weapon - Fist, 50% chance of Seduction, 50% chance of Immunity to Disease"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_PICK_POCKET">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__PROSTITUTE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__PROSTITUTE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"50"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Beauty-box, Garrotte, Revealing Clothes, Stiletto"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Beauty-box">"1"</Item>
+<Item name="Garrotte">"1"</Item>
+<Item name="Revealing Clothes">"1"</Item>
+<Item name="Stiletto">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_LUXURY_PROSTITUTE">
+<Description language="ENGLISH">"Luxury Prostitute"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, Acute Hearing, Charm, Dance, Etiquette, Lightning Reflexes, Lip Reading, Musicianship, Read/Write, Seduction, Sing, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"100"</Skill>
+<Skill name="RULES-COMP_LIP_READING">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"A broad selection of very fine clothes, A town house or room at luxury inn, D4 Garrottes, D4 Stilettos, D6 Bodyguards, Lace lingerie, Some musical instruments"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="A broad selection of very fine clothes">"1"</Item>
+<Item name="A town house/room at luxury inn">"1"</Item>
+<Item name="D4 Garrottes">"1"</Item>
+<Item name="D4 Stilettos">"1"</Item>
+<Item name="D6 Bodyguards">"1"</Item>
+<Item name="Lace lingerie">"1"</Item>
+<Item name="Some musical instruments">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNE_SMITH">
+<Description language="ENGLISH">"Rune Smith (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"4"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"40"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Ambidextrous, Arcane Language - Arcane Dwarf, Arcane Signs - Dwarven Runes, Astronomy, Cryptography, Evaluate, Gem Cutting, History, Identify Magical Artefact, Magical Sense, Metallurgy, Read/Write, Rune Lore, Rune Mastery, Secret Language - Rune Smith's, Secret Signs - Rune Smith's, Smithing, Stone Working, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__ARCANE_DWARF">"100"</Skill>
+<Skill name="FIC1-COMP_ARCANE_SIGNS">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_GEM_CUTTING">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_METALLURGY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_LORE">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_MASTERY">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__RUNE_SMITH_S">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__RUNE_SMITH_S">"100"</Skill>
+<Skill name="RULES-COMP_SMITHING">"100"</Skill>
+<Skill name="RULES-COMP_STONEWORKING">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"D3 Apprentices, Forge, Library of Books about Runes, Storage of special materials (Chimera's Blood, Warp stone, Gromril, Dragon's Teeth), Storage of standard materials, Tools for Magickal smithing, Tools for standard smithing"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="D3 Apprentices">"1"</Item>
+<Item name="Forge">"1"</Item>
+<Item name="Library of Books about Runes">"1"</Item>
+<Item name="Storage of special materials">"1"</Item>
+<Item name="Storage of standard materials">"1"</Item>
+<Item name="Tools for Magickal smithing">"1"</Item>
+<Item name="Tools for standard smithing">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">
+<Description language="ENGLISH">"Runic Chanter's Apprentice"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Runic Chanter, Read/Write, Rune Lore, Secret Language - Runic Chanter, Weave Runic Patterns - Minor"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_ARCANE_LANGUAGE__RUNIC_CHANTER">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_LORE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__RUNIC_CHANTER">"100"</Skill>
+<Skill name="FIC1-COMP_WEAVE_RUNIC_PATTERNS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Reading Lenses, Writing Set"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Reading Lenses">"1"</Item>
+<Item name="Writing Set">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">
+<Description language="ENGLISH">"Runic Chanter, level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Dwarf, Identify Runes, Magickal Awareness, Magick Sense, Stone Carving, Weave Runic Patterns - Level 1"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__ARCANE_DWARF">"100"</Skill>
+<Skill name="FIC1-COMP_IDENTIFY_RUNES">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="FIC1-COMP_STONE_CARVING">"100"</Skill>
+<Skill name="FIC1-COMP_WEAVE_RUNIC_PATTERNS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rune Weapon, Chanter's Staff"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Rune Weapon">"1"</Item>
+<Item name="Chanter's Staff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">
+<Description language="ENGLISH">"Runic Chanter, level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Draw Rune Power, Metallurgy, Stone Lore, Weave Runic Patterns - Level 2"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_DRAW_RUNE_POWER">"100"</Skill>
+<Skill name="RULES-COMP_METALLURGY">"100"</Skill>
+<Skill name="FIC1-COMP_STONE_LORE">"100"</Skill>
+<Skill name="FIC1-COMP_WEAVE_RUNIC_PATTERNS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rune Weapon, Chanter's Staff"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Rune Weapon">"1"</Item>
+<Item name="Chanter's Staff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">
+<Description language="ENGLISH">"Runic Chanter, level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"40"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cryptography, Demon Lore, Identify Ancient Rune, Identify Magickal Artefact, Weave Runic Patterns - Level 3"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="FIC1-COMP_IDENTIFY_ANCIENT_RUNE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="FIC1-COMP_WEAVE_RUNIC_PATTERNS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rune Weapon, Chanter's Staff, Collection of Runic Texts, Forge and Study, Runic Power Tablet, Small fortune to fund experiments"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Rune Weapon">"1"</Item>
+<Item name="Chanter's Staff">"1"</Item>
+<Item name="Collection of Runic Texts">"1"</Item>
+<Item name="Forge and Study">"1"</Item>
+<Item name="Runic Power Tablet">"1"</Item>
+<Item name="Small fortune to fund experiments">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">
+<Description language="ENGLISH">"Runic Chanter, level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"40"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"50"</Advance>
+<Advance name="RULES-ATTR_WP">"50"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Manufacture Magick Item, Rune Mastery, Weave Runic Patterns - Level 4"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MANUFACTURE_MAGIC_ITEMS">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_MASTERY">"100"</Skill>
+<Skill name="FIC1-COMP_WEAVE_RUNIC_PATTERNS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rune Weapon, Chanter's Staff, Collection of Runic Texts, Forge and Study, Runic Power Tablet, Small fortune to fund experiments"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Rune Weapon">"1"</Item>
+<Item name="Chanter's Staff">"1"</Item>
+<Item name="Collection of Runic Texts">"1"</Item>
+<Item name="Forge and Study">"1"</Item>
+<Item name="Runic Power Tablet">"1"</Item>
+<Item name="Small fortune to fund experiments">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_W_E_M_L_JUDGE">
+<Description language="ENGLISH">"W.E.M.L. Judge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing, Ambidextrous, Barroom Brawling, Dodge Blow, Evaluate, Excellent Vision, Orientation - Underground, Read/Write, Recite Rules, Rune Lore - Dwarven Runes, Scale Sheer Surface, Secret Language - Judge Brotherhood, Secret Signs - Judge Brotherhood, Secret Signs - Ancient Runes, Specialist Weapon - Paired, Specialist Weapon - Tunnel Armour, Street Fighter, Strike Mighty Blow, Tunnel Fighting"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="FIC1-COMP_BARROOM_BRAWLING">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="FIC1-COMP_RECITE_RULES">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__JUDGE_BROTHERHOOD">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__JUDGE_BROTHERHOOD">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__ANCIENT_RUNES">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__PAIRED">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__TUNNEL_ARMOUR">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="FIC1-COMP_TUNNEL_FIGHTING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rune Weapons, Rule Book, Sign of Office, Judge Garb, Judge Writing Set, Tunnel Armour"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Rune Weapons">"1"</Item>
+<Item name="Rule Book">"1"</Item>
+<Item name="Sign of Office">"1"</Item>
+<Item name="Judge Garb">"1"</Item>
+<Item name="Judge Writing Set">"1"</Item>
+<Item name="Tunnel Armour">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_GONG_FARMER">
+<Description language="ENGLISH">"Gong Farmer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Immunity to Disease, Immunity to Poison, No Sense of Smell, Very Resilient"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"100"</Skill>
+<Skill name="FIC1-COMP_NO_SENSE_OF_SMELL">"100"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Ragged clothing, Shovel, Wheelbarrow, Lantern"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Ragged clothing">"1"</Item>
+<Item name="Shovel">"1"</Item>
+<Item name="Wheelbarrow">"1"</Item>
+<Item name="RULES-EQUIP_MISC_ILLUMINATION_LANTERN">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DRAGON_SLAYER">
+<Description language="ENGLISH">"Dragon Slayer (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"50"</Advance>
+<Advance name="RULES-ATTR_S">"4"</Advance>
+<Advance name="RULES-ATTR_T">"4"</Advance>
+<Advance name="RULES-ATTR_W">"12"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Ambidextrous, Consume Alcohol, Orientation - Underground, Scale Sheer Surface, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two-handed Axe, Two-handed Warhammer, Gladiator Death-Gloves"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="Gladiator Death-Gloves">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_GIANT_SLAYER">
+<Description language="ENGLISH">"Giant Slayer (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Ambidextrous, Specialist Weapon - Flail, Specialist Weapon - Paired, Street Manoeuvre - Own pick"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__PAIRED">"100"</Skill>
+<Skill name="FIC1-COMP_STREET_MANOEUVRE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two-handed Axe or Two-handed Warhammer, Two-handed flail, Gladiator Death-Gloves"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="Gladiator Death-Gloves">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_PRISONER">
+<Description language="ENGLISH">"Prisoner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Immunity to Disease, Dodge Blow, Sing, Gamble, 30% chance of Secret Signs - Thieves, 20% chance of Secret Language - Thieves, 20% chance of Palm Object, 10% chance of Pick Pocket, 10% chance of Carpentry, 10% chance of Mining, 10% chance of Pick Lock, 10% chance of Escapology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__THIEVES_SIGNS">"30"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__THIEVES">"20"</Skill>
+<Skill name="RULES-COMP_PALM_OBJECT">"20"</Skill>
+<Skill name="RULES-COMP_PICK_POCKET">"10"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"10"</Skill>
+<Skill name="RULES-COMP_MINING">"10"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"10"</Skill>
+<Skill name="RULES-COMP_ESCAPOLOGY">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"30% Fleas, 20% Illness, 10% Branded or maimed"</Trappings>
+</Career>
+<Career id="FIC1-WORK_HALFLING_SLINGER">
+<Description language="ENGLISH">"Halfling Slinger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment - Rural, Follow Trail, Game Hunting, Secret Language - Ranger, Secret Signs - Woodsman's, Silent Move - Rural, Specialist Weapon - Sling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__RANGER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__WOODSMAN">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__SLING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sling and ammunition, Hand weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sling and ammunition">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KRYRNAA_RAIKIN_DARK_ELF_DIVER">
+<Description language="ENGLISH">"Kryrnaa Raikin (Dark Elf diver)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment - Rural, Concealment - Urban, Dive, Excellent Vision, Fish, Cascade of Life, Secret Language - Raikin, Secret Signs - Kryrnaa, Speak Additional Language - Malteeras, Speak Additional Language - Old Worlder, Speak Additional Language - Tar-Eltharin, Specialist Weapon - Crossbow Pistol, Specialist Weapon - Net, Specialist Weapon - Parrying Weapon, Specialist Weapon - Uraithen, Silent Move - Urban, Strike Mighty Blow, Strike to Injure, Swim"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_DIVE">"100"</Skill>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_FISH">"100"</Skill>
+<Skill name="FIC1-COMP_CASCADE_OF_LIFE">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_LANGUAGE__RAIKIN">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__KRYRNAA">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__CROSSBOW_PISTOL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__NET">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__URAITHEN">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sea dragon cloak (2 AP, can be used as a shield or net), Uraithen (repeating crossbow), Trident, Dagger"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sea dragon cloak">"1"</Item>
+<Item name="Uraithen">"1"</Item>
+<Item name="Trident">"1"</Item>
+<Item name="Dagger">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_HAND_GUNNER">
+<Description language="ENGLISH">"Hand Gunner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Specialist Weapon - Firearms, Secret Language - Battle Tongue, Disarm, 25% chance of Street Fighter"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail shirt, 10 shots of ammunition and powder, Firearm (blunderbuss, arquebus or pike gun)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="10 shots of ammunition and powder">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_BLUNDERBUSS/WCOMP-EQUIP_WEAPON_FIREARM_ARQUEBUS/WCOMP-EQUIP_WEAPON_FIREARM_PIKE_GUN">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_PISTOLIER">
+<Description language="ENGLISH">"Pistolier"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Marksmanship, Specialist Weapon - Pistol, Secret Language - Battle Tongue, Dodge Blow, Ride - Horse"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Warhorse with saddle and harness, Full helm, Sleeved mail shirt, Coif and leggings, Hand weapon, 2 pistols with powder and ammunition for 20 shots"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="Full helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="Coif and leggings">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="2 pistols with powder and ammunition for 20 shots">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_TRADESMAN">
+<Description language="ENGLISH">"Tradesman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Ride - Horse, Evaluate, Haggle, Read/Write, Bribery, Charm, Numismatics, Speak Additional Language"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Goods or coins worth 250 GCs, A guard, muleskinner or seaman, A wagon with 2 horses or 5 pack horses or a small freight ship or a shop in a town"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Goods/coins worth 250 GCs">"1"</Item>
+<Item name="A guard">"1"</Item>
+<Item name="muleskinner/seaman">"1"</Item>
+<Item name="A wagon with 2 horses/5 pack horses/a small freight ship/a shop in a town">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_MERCHANT">
+<Description language="ENGLISH">"Merchant (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette, Magical Sense, Law, Haggle, Evaluate, Super Numerate, Speak Additional Language, Secret Language - Guilder, Commerce"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="FIC1-COMP_COMMERCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Goods or coins worth 1000 GCs, Warehouse, Scribe, D3 muleskinners each with a wagon or 2D4 pack horses or a 50% share in a merchant ship or a large high class shop in a town"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Goods/coins worth 1000 GCs">"1"</Item>
+<Item name="Warehouse">"1"</Item>
+<Item name="Scribe">"1"</Item>
+<Item name="D3 muleskinners each with a wagon/2D4 pack horses/a 50% share in a merchant ship/a large high class shop in a town">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_NAVY_ADMIRAL">
+<Description language="ENGLISH">"Navy Admiral"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"50"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Astronomy, Cartography, Heraldry, Etiquette, History - Naval, Law, Leadership - Naval, Naval Tactics and Strategy, Orientation, Public Speaking, Secret Signs - Navy Signal Flags, Specialist Weapon - Parrying Weapons, Specialist Weapon - Pistol"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="FIC1-COMP_LEADERSHIP">"100"</Skill>
+<Skill name="FIC1-COMP_NAVAL_TACTICS_AND_STRATEGY">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="FIC1-COMP_SECRET_SIGNS__NAVY_SIGNAL_FLAGS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Charts and compass, Naval uniform, Large hat, Spyglass, Flagship and crew, Letter of marque, Pistol with 10 shots and powder, Left-hand dagger, Command of a fleet"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Charts and compass">"1"</Item>
+<Item name="Naval uniform">"1"</Item>
+<Item name="Large hat">"1"</Item>
+<Item name="Spyglass">"1"</Item>
+<Item name="Flagship and crew">"1"</Item>
+<Item name="Letter of marque">"1"</Item>
+<Item name="Pistol with 10 shots and powder">"1"</Item>
+<Item name="Left-hand dagger">"1"</Item>
+<Item name="Command of a fleet">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_SWORD_MASTER_OF_HOETH">
+<Description language="ENGLISH">"Sword Master of Hoeth"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Arcane Elf, Concealment - Urban, Cryptography, Daemon Lore, Dance, Disguise, Dodge Blow, History, Law, Read/Write, Rune Lore, Secret Language - Guilder, Sixth Sense, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Injure, Strike to Stun, Theology, Weapon Mastery"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__ARCANE_ELF">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+<Skill name="FIC1-COMP_WEAPON_MASTERY">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven greatsword"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven greatsword">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_CADET_MUSKETEER">
+<Description language="ENGLISH">"Cadet Musketeer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write, Heraldry, History, Specialist Weapon - Duelling, Specialist Weapon - Pistol, Dodge Blow, Feint"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__DUELLING">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="FIC1-COMP_FEINT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rapier, Brace of pistols"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+<Item name="Brace of pistols">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_FIELD_MUSKETEER">
+<Description language="ENGLISH">"Field Musketeer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Ride, Strike to Stun, Disarm, Secret Language - Battle Tongue, Strike to Injure, Specialist Weapon - Musket, Specialist Weapon - Parrying"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__MUSKET">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rapier, Brace of pistols, Musket, Light-blue tunic"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+<Item name="Brace of pistols">"1"</Item>
+<Item name="Musket">"1"</Item>
+<Item name="Light-blue tunic">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_COURT_MUSKETEER">
+<Description language="ENGLISH">"Court Musketeer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Pinking, Etiquette, Story Telling, Consume Alcohol"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_PINKING">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rapier, Brace of pistols, Light-blue tunic"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+<Item name="Brace of pistols">"1"</Item>
+<Item name="Light-blue tunic">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_CAPTAIN_OF_THE_MUSKETEERS">
+<Description language="ENGLISH">"Captain of the Musketeers"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Public Speaking, Seduction, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rapier, Brace of pistols, Light-blue tunic"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+<Item name="Brace of pistols">"1"</Item>
+<Item name="Light-blue tunic">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHTS_PANTHER_SERGEANT">
+<Description language="ENGLISH">"Knights Panther - Sergeant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Ride - Horse, Secret Language - Battle Tongue, Specialist Weapon - Flail, Specialist Weapon - Pole-arm, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Stun, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail coat, Breastplate, Mail coif, Crested helmet, Shield, Tabard, Panther medallion (value 15 GC), Horse with saddle and harness, Horseman's Axe or Morning Star, D6 GC, Squire"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_COAT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Panther medallion">"1"</Item>
+<Item name="Horse with saddle and harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HORSEMAN_S_AXE/RULES-EQUIP_WEAPON_MELEE_MORNING_STAR">"1"</Item>
+<Item name="D6 GC">"1"</Item>
+<Item name="Squire">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN">
+<Description language="ENGLISH">"Knights Panther - Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Ride - Horse, Secret Language - Battle Tongue, Specialist Weapon - Flail, Specialist Weapon - Pole-arm, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Specialist Weapon - Lance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail coat, Full plate armour, Mail coif, Crested helmet, Tabard, Shield, Horseman's Axe or Morning Star, Panther medallion (value 15 GC), Horse with saddle and harness, Lance, 3D6 GC, Gleven of 5 retainers"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_COAT">"1"</Item>
+<Item name="Full plate armour">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HORSEMAN_S_AXE/RULES-EQUIP_WEAPON_MELEE_MORNING_STAR">"1"</Item>
+<Item name="Panther medallion">"1"</Item>
+<Item name="Horse with saddle and harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="3D6 GC">"1"</Item>
+<Item name="Gleven of 5 retainers">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY">
+<Description language="ENGLISH">"Reiksguard - Imperial Foot - Infantry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Specialist Weapon - Pole-arm, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Crested helmet, Sword or Hammer or Flail, Halberd"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Hammer/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HALBERD">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN">
+<Description language="ENGLISH">"Reiksguard - Imperial Foot - Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Ride - Horse, Specialist Weapon - Pole-arm, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Crested helmet, Sword or Hammer or Flail, Two-handed Hammer or Two-handed Flail"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Hammer/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="Two-handed Hammer/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY">
+<Description language="ENGLISH">"Reiksguard Knights - Imperial Cavalry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Ride - Horse, Specialist Weapon - Lance, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Crested helmet, Sword or Hammer or Flail, Lance, Warhorse with saddle and harness"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Hammer/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN">
+<Description language="ENGLISH">"Reiksguard Knights - Imperial Cavalry Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Ride - Horse, Specialist Weapon - Lance, Stubborn Determination"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="CRI1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Crested helmet, Sword or Hammer or Flail, Two-handed Hammer or Two-handed Flail, Lance, Warhorse with saddle and harness"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Hammer/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="Two-handed Hammer/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHTS_PANTHER_KNIGHT">
+<Description language="ENGLISH">"Knights Panther - Knight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Ride - Horse, Specialist Weapon - Lance, Specialist Weapon - Pole-arm"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Crested helmet, Sword or Axe or Flail, Two-handed Axe or Two-handed Flail, Lance, Warhorse with saddle and harness, Panther medallion (value 15 GC), D6 GC, Squire"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Axe/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="Panther medallion">"1"</Item>
+<Item name="D6 GC">"1"</Item>
+<Item name="Squire">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR">
+<Description language="ENGLISH">"Knights Panther - Preceptor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Ride - Horse, Specialist Weapon - Lance, Specialist Weapon - Pole-arm"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Crested helmet, Sword or Axe or Flail, Two-handed Axe or Two-handed Flail, Lance, Warhorse with saddle and harness, Panther medallion (value 15 GC), 3D6 GC, Gleven of 5 retainers"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="Crested helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Axe/RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="Panther medallion">"1"</Item>
+<Item name="3D6 GC">"1"</Item>
+<Item name="Gleven of 5 retainers">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT">
+<Description language="ENGLISH">"Knight of the White Wolf - Knight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Ride - Horse, Specialist Weapon - Pole-arm"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Sword or Axe or Hammer, Two-handed Hammer, Warhorse with saddle and harness, D6 GC, Squire"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Axe/Hammer">"1"</Item>
+<Item name="Two-handed Hammer">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="D6 GC">"1"</Item>
+<Item name="Squire">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR">
+<Description language="ENGLISH">"Knight of the White Wolf - Preceptor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Read/Write, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Stun, Strike to Injure, Etiquette, Ride - Horse, Specialist Weapon - Pole-arm"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved mail shirt and leggings, Breastplate, Mail coif, Shield, Dagger, Tabard, Bracers and greaves, Sword or Axe or Hammer, Two-handed Hammer, Warhorse with saddle and harness, 3D6 GC, Gleven of 5 retainers"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Sleeved mail shirt and leggings">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="Tabard">"1"</Item>
+<Item name="Bracers and greaves">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/Axe/Hammer">"1"</Item>
+<Item name="Two-handed Hammer">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="3D6 GC">"1"</Item>
+<Item name="Gleven of 5 retainers">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_PURGING_HAMMER">
+<Description language="ENGLISH">"Knight of the Purging Hammer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cult Doctrine - Sigmar, Disarm, Dodge Blow, Hammer of Sigmar, Ride - Horse, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="WRDM-COMP_CULT_DOCTRINE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="FIC1-COMP_HAMMER_OF_SIGMAR">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full chain mail armour, Two-handed Warhammer, Crossbow, Warhorse with saddle and harness, Bronze medallion (value 1 GC)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full chain mail armour">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_WARHAMMER">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="Bronze medallion">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE">
+<Description language="ENGLISH">"Knight of the Temple of Morr - Novice"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Dodge Blow, Etiquette, Heraldry, Ride - Horse, Smithing, Strike Mighty Blow, Tailor, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SMITHING">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_TAILOR">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Chainmail coat, Coif and helmet, Shield, Spear, Pony with saddle and plain harness, Raven pendant"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Chainmail coat">"1"</Item>
+<Item name="Coif and helmet">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="Pony with saddle and plain harness">"1"</Item>
+<Item name="Raven pendant">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR">
+<Description language="ENGLISH">"Knight of the Temple of Morr - Templar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Identify Undead, Secret Language - Battle Tongue, Secret Language - Classical, Secret Signs - Templar, Specialist Weapon - Lance, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_UNDEAD">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full plate armour, Shield, Black habit and cloak, Warhorse with saddle and harness, Lance, Raven pendant"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full plate armour">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Black habit and cloak">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Raven pendant">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR">
+<Description language="ENGLISH">"Knight of the Temple of Morr - Preceptor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Cartography, Read/Write, Ride, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike to Injure, Immunity to Fear, Night Vision, Weapon Mastery - Lance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="WRDM-COMP_IMMUNITY_TO_FEAR">"100"</Skill>
+<Skill name="RULES-COMP_NIGHT_VISION">"100"</Skill>
+<Skill name="FIC1-COMP_WEAPON_MASTERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full plate armour, Shield, Black habit and cloak, Warhorse with saddle and harness, Lance, Raven pendant, Flail, Two-handed Sword"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full plate armour">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Black habit and cloak">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Raven pendant">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_MASTER">
+<Description language="ENGLISH">"Knight of the Temple of Morr - Master"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"9"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cryptography, Divining, Law, Public Speaking, Read/Write, Speak Additional Language, Immunity to Terror, Weapon Mastery - Two-handed, Weapon Mastery - Flail"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DIVINING">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="WRDM-COMP_IMMUNITY_TO_TERROR">"100"</Skill>
+<Skill name="FIC1-COMP_WEAPON_MASTERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full plate armour, Shield, Black habit and cloak, Warhorse with saddle and harness, Lance, Raven pendant, Flail, Two-handed Sword"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full plate armour">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Black habit and cloak">"1"</Item>
+<Item name="Warhorse with saddle and harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="Raven pendant">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_COMBAT_MONK_LEVEL_1">
+<Description language="ENGLISH">"Combat Monk, level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Meditate, Street Fighter, Strike Mighty Blow, Dodge Blow, Philosophy"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_MEDITATE">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="MOW1-COMP_PHILOSOPHY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="FIC1-WORK_COMBAT_MONK_LEVEL_2">
+<Description language="ENGLISH">"Combat Monk, level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Magical Sense, Strike to Stun, Strike to Injure, Disarm, Acrobatics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_ACROBATICS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="FIC1-WORK_COMBAT_MONK_LEVEL_3">
+<Description language="ENGLISH">"Combat Monk, level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Magical Awareness, Ambidextrous, Sixth Sense"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sword"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_COMBAT_MONK_LEVEL_4">
+<Description language="ENGLISH">"Combat Monk, level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Contortionist, Acute Hearing, Excellent Vision, Night Vision, Public Speaking"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONTORTIONIST">"100"</Skill>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_NIGHT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="FIC1-WORK_DARK_SEER">
+<Description language="ENGLISH">"Dark Seer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Magick, Secret Language - Classical, Magical Sense, Divining, 50% chance of Read/Write, 50% chance of Hypnotise, 25% chance of Scroll Lore, 10% chance of Astronomy"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_DIVINING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"50"</Skill>
+<Skill name="RULES-COMP_HYPNOTISE">"50"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"25"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Divination gear (bones, sand tray, dice)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Divination gear">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_PROPHET_DARK_SERVANT">
+<Description language="ENGLISH">"Prophet (Dark Servant)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write, Hypnotise, Scroll Lore, Astronomy, Arcane Language - Daemonic, Arcane Language - Necromantic, Cast Spells - Petty, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_HYPNOTISE">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="FIC1-COMP_ARCANE_LANGUAGE__DAEMONIC">"100"</Skill>
+<Skill name="FIC1-COMP_ARCANE_LANGUAGE__NECROMANTIC">"100"</Skill>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Prophet's staff, 10D6 Gold Crowns, D6 Followers, 1 Dark Seer"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Prophet's staff">"1"</Item>
+<Item name="10D6 Gold Crowns">"1"</Item>
+<Item name="D6 Followers">"1"</Item>
+<Item name="1 Dark Seer">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_WARLOCK_DARK_SERVANT">
+<Description language="ENGLISH">"Warlock (Dark Servant)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Identify Undead, Torture, Daemon Lore, Cast Spells - Demonic 1, Cast Spells - Necromantic 1, Meditate, Magical Awareness"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_IDENTIFY_UNDEAD">"100"</Skill>
+<Skill name="RULES-COMP_TORTURE">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="FIC1-COMP_MEDITATE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"D3 books of occult background (minor), 1 book of occult background (major), 10D10 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="D3 books of occult background">"1"</Item>
+<Item name="1 book of occult background">"1"</Item>
+<Item name="10D10 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_HELLRAISER">
+<Description language="ENGLISH">"Hellraiser"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Identify Magical Artefact, Cast Spells - Demonic 2, Cast Spells - Necromantic 2, Manufacture Drugs"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"2D6 Followers, D3 Dark Seers, 1 Prophet, D3 books of occult background (major), 20D10 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="2D6 Followers">"1"</Item>
+<Item name="D3 Dark Seers">"1"</Item>
+<Item name="1 Prophet">"1"</Item>
+<Item name="D3 books of occult background">"1"</Item>
+<Item name="20D10 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DOLGAN_HORSE_ARCHER">
+<Description language="ENGLISH">"Dolgan Horse Archer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Marksmanship, Orientation, Ride, Trick Riding"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Shortbow, Quiver with 20 arrows, Hand weapon, Sturdy warm clothing, Horse with saddle, Spear, 1D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_SHORT_BOW">"1"</Item>
+<Item name="Quiver with 20 arrows">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Sturdy warm clothing">"1"</Item>
+<Item name="Horse with saddle">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="1D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DOLGAN_NOBLE">
+<Description language="ENGLISH">"Dolgan Noble"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Luck, Orientation, Ride, Speak Additional Language, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_LUCK">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Finest Dolgan clothing, Additional horse, Hand weapon, Sturdy warm clothing, Horse with saddle, Spear, 1D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Finest Dolgan clothing">"1"</Item>
+<Item name="Additional horse">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Sturdy warm clothing">"1"</Item>
+<Item name="Horse with saddle">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="1D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DOLGAN_CARAVANEER">
+<Description language="ENGLISH">"Dolgan Caravaneer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Drive Cart, Evaluate, Follow Trail, Orientation, Ride - Horse"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Sturdy warm clothing, Horse with saddle, Spear, 1D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Sturdy warm clothing">"1"</Item>
+<Item name="Horse with saddle">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="1D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DOLGAN_SMUGGLER">
+<Description language="ENGLISH">"Dolgan Smuggler"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Drive Cart, Concealment - Rural, Follow Trail, Orientation, Silent Move - Rural"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Clothes, 2D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Clothes">"1"</Item>
+<Item name="2D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_CULTIVATOR">
+<Description language="ENGLISH">"Cultivator"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment - Rural, Cure Disease, Dowsing, Herb Lore, Identify Plant, Silent Move - Rural, Specialist Weapon - Two-handed, Specialist Weapon - Pole-arm, Specialist Weapon - Flail"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_DOWSING">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Bow, Flail, Pruning saw, Seed pouches"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Bow">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="Pruning saw">"1"</Item>
+<Item name="Seed pouches">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_MIDWIFE_OF_RHYA">
+<Description language="ENGLISH">"Midwife of Rhya"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cook, Cure Disease, Drive Cart, Heal Wounds, Herb Lore, Identify Plant, Immunity to Disease, Manufacture Drugs"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Green chasuble with cult symbols, Sling bag with dried herbs, Pestle and mortar, Shoulder bag with towels and baby blankets"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Green chasuble with cult symbols">"1"</Item>
+<Item name="Sling bag with dried herbs">"1"</Item>
+<Item name="Pestle and mortar">"1"</Item>
+<Item name="Shoulder bag with towels and baby blankets">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_FANG_OF_WINTER">
+<Description language="ENGLISH">"Fang of Winter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Frenzied Attack, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Street Fighter, Strike Mighty Blow, Strike to Injure, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail shirt, Breastplate, Two-handed weapon or Shield, Hand weapon, D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_BREAST_PLATE">"1"</Item>
+<Item name="Two-handed weapon/RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_ORDER_OF_THE_FLAME">
+<Description language="ENGLISH">"Order of the Flame"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Frenzied Attack, Secret Language - Battle Tongue, Specialist Weapon - Two-handed, Street Fighter, Strike Mighty Blow, Strike to Injure, Strike to Stun, Marksmanship"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail shirt, Shield, Hand weapon, Bow, D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Bow">"1"</Item>
+<Item name="D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT">
+<Description language="ENGLISH">"Mariner (Order of the Trident)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Astronomy, Cartography, Disarm, Dodge Blow, Navigation, Orientation, Read/Write, Row, Sailing, Scale Sheer Surface, Sea Lore, Secret Language - Battle Tongue, Secret Signs - Templar, Speak Additional Language, Specialist Weapon - Pistol, Street Fighter, Strike Mighty Blow, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="FIC1-COMP_SEA_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__TEMPLAR">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail shirt, Shield, Bow or Crossbow, Pistol with ammunition and powder, Grappling hook with 10 yards of rope"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Bow/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="Pistol with ammunition and powder">"1"</Item>
+<Item name="Grappling hook with 10 yards of rope">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_WINECRAFTER">
+<Description language="ENGLISH">"Winecrafter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Carpentry, Consume Alcohol, Cook, Etiquette, Herb Lore, Identify Plant, Manufacture Drugs, Silent Move - Rural, Story Telling, Viniculture"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="MOW1-COMP_VINICULTURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Leather jerkin, Pruning tools, Wine barrels, Underground storage"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Pruning tools">"1"</Item>
+<Item name="Wine barrels">"1"</Item>
+<Item name="Underground storage">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_BARD_LEVEL_1">
+<Description language="ENGLISH">"Bard, level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Clown, Dance, Mystic Songs - 1, Read/Write, Read/Write Music, Speak Additional Language"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CLOWN">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="FIC1-COMP_MYSTIC_SONGS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="FIC1-COMP_READ_WRITE_MUSIC">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Lute or Mandolin, Sheet music, Colourful clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_MISC_MUSIC_LUTE/RULES-EQUIP_MISC_MUSIC_MANDOLIN">"1"</Item>
+<Item name="Sheet music">"1"</Item>
+<Item name="Colourful clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_BARD_LEVEL_2">
+<Description language="ENGLISH">"Bard, level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, History, Mimic, Mystic Songs - 2, Speak Additional Language"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_MIMIC">"100"</Skill>
+<Skill name="FIC1-COMP_MYSTIC_SONGS">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Lute or Mandolin, Sheet music, Colourful clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_MISC_MUSIC_LUTE/RULES-EQUIP_MISC_MUSIC_MANDOLIN">"1"</Item>
+<Item name="Sheet music">"1"</Item>
+<Item name="Colourful clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_BARD_LEVEL_3">
+<Description language="ENGLISH">"Bard, level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Mystic Songs - 3, Speak Additional Language, Story Telling, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="FIC1-COMP_MYSTIC_SONGS">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Lute or Mandolin, Sheet music, Colourful clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_MISC_MUSIC_LUTE/RULES-EQUIP_MISC_MUSIC_MANDOLIN">"1"</Item>
+<Item name="Sheet music">"1"</Item>
+<Item name="Colourful clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_BARD_LEVEL_4">
+<Description language="ENGLISH">"Bard, level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"40"</Advance>
+</AdvanceScheme>
+<Skills>"Linguistics, Magical Sense, Mystic Songs - 4, Speak Additional Language, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="FIC1-COMP_MYSTIC_SONGS">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Lute or Mandolin, Sheet music, Colourful clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_MISC_MUSIC_LUTE/RULES-EQUIP_MISC_MUSIC_MANDOLIN">"1"</Item>
+<Item name="Sheet music">"1"</Item>
+<Item name="Colourful clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_WARDANCER">
+<Description language="ENGLISH">"Wardancer (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Acrobatics, Ambidextrous, Dance, Distract, Dodge Blow, Marksmanship, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Injure, Transfix, Warchant, Whirling Death"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACROBATICS">"100"</Skill>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="APOCN-COMP_DISTRACT">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="APOCN-COMP_TRANSFIX">"100"</Skill>
+<Skill name="APOCN-COMP_WARCHANT">"100"</Skill>
+<Skill name="APOCN-COMP_WHIRLING_DEATH">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="FIC1-WORK_WARDANCER_MADALFRED">
+<Description language="ENGLISH">"Wardancer (MadAlfred)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, Acrobatics, Dance, Disarm, Dodge Blow, Marksmanship, Sing, Specialist Weapon - Paired, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Injure, Transfix, Warchant, Wardance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_ACROBATICS">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="FIC1-COMP_SPECIALIST_WEAPON__PAIRED">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="APOCN-COMP_TRANSFIX">"100"</Skill>
+<Skill name="APOCN-COMP_WARCHANT">"100"</Skill>
+<Skill name="FIC1-COMP_WARDANCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon, Shield, Spear or Two-handed Sword or Two-handed Axe"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD/RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DRAGON_SLAYER_NUNEZ">
+<Description language="ENGLISH">"Dragon Slayer (Nunez)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Follow Trail, Frenzied Attack, Immunity to Fear, Immunity to Poison"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="WRDM-COMP_IMMUNITY_TO_FEAR">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two-handed Axe, Two-handed flail, Two-handed Sword, Mail shirt, Ritual scarring"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Ritual scarring">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FIC1-WORK_DAEMON_SLAYER">
+<Description language="ENGLISH">"Daemon Slayer (FIC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"4"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"40"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Daemon Lore, Immunity to Disease, Immunity to Terror, Shadowing"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="WRDM-COMP_IMMUNITY_TO_TERROR">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two-handed Axe, Two-handed flail, Two-handed Sword, Mail shirt, Ritual scarring"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_FLAIL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Ritual scarring">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_BODYGUARD">"FIC1-WORK_BOUNCER"</Link>
+<Link name="RULES-WORK_FOOTPAD">"FIC1-WORK_BOUNCER"</Link>
+<Link name="RULES-WORK_MERCENARY">"FIC1-WORK_BOUNCER"</Link>
+<Link name="RULES-WORK_OUTLAW">"FIC1-WORK_BOUNCER"</Link>
+<Link name="RULES-WORK_PROTAGONIST">"FIC1-WORK_BOUNCER"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_BODYGUARD"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_FENCE"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_FOOTPAD"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_MERCENARY"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_OUTLAW"</Link>
+<Link name="FIC1-WORK_BOUNCER">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="RULES-WORK_BEGGAR">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="RULES-WORK_JAILER">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="RULES-WORK_PROTAGONIST">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="RULES-WORK_RAT_CATCHER">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="RULES-WORK_TORTURER">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="FIC1-WORK_EXECUTIONER">"RULES-WORK_JAILER"</Link>
+<Link name="FIC1-WORK_EXECUTIONER">"RULES-WORK_SLAVER"</Link>
+<Link name="FIC1-WORK_EXECUTIONER">"RULES-WORK_SOLDIER"</Link>
+<Link name="FIC1-WORK_EXECUTIONER">"RULES-WORK_TORTURER"</Link>
+<Link name="RULES-WORK_CLERIC_2">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_CLERIC_3">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_CLERIC_4">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_WIZARD_2">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_WIZARD_3">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_WIZARD_4">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_TEMPLAR">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="RULES-WORK_WITCH_HUNTER">"FIC1-WORK_INQUISITOR"</Link>
+<Link name="FIC1-WORK_INQUISITOR">"RULES-WORK_PHYSICIAN"</Link>
+<Link name="FIC1-WORK_INQUISITOR">"RULES-WORK_TORTURER"</Link>
+<Link name="FIC1-WORK_INQUISITOR">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_BOUNTY_HUNTER">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_EXCISEMAN">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_FENCE">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_LAWYER">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_SCRIBE">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="RULES-WORK_WATCHMAN">"FIC1-WORK_INVESTIGATOR"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_FENCE"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_LAWYER"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_INVESTIGATOR">"RULES-WORK_THIEF"</Link>
+<Link name="RULES-WORK_FREELANCE">"FIC1-WORK_KNIGHT"</Link>
+<Link name="RULES-WORK_JUDICIAL_CHAMPION">"FIC1-WORK_KNIGHT"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_KNIGHT"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_KNIGHT"</Link>
+<Link name="RULES-WORK_TEMPLAR">"FIC1-WORK_KNIGHT"</Link>
+<Link name="FIC1-WORK_KNIGHT">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_KNIGHT">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_KNIGHT">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_KNIGHT">"RULES-WORK_NOBLE"</Link>
+<Link name="FIC1-WORK_KNIGHT">"RULES-WORK_TEMPLAR"</Link>
+<Link name="RULES-WORK_ENTERTAINER">"FIC1-WORK_PROSTITUTE"</Link>
+<Link name="RULES-WORK_SERVANT">"FIC1-WORK_PROSTITUTE"</Link>
+<Link name="RULES-WORK_THIEF">"FIC1-WORK_PROSTITUTE"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"RULES-WORK_ENTERTAINER"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"FIC1-WORK_LUXURY_PROSTITUTE"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"RULES-WORK_MERCENARY"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"RULES-WORK_SERVANT"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"RULES-WORK_THIEF"</Link>
+<Link name="BOTR-WORK_SPY">"FIC1-WORK_LUXURY_PROSTITUTE"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"RULES-WORK_ASSASSIN"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"FIC1-WORK_MERCHANT"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"RULES-WORK_OUTLAW"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"RULES-WORK_MERCENARY"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"BOTR-WORK_SPY"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"RULES-WORK_NOBLE"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="WCOMP-WORK_DWARF_LOREMASTER">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNE_SMITH">"WCOMP-WORK_DWARF_LOREMASTER"</Link>
+<Link name="FIC1-WORK_RUNE_SMITH">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNE_SMITH">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="WCOMP-WORK_DWARF_LOREMASTER">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="RULES-WORK_STUDENT">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="FIC1-WORK_W_E_M_L_JUDGE">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">"RULES-WORK_ARTISANS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE">"FIC1-WORK_RUNIC_CHANTER_LEVEL_1"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">"FIC1-WORK_RUNIC_CHANTER_LEVEL_2"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_1">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">"FIC1-WORK_RUNIC_CHANTER_LEVEL_3"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_2">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">"FIC1-WORK_RUNIC_CHANTER_LEVEL_4"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_3">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">"WCOMP-WORK_DWARF_LOREMASTER"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">"FIC1-WORK_RUNE_SMITH"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="FIC1-WORK_RUNIC_CHANTER_LEVEL_4">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="RULES-WORK_CLERIC_2">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="RULES-WORK_CLERIC_3">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="RULES-WORK_CLERIC_4">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="RULES-WORK_ENGINEER">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="WCOMP-WORK_DWARF_LOREMASTER">"FIC1-WORK_W_E_M_L_JUDGE"</Link>
+<Link name="FIC1-WORK_W_E_M_L_JUDGE">"WCOMP-WORK_DWARF_LOREMASTER"</Link>
+<Link name="FIC1-WORK_W_E_M_L_JUDGE">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_W_E_M_L_JUDGE">"RULES-WORK_TROLL_SLAYER"</Link>
+<Link name="FIC1-WORK_GONG_FARMER">"BOTR-WORK_AGITATOR"</Link>
+<Link name="FIC1-WORK_GONG_FARMER">"RULES-WORK_BEGGAR"</Link>
+<Link name="FIC1-WORK_GONG_FARMER">"RULES-WORK_GRAVE_ROBBER"</Link>
+<Link name="FIC1-WORK_GONG_FARMER">"RULES-WORK_LABOURER"</Link>
+<Link name="FIC1-WORK_GONG_FARMER">"RULES-WORK_RAT_CATCHER"</Link>
+<Link name="FIC1-WORK_GIANT_SLAYER">"FIC1-WORK_DRAGON_SLAYER"</Link>
+<Link name="FIC1-WORK_DRAGON_SLAYER">"RULES-WORK_INITIATE"</Link>
+<Link name="RULES-WORK_TROLL_SLAYER">"FIC1-WORK_GIANT_SLAYER"</Link>
+<Link name="FIC1-WORK_GIANT_SLAYER">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_PRISONER">"BOTR-WORK_AGITATOR"</Link>
+<Link name="FIC1-WORK_PRISONER">"RULES-WORK_JAILER"</Link>
+<Link name="FIC1-WORK_PRISONER">"FIC1-WORK_EXECUTIONER"</Link>
+<Link name="FIC1-WORK_PRISONER">"RULES-WORK_OUTLAW"</Link>
+<Link name="FIC1-WORK_PRISONER">"RULES-WORK_PIT_FIGHTER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"FIC1-WORK_HALFLING_SLINGER"</Link>
+<Link name="RULES-WORK_HUNTER">"FIC1-WORK_HALFLING_SLINGER"</Link>
+<Link name="RULES-WORK_SCOUT">"FIC1-WORK_HALFLING_SLINGER"</Link>
+<Link name="RULES-WORK_TARGETEER">"FIC1-WORK_HALFLING_SLINGER"</Link>
+<Link name="FIC1-WORK_HALFLING_SLINGER">"RULES-WORK_GAMEKEEPER"</Link>
+<Link name="FIC1-WORK_HALFLING_SLINGER">"RULES-WORK_HUNTER"</Link>
+<Link name="FIC1-WORK_HALFLING_SLINGER">"RULES-WORK_SCOUT"</Link>
+<Link name="FIC1-WORK_HALFLING_SLINGER">"RULES-WORK_TARGETEER"</Link>
+<Link name="FIC1-WORK_KRYRNAA_RAIKIN_DARK_ELF_DIVER">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="FIC1-WORK_KRYRNAA_RAIKIN_DARK_ELF_DIVER">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="RULES-WORK_SOLDIER">"FIC1-WORK_HAND_GUNNER"</Link>
+<Link name="RULES-WORK_MERCENARY">"FIC1-WORK_HAND_GUNNER"</Link>
+<Link name="RULES-WORK_COACHMAN">"FIC1-WORK_HAND_GUNNER"</Link>
+<Link name="FIC1-WORK_HAND_GUNNER">"RULES-WORK_GUNNER"</Link>
+<Link name="FIC1-WORK_HAND_GUNNER">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="FIC1-WORK_HAND_GUNNER">"RULES-WORK_MERCENARY"</Link>
+<Link name="FIC1-WORK_HAND_GUNNER">"RULES-WORK_OUTLAW"</Link>
+<Link name="FIC1-WORK_HAND_GUNNER">"RULES-WORK_RACONTEUR"</Link>
+<Link name="RULES-WORK_HIGHWAYMAN">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="RULES-WORK_DUELLIST">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="RULES-WORK_SOLDIER">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="RULES-WORK_FREELANCE">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="FIC1-WORK_PISTOLIER">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="FIC1-WORK_PISTOLIER">"RULES-WORK_DUELLIST"</Link>
+<Link name="FIC1-WORK_PISTOLIER">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_PISTOLIER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="RULES-WORK_SCRIBE">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_EXCISEMAN">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_TOLL_KEEPER">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_TRADER">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_PEDLAR">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_SLAVER">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="RULES-WORK_ARTISAN">"FIC1-WORK_TRADESMAN"</Link>
+<Link name="FIC1-WORK_TRADESMAN">"RULES-WORK_SLAVER"</Link>
+<Link name="FIC1-WORK_TRADESMAN">"FIC1-WORK_MERCHANT"</Link>
+<Link name="FIC1-WORK_TRADESMAN">"RULES-WORK_FENCE"</Link>
+<Link name="FIC1-WORK_TRADESMAN">"RULES-WORK_ARTISAN"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FIC1-WORK_MERCHANT"</Link>
+<Link name="RULES-WORK_LAWYER">"FIC1-WORK_MERCHANT"</Link>
+<Link name="RULES-WORK_EXPLORER">"FIC1-WORK_MERCHANT"</Link>
+<Link name="FIC1-WORK_MERCHANT">"RULES-WORK_LAWYER"</Link>
+<Link name="FIC1-WORK_MERCHANT">"RULES-WORK_EXPLORER"</Link>
+<Link name="FIC1-WORK_MERCHANT">"RULES-WORK_SCHOLAR"</Link>
+<Link name="RULES-WORK_SEA_CAPTAIN">"FIC1-WORK_NAVY_ADMIRAL"</Link>
+<Link name="RULES-WORK_EXPLORER">"FIC1-WORK_NAVY_ADMIRAL"</Link>
+<Link name="APOCN-WORK_NOBLE_3">"FIC1-WORK_NAVY_ADMIRAL"</Link>
+<Link name="FIC1-WORK_NAVY_ADMIRAL">"RULES-WORK_EXPLORER"</Link>
+<Link name="FIC1-WORK_NAVY_ADMIRAL">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_NAVY_ADMIRAL">"RULES-WORK_NOBLE"</Link>
+<Link name="FIC1-WORK_NAVY_ADMIRAL">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="RULES-WORK_DUELLIST">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="RULES-WORK_JUDICIAL_CHAMPION">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="RULES-WORK_WITCH_HUNTER">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="RULES-WORK_INITIATE">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="BOTR-WORK_SPY">"FIC1-WORK_SWORD_MASTER_OF_HOETH"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_NOBLE"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"BOTR-WORK_SPY"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_RACONTEUR"</Link>
+<Link name="FIC1-WORK_SWORD_MASTER_OF_HOETH">"RULES-WORK_LAWYER"</Link>
+<Link name="FIC1-WORK_CADET_MUSKETEER">"FIC1-WORK_FIELD_MUSKETEER"</Link>
+<Link name="FIC1-WORK_FIELD_MUSKETEER">"FIC1-WORK_COURT_MUSKETEER"</Link>
+<Link name="FIC1-WORK_COURT_MUSKETEER">"FIC1-WORK_CAPTAIN_OF_THE_MUSKETEERS"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"FIC1-WORK_KNIGHTS_PANTHER_SERGEANT"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_KNIGHTS_PANTHER_SERGEANT"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FIC1-WORK_KNIGHTS_PANTHER_SERGEANT"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_SERGEANT">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_SERGEANT">"FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_SERGEANT">"RULES-WORK_CLERIC_1"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN">"RULES-WORK_TEMPLAR"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_CAPTAIN">"RULES-WORK_CLERIC_1"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY">"FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_INFANTRY">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN">"RULES-WORK_TEMPLAR"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_IMPERIAL_FOOT_CAPTAIN">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN">"RULES-WORK_TEMPLAR"</Link>
+<Link name="FIC1-WORK_REIKSGUARD_KNIGHTS_IMPERIAL_CAVALRY_CAPTAIN">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FIC1-WORK_KNIGHTS_PANTHER_KNIGHT"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"FIC1-WORK_KNIGHTS_PANTHER_KNIGHT"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_KNIGHTS_PANTHER_KNIGHT"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_KNIGHT">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_KNIGHT">"FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_KNIGHT">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR">"RULES-WORK_TEMPLAR"</Link>
+<Link name="FIC1-WORK_KNIGHTS_PANTHER_PRECEPTOR">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT"</Link>
+<Link name="RULES-WORK_SQUIRE">"FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT">"FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_KNIGHT">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR">"RULES-WORK_TEMPLAR"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_WHITE_WOLF_PRECEPTOR">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_INITIATE">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE"</Link>
+<Link name="RULES-WORK_NOBLE">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE"</Link>
+<Link name="RULES-WORK_FREELANCE">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE"</Link>
+<Link name="RULES-WORK_JUDICIAL_CHAMPION">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_NOVICE">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_TEMPLAR">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR">"FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_MASTER"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_PRECEPTOR">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_MASTER">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_MASTER">"RULES-WORK_FREELANCE"</Link>
+<Link name="FIC1-WORK_KNIGHT_OF_THE_TEMPLE_OF_MORR_MASTER">"RULES-WORK_WITCH_HUNTER"</Link>
+<Link name="RULES-WORK_INITIATE">"FIC1-WORK_COMBAT_MONK_LEVEL_1"</Link>
+<Link name="FIC1-WORK_COMBAT_MONK_LEVEL_1">"FIC1-WORK_COMBAT_MONK_LEVEL_2"</Link>
+<Link name="FIC1-WORK_COMBAT_MONK_LEVEL_2">"FIC1-WORK_COMBAT_MONK_LEVEL_3"</Link>
+<Link name="FIC1-WORK_COMBAT_MONK_LEVEL_3">"FIC1-WORK_COMBAT_MONK_LEVEL_4"</Link>
+<Link name="FIC1-WORK_DARK_SEER">"FIC1-WORK_PROPHET_DARK_SERVANT"</Link>
+<Link name="FIC1-WORK_DARK_SEER">"BOTR-WORK_AGITATOR"</Link>
+<Link name="FIC1-WORK_DARK_SEER">"RULES-WORK_HYPNOTIST"</Link>
+<Link name="FIC1-WORK_DARK_SEER">"RULES-WORK_PHYSICIANS_STUDENT"</Link>
+<Link name="FIC1-WORK_PROPHET_DARK_SERVANT">"FIC1-WORK_WARLOCK_DARK_SERVANT"</Link>
+<Link name="FIC1-WORK_PROPHET_DARK_SERVANT">"RULES-WORK_DEMONOLOGIST_1"</Link>
+<Link name="FIC1-WORK_PROPHET_DARK_SERVANT">"RULES-WORK_NECROMANCER_1"</Link>
+<Link name="FIC1-WORK_WARLOCK_DARK_SERVANT">"FIC1-WORK_HELLRAISER"</Link>
+<Link name="FIC1-WORK_WARLOCK_DARK_SERVANT">"RULES-WORK_DEMONOLOGIST_2"</Link>
+<Link name="FIC1-WORK_WARLOCK_DARK_SERVANT">"RULES-WORK_NECROMANCER_2"</Link>
+<Link name="FIC1-WORK_HELLRAISER">"RULES-WORK_DEMONOLOGIST_3"</Link>
+<Link name="FIC1-WORK_HELLRAISER">"RULES-WORK_NECROMANCER_3"</Link>
+<Link name="RULES-WORK_INITIATE">"FIC1-WORK_CULTIVATOR"</Link>
+<Link name="FIC1-WORK_CULTIVATOR">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_CULTIVATOR">"RULES-WORK_EXPLORER"</Link>
+<Link name="FIC1-WORK_CULTIVATOR">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_INITIATE">"FIC1-WORK_MIDWIFE_OF_RHYA"</Link>
+<Link name="FIC1-WORK_MIDWIFE_OF_RHYA">"RULES-WORK_CLERIC_1"</Link>
+<Link name="FIC1-WORK_MIDWIFE_OF_RHYA">"RULES-WORK_PHARMACIST"</Link>
+<Link name="FIC1-WORK_MIDWIFE_OF_RHYA">"RULES-WORK_PHYSICIANS_STUDENT"</Link>
+<Link name="RULES-WORK_MERCENARY">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="RULES-WORK_PIT_FIGHTER">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="RULES-WORK_SOLDIER">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="RULES-WORK_WATCHMAN">"FIC1-WORK_FANG_OF_WINTER"</Link>
+<Link name="FIC1-WORK_FANG_OF_WINTER">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FIC1-WORK_FANG_OF_WINTER">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="FIC1-WORK_FANG_OF_WINTER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_FANG_OF_WINTER">"RULES-WORK_TEMPLAR"</Link>
+<Link name="RULES-WORK_MERCENARY">"FIC1-WORK_ORDER_OF_THE_FLAME"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"FIC1-WORK_ORDER_OF_THE_FLAME"</Link>
+<Link name="RULES-WORK_SOLDIER">"FIC1-WORK_ORDER_OF_THE_FLAME"</Link>
+<Link name="RULES-WORK_WATCHMAN">"FIC1-WORK_ORDER_OF_THE_FLAME"</Link>
+<Link name="FIC1-WORK_ORDER_OF_THE_FLAME">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_ORDER_OF_THE_FLAME">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_ORDER_OF_THE_FLAME">"RULES-WORK_TEMPLAR"</Link>
+<Link name="RULES-WORK_BOATMAN">"FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT"</Link>
+<Link name="RULES-WORK_MARINE">"FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT"</Link>
+<Link name="RULES-WORK_NAVIGATOR">"FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT"</Link>
+<Link name="DSS-WORK_PILOT">"FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT"</Link>
+<Link name="RULES-WORK_SEAMAN">"FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT"</Link>
+<Link name="FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT">"RULES-WORK_EXPLORER"</Link>
+<Link name="FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_MARINER_ORDER_OF_THE_TRIDENT">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"FIC1-WORK_WINECRAFTER"</Link>
+<Link name="RULES-WORK_HERBALIST">"FIC1-WORK_WINECRAFTER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"FIC1-WORK_WINECRAFTER"</Link>
+<Link name="RULES-WORK_MINSTREL">"FIC1-WORK_WINECRAFTER"</Link>
+<Link name="RULES-WORK_WOODSMAN">"FIC1-WORK_WINECRAFTER"</Link>
+<Link name="FIC1-WORK_WINECRAFTER">"RULES-WORK_ENTERTAINER"</Link>
+<Link name="FIC1-WORK_WINECRAFTER">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_WINECRAFTER">"RULES-WORK_RACONTEUR"</Link>
+<Link name="RULES-WORK_MINSTREL">"FIC1-WORK_BARD_LEVEL_1"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_1">"FIC1-WORK_BARD_LEVEL_2"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_1">"RULES-WORK_BAWD"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_1">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_1">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_2">"FIC1-WORK_BARD_LEVEL_3"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_2">"RULES-WORK_BAWD"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_2">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_2">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_3">"FIC1-WORK_BARD_LEVEL_4"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_3">"RULES-WORK_BAWD"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_3">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_3">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_4">"RULES-WORK_BAWD"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_4">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FIC1-WORK_BARD_LEVEL_4">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="RULES-WORK_BOUNTY_HUNTER">"FIC1-WORK_WARDANCER_MADALFRED"</Link>
+<Link name="RULES-WORK_MERCENARY_CAPTAIN">"FIC1-WORK_WARDANCER_MADALFRED"</Link>
+<Link name="RULES-WORK_OUTLAW">"FIC1-WORK_WARDANCER_MADALFRED"</Link>
+<Link name="FIC1-WORK_WARDANCER_MADALFRED">"RULES-WORK_INITIATE"</Link>
+<Link name="FIC1-WORK_WARDANCER_MADALFRED">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FIC1-WORK_WARDANCER_MADALFRED">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="FIC1-WORK_GIANT_SLAYER">"FIC1-WORK_DRAGON_SLAYER_NUNEZ"</Link>
+<Link name="FIC1-WORK_DRAGON_SLAYER_NUNEZ">"FIC1-WORK_DAEMON_SLAYER"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_SPELL_V1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_RAIN_PROTECTION">
+<Description language="ENGLISH">"Pattern of Rain Protection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2 per day"</MagicPoints>
+<Range>"3 yards radius"</Range>
+<Duration>"A day+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_THE_WARMING_FIRE">
+<Description language="ENGLISH">"Pattern of the Warming Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"8 hours or until dissolved by Chanter"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_THE_HUNT">
+<Description language="ENGLISH">"Pattern of the Hunt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"64 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_THE_WARM_TRAVEL">
+<Description language="ENGLISH">"Pattern of the Warm Travel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2 per day"</MagicPoints>
+<Range>"3 yards radius"</Range>
+<Duration>"A day+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_UNDERSTANDING">
+<Description language="ENGLISH">"Pattern of Understanding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2 per hour"</MagicPoints>
+<Range>"Hearing"</Range>
+<Duration>"An hour+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_THE_STONE">
+<Description language="ENGLISH">"Pattern of the Stone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"3 per turn"</MagicPoints>
+<Range>"8 yards"</Range>
+<Duration>"a turn+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_FAITH">
+<Description language="ENGLISH">"Pattern of Faith"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"50 yards radius"</Range>
+<Duration>"D6*10 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_ROCK_UPHEAVALS">
+<Description language="ENGLISH">"Pattern of Rock Upheavals"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"72 yards (See Text)"</Range>
+<Duration>"D3 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_DESTRUCTION">
+<Description language="ENGLISH">"Pattern of Destruction"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_METAL_REWEAVING">
+<Description language="ENGLISH">"Pattern of Metal Reweaving"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_COURAGE">
+<Description language="ENGLISH">"Pattern of Courage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"2+D10 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_SHREDDING">
+<Description language="ENGLISH">"Pattern of Shredding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_PROTECTION">
+<Description language="ENGLISH">"Pattern of Protection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per Level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_EARTH_MOULDING">
+<Description language="ENGLISH">"Pattern of Earth Moulding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"15 per turn"</MagicPoints>
+<Range>"Special (See Text)"</Range>
+<Duration>"1+ turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_MIND_WAR">
+<Description language="ENGLISH">"Pattern of Mind War"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5 (But See Text)"</MagicPoints>
+<Range>"144 yards"</Range>
+<Duration>"See below"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_RAGE">
+<Description language="ENGLISH">"Pattern of Rage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"For the duration of the encounter"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_THE_SHIELD">
+<Description language="ENGLISH">"Pattern of the Shield"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"15 per turn"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 turn+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_POWER">
+<Description language="ENGLISH">"Pattern of Power"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_DOOM">
+<Description language="ENGLISH">"Pattern of Doom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"18"</MagicPoints>
+<Range>"72"</Range>
+<Duration>"D6*10 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_STRIKING">
+<Description language="ENGLISH">"Pattern of Striking"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per Level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_SPHERE_STRIKING">
+<Description language="ENGLISH">"Pattern of Sphere Striking"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"13"</MagicPoints>
+<Range>"72 yards radius"</Range>
+<Duration>"D6*10 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_MAJOR_ROCK_UPHEAVALS">
+<Description language="ENGLISH">"Pattern of Major Rock Upheavals"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"Within sight"</Range>
+<Duration>"6+D6 turns"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_HELLFIRE">
+<Description language="ENGLISH">"Pattern of Hellfire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"72 yards"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_LIGHTNING_ATTACK">
+<Description language="ENGLISH">"Pattern of Lightning Attack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"Sight"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_COMBAT">
+<Description language="ENGLISH">"Pattern of Combat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per Level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_MIND_CRUSHING">
+<Description language="ENGLISH">"Pattern of Mind Crushing"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"25 per turn"</MagicPoints>
+<Range>"60 yards radius"</Range>
+<Duration>"1 turn+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_SLASHING">
+<Description language="ENGLISH">"Pattern of Slashing"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"15 per turn"</MagicPoints>
+<Range>"72"</Range>
+<Duration>"1 turn+"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_RUNIC_CHANT_DISPELLING">
+<Description language="ENGLISH">"Pattern of Dispelling"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Runic Chant"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"25"</MagicPoints>
+<Range>"70 yards radius"</Range>
+<Duration>"Instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_AWAKEN">
+<Description language="ENGLISH">"Awaken"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_CHARM_I">
+<Description language="ENGLISH">"Charm I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"special"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_DISHARMONIC_BLAST_I">
+<Description language="ENGLISH">"Disharmonic Blast I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_LULLABY">
+<Description language="ENGLISH">"Lullaby"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"1/2 hour per level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_REVEAL_MAGIC">
+<Description language="ENGLISH">"Reveal Magic"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_BATTLE_I">
+<Description language="ENGLISH">"Song of Battle I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_COURAGE_I">
+<Description language="ENGLISH">"Song of Courage I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_HARMONY_I">
+<Description language="ENGLISH">"Song of Harmony I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SUMMON_ANIMALS_I">
+<Description language="ENGLISH">"Summon Animals I"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"1 hour"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_CHARM_II">
+<Description language="ENGLISH">"Charm II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"special"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_DISHARMONIC_BLAST_II">
+<Description language="ENGLISH">"Disharmonic Blast II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_BATTLE_II">
+<Description language="ENGLISH">"Song of Battle II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard plays"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_COURAGE_II">
+<Description language="ENGLISH">"Song of Courage II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard plays"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_FORGETFULNESS">
+<Description language="ENGLISH">"Song of Forgetfulness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"2d6 rounds per level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_HARMONY_II">
+<Description language="ENGLISH">"Song of Harmony II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_THE_VINES">
+<Description language="ENGLISH">"Song of the Vines"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"1d6 rounds per level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SUMMON_ANIMALS_II">
+<Description language="ENGLISH">"Summon Animals II"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"1 hour"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_CHARM_III">
+<Description language="ENGLISH">"Charm III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"special"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_DISHARMONIC_BLAST_III">
+<Description language="ENGLISH">"Disharmonic Blast III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_BATTLE_III">
+<Description language="ENGLISH">"Song of Battle III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_COURAGE_III">
+<Description language="ENGLISH">"Song of Courage III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_HARMONY_III">
+<Description language="ENGLISH">"Song of Harmony III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_INSTABILITY">
+<Description language="ENGLISH">"Song of Instability"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_THE_TREES">
+<Description language="ENGLISH">"Song of the Trees"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"1d6 rounds per level"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SOUNDWAVE">
+<Description language="ENGLISH">"Soundwave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SUMMON_ANIMALS_III">
+<Description language="ENGLISH">"Summon Animals III"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"1 hour"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_CALL_THE_DEAD">
+<Description language="ENGLISH">"Call the Dead"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"14"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"until dawn the following day"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_CHARM_IV">
+<Description language="ENGLISH">"Charm IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"special"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_DISHARMONIC_BLAST_IV">
+<Description language="ENGLISH">"Disharmonic Blast IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_BATTLE_IV">
+<Description language="ENGLISH">"Song of Battle IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_COURAGE_IV">
+<Description language="ENGLISH">"Song of Courage IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"as long as the bard sings"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SONG_OF_HARMONY_IV">
+<Description language="ENGLISH">"Song of Harmony IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"instantaneous"</Duration>
+</SpellV1>
+<SpellV1 id="FIC1-SPELL_MYSTIC_SONG_SUMMON_ANIMALS_IV">
+<Description language="ENGLISH">"Summon Animals IV"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Mystic Song"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"1 hour"</Duration>
+</SpellV1>
+</DATA_SPELL_V1>
+<DATA_MAGIC_POINT_GAIN_V1>
+<Gain>
+<Race>"RULES-SPECIE_ELF"</Race>
+<Career>"FIC1-WORK_BARD_LEVEL"</Career>
+<Level>"1-4"</Level>
+<Dice>"4D4"</Dice>
+</Gain>
+<Gain>
+<Race>"ALL"</Race>
+<Career>"FIC1-WORK_BARD_LEVEL"</Career>
+<Level>"1-4"</Level>
+<Dice>"2D4"</Dice>
+</Gain>
+<Gain>
+<Race>"ALL"</Race>
+<Career>"FIC1-WORK_RUNIC_CHANTER_S_APPRENTICE"</Career>
+<Dice>"2D4"</Dice>
+<Pool>"Runic"</Pool>
+</Gain>
+<Gain>
+<Race>"ALL"</Race>
+<Career>"FIC1-WORK_RUNIC_CHANTER_LEVEL"</Career>
+<Level>"1-3"</Level>
+<Dice>"4D4"</Dice>
+<Pool>"Runic"</Pool>
+</Gain>
+<Gain>
+<Race>"ALL"</Race>
+<Career>"FIC1-WORK_RUNIC_CHANTER_LEVEL"</Career>
+<Level>"4"</Level>
+<Dice>"5D4"</Dice>
+<Pool>"Runic"</Pool>
+</Gain>
+</DATA_MAGIC_POINT_GAIN_V1>
+</DATA_BOOK>

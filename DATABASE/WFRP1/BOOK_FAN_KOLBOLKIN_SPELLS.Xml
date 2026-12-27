@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"KLB1"</CODE_BOOK>
+<BOOK>"BOOK FAN KOLBOLKIN SPELLS"</BOOK>
+<BOOKNAME>"FAN KOLBOLKIN SPELLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Kolbolkin Spells by Ed Palmateer (2000), written for the Kolbolkin mages of Ouro's Forge #31. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="KLB1-SPELL_PHOSPHORESCENT_GLOW">
+<Description language="ENGLISH">"Phosphorescent Glow"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1 per hour"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1+ hours"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_GEOLOGICAL_DELIQUESCENCE">
+<Description language="ENGLISH">"Geological Deliquescence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1 per 10 turns (minutes)"</MagicPoints>
+<Range>"5 yards"</Range>
+<Duration>"10+ turns"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_LOCATE_MINERAL_DEPOSIT">
+<Description language="ENGLISH">"Locate Mineral Deposit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2 per hour"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"1+ hours"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_SHELTERING_DUSK">
+<Description language="ENGLISH">"Sheltering Dusk"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"6-yard radius"</Range>
+<Duration>"2D6 rounds"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_NIGHTFALL_S_REPOSE">
+<Description language="ENGLISH">"Nightfall's Repose"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"D6 turns"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_MELANCHOLIC_ARIA">
+<Description language="ENGLISH">"Melancholic Aria"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Within hearing distance"</Range>
+<Duration>"2D6 turns"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_STARLIGHT_PULSE">
+<Description language="ENGLISH">"Starlight Pulse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"Variable"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_INIQUITOUS_GLOOM">
+<Description language="ENGLISH">"Iniquitous Gloom"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"Instant"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="KLB1-SPELL_MYSTICAL_UMBRA">
+<Description language="ENGLISH">"Mystical Umbra"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Kolbolkin"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8+"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

@@ -1,0 +1,768 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"FDC4"</CODE_BOOK>
+<BOOK>"BOOK FAN DWARF CAREERS"</BOOK>
+<BOOKNAME>"FAN-MADE DWARF CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"This is a fan made supplement (Tarakawak) and in no way endorsed by Games Workshop or Cubicle 7. Warhammer Fantasy Roleplay 4th Edition and all associated names are (R) or TM, and/or (c) Games Workshop Limited."</DISCLAIMER>
+  <DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="FDC4-BOOK FAN DWARF CAREERS">"Fan-made Dwarf Careers"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="FDC4-BOOK FAN DWARF CAREERS">"Fan-made Dwarf Careers"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_LANGUAGE__ALDRHUN">
+<Description language="ENGLISH">"Language (Aldrhun)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LANGUAGE__ENGINEERS_GUILD">
+<Description language="ENGLISH">"Language (Engineers Guild)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__BATTLE">
+<Description language="ENGLISH">"Lore (Battle)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__DWARFS_ENNEMIES">
+<Description language="ENGLISH">"Lore (Dwarfs Ennemies)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__DWARF_HISTORY">
+<Description language="ENGLISH">"Lore (Dwarf History)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__MOUNTAIN">
+<Description language="ENGLISH">"Lore (Mountain)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__UNDERWORLD">
+<Description language="ENGLISH">"Lore (Underworld)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__UNDGRIN_ANKOR">
+<Description language="ENGLISH">"Lore (Undgrin Ankor)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_PERFORM__GRUMBLE">
+<Description language="ENGLISH">"Perform (Grumble)"</Description>
+<Generique>"RULES-COMP_PERFORM__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_SECRET_SIGNS__UNDGRIN_ANKOR">
+<Description language="ENGLISH">"Secret Signs (Undgrin Ankor)"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+<Page>1</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_TALENT>
+<Talent id="FDC4-T_RUNE_MINOR">
+<Description language="ENGLISH">"Rune (Minor)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>7</Page>
+</Talent>
+<Talent id="FDC4-T_RUNE_COMMON">
+<Description language="ENGLISH">"Rune (Common)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>7</Page>
+</Talent>
+<Talent id="FDC4-T_RUNE_MAJOR">
+<Description language="ENGLISH">"Rune (Major)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>7</Page>
+</Talent>
+<Talent id="FDC4-T_RUNE_PERSONAL">
+<Description language="ENGLISH">"Rune (Personal)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>7</Page>
+</Talent>
+<Talent id="FDC4-T_DEEP_HATRED_GREENSKINS">
+<Description language="ENGLISH">"Deep Hatred (Greenskins)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>4</Page>
+</Talent>
+<Talent id="FDC4-T_INSPIRING_PRESENCE">
+<Description language="ENGLISH">"Inspiring Presence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>4</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="RULES-T_ETIQUETTE__DWARF_GUILDS">
+<Description language="ENGLISH">"Etiquette (Dwarf Guilds)"</Description>
+<Generique>"RULES-T_ETIQUETTE__*"</Generique>
+<Page>1</Page>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_CAREER>
+<Career id="FDC4-WORK_DWARF_WARRIOR">
+<Description language="ENGLISH">"Dwarf Warrior"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARR"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Beardling"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Warrior"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Longbeard"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Thane"</Description>
+<Salary>"TIERS_GOLD 2"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__TAUNT">"1"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__BATTLE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__TWO_HANDED/RULES-COMP_MELEE__PARRY">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__CROSSBOW/RULES-COMP_RANGED__BLACKPOWDER/RULES-COMP_RANGED__THROWN">"2"</Skill>
+  <Skill name="RULES-COMP_CHARM">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__DWARF_HISTORY">"3"</Skill>
+  <Skill name="RULES-COMP_PERFORM__GRUMBLE">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__WARFARE">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_CAROUSER">"1"</Talent>
+  <Talent name="RULES-T_RESOLUTE">"1"</Talent>
+  <Talent name="RULES-T_STOUT_HEARTED">"1"</Talent>
+  <Talent name="RULES-T_WARRIOR_BORN">"1"</Talent>
+  <Talent name="RULES-T_CAREFUL_STRIKE">"2"</Talent>
+  <Talent name="RULES-T_IRON_JAW">"2"</Talent>
+  <Talent name="RULES-T_HATRED__*">"2"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"2"</Talent>
+  <Talent name="RULES-T_ARGUMENTATIVE">"3"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"3"</Talent>
+  <Talent name="RULES-T_COMMANDING_PRESENCE">"3"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__DWARFS">"3"</Talent>
+  <Talent name="RULES-T_COMBAT_MASTER">"4"</Talent>
+  <Talent name="RULES-T_FURIOUS_ASSAULT">"4"</Talent>
+  <Talent name="RULES-T_INSPIRING">"4"</Talent>
+  <Talent name="RULES-T_WAR_LEADER">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_HELM">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_JACK">"1"</Item>
+<Item name="RULES-ARMO_MAIL_COAT">"2"</Item>
+<Item name="RULES-COMB_GREAT_AXE/RULES-COMB_SHIELD">"2"</Item>
+<Item name="A Personal Keg of Dwarf Beer">"2"</Item>
+<Item name="An Old Beard touching the floor">"3"</Item>
+<Item name="A Nostalgy of the old days">"3"</Item>
+<Item name="An Infinite source of excuses to Grumble">"3"</Item>
+<Item name="A Winged Helm">"4"</Item>
+<Item name="A Clan to lead">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FDC4-WORK_SHIELDBREAKER">
+<Description language="ENGLISH">"Shieldbreaker (FDC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARR"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Mine Warden"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Shieldbreaker"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Ironbreaker"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Ironbeard"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"2"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__STORYTELLING">"2"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__BATTLE">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__UNDERWORLD">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__BLACKPOWDER">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__BATTLE">"3"</Skill>
+  <Skill name="RULES-COMP_RANGED__ENGINEERING">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__WARFARE">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ACUTE_SENSE__OUIE">"1"</Talent>
+  <Talent name="RULES-T_ENCLOSED_FIGHTER">"1"</Talent>
+  <Talent name="RULES-T_STRONG_BACK">"1"</Talent>
+  <Talent name="RULES-T_WARRIOR_BORN">"1"</Talent>
+  <Talent name="RULES-T_DRILLED">"2"</Talent>
+  <Talent name="RULES-T_HATRED__PVERTE/RULES-T_HATRED__SKAVEN">"2"</Talent>
+  <Talent name="RULES-T_SHIELDSMAN">"2"</Talent>
+  <Talent name="RULES-T_UNSHAKABLE">"2"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"3"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"3"</Talent>
+  <Talent name="RULES-T_IRON_JAW">"3"</Talent>
+  <Talent name="RULES-T_ROBUST">"3"</Talent>
+  <Talent name="RULES-T_COMBAT_REFLEXES">"4"</Talent>
+  <Talent name="RULES-T_IMPLACABLE">"4"</Talent>
+  <Talent name="RULES-T_INSPIRING">"4"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_MAIL_COAT">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-TRAP_LANTERN">"1"</Item>
+<Item name="RULES-ARMO_HELM">"2"</Item>
+<Item name="RULES-COMB_SHIELD_LARGE">"2"</Item>
+<Item name="DWARF-ARMO_GROMRIL_BREASTPLATE+DWARF-ARMO_GROMRIL_BRACERS+DWARF-ARMO_GROMRIL_PLATE_LEGGINGS">"3"</Item>
+<Item name="One Runic Item">"4"</Item>
+<Item name="A Unit of Ironbreaker">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>2</Page>
+</Career>
+<Career id="FDC4-WORK_DWARF_MINER">
+<Description language="ENGLISH">"Dwarf Miner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_PEAS"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Scraper"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Miner"</Description>
+<Salary>"TIERS_BRASS 5"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Tunnelier"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Prospector"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"0"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"3"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__MOUNTAIN">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__TWO_HANDED">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"2"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"2"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__MINER">"2"</Skill>
+  <Skill name="RULES-COMP_TRADE__EXPLOSIVES">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__GEOLOGY">"3"</Skill>
+  <Skill name="RULES-COMP_STEALTH__UNDERGROUND">"3"</Skill>
+  <Skill name="RULES-COMP_TRADE__ENGINEER">"3"</Skill>
+  <Skill name="RULES-COMP_CHARM">"4"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_NIMBLE_FINGERED">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__ROC">"1"</Talent>
+  <Talent name="RULES-T_STURDY">"1"</Talent>
+  <Talent name="RULES-T_TENACIOUS">"1"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"2"</Talent>
+  <Talent name="RULES-T_STRONG_BACK">"2"</Talent>
+  <Talent name="RULES-T_VERY_STRONG">"2"</Talent>
+  <Talent name="RULES-T_UNSHAKABLE">"2"</Talent>
+  <Talent name="RULES-T_CAREFUL_STRIKE">"3"</Talent>
+  <Talent name="RULES-T_CRAFTSMAN__EXPLO">"3"</Talent>
+  <Talent name="RULES-T_TINKER">"3"</Talent>
+  <Talent name="RULES-T_TUNNEL_RAT">"3"</Talent>
+  <Talent name="RULES-T_ARGUMENTATIVE">"4"</Talent>
+  <Talent name="RULES-T_STRONG_MINDED">"4"</Talent>
+  <Talent name="RULES-T_EMBEZZLE">"4"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMB_PICK">"1"</Item>
+<Item name="RULES-TRAP_SPADE">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_SKULLCAP">"1"</Item>
+<Item name="RULES-TRAP_DAVRICH_LAMP">"2"</Item>
+<Item name="RULES-TRAP_LAMP_OIL">"2"</Item>
+<Item name="DWARF-ARMO_MINER_APOS_S_HELM">"2"</Item>
+<Item name="Trade Tools (Explosives)">"3"</Item>
+<Item name="Trade Tools (Engineer)">"3"</Item>
+<Item name="A Crew of miners">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>3</Page>
+</Career>
+<Career id="FDC4-WORK_DWARF_RANGER">
+<Description language="ENGLISH">"Dwarf Ranger (FDC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Mountaineer"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Ranger"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Long-Ranger"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Bugman's Ranger"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"1"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"3"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__MOUNTAIN">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__CROSSBOW">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_HEAL">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__RANGER">"2"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_MELEE__TWO_HANDED">"3"</Skill>
+  <Skill name="RULES-COMP_RANGED__THROWN">"3"</Skill>
+  <Skill name="RULES-COMP_SET_TRAP">"3"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__DWARFS_ENNEMIES">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ORIENTATION">"1"</Talent>
+  <Talent name="RULES-T_SHARP">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__ROC">"1"</Talent>
+  <Talent name="RULES-T_STRONG_LEGS">"1"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"2"</Talent>
+  <Talent name="RULES-T_MARKSMAN">"2"</Talent>
+  <Talent name="RULES-T_RAPID_RELOAD">"2"</Talent>
+  <Talent name="RULES-T_ROVER">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_SCALE_SHEER_SURFACE">"3"</Talent>
+  <Talent name="RULES-T_SEASONED_TRAVELLER">"3"</Talent>
+  <Talent name="RULES-T_SURE_SHOT">"3"</Talent>
+  <Talent name="FDC4-T_DEEP_HATRED_GREENSKINS">"4"</Talent>
+  <Talent name="RULES-T_FAST_SHOT">"4"</Talent>
+  <Talent name="FDC4-T_INSPIRING_PRESENCE">"4"</Talent>
+  <Talent name="RULES-T_REACTION_STRIKE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-PROJ_CROSSBOW">"1"</Item>
+<Item name="Grapple and Rope (10m)">"1"</Item>
+<Item name="Sturdy boots and cloak">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="Set of Traps">"2"</Item>
+<Item name="An Exotic Trophy">"3"</Item>
+<Item name="Josef Bugman's Trust">"4"</Item>
+<Item name="A Keg of Bugman XXXXXX">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>4</Page>
+</Career>
+<Career id="FDC4-WORK_DWARF_ENGINEER">
+<Description language="ENGLISH">"Dwarf Engineer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Apprentice Engineer"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Dwarf Engineer"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Dwarf Master Engineer"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Engineers Guild's Longbeard"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"1"</Attribut>
+<Attribut name="RULES-ATTR_S">"3"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"2"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_GAMBLE">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__SCIENCE">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__BLACKPOWDER">"1"</Skill>
+  <Skill name="RULES-COMP_TRADE__ENGINEER">"1"</Skill>
+  <Skill name="RULES-COMP_DRIVE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__ENGINEERS_GUILD">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__ENGINEERING">"2"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__GUILDER">"3"</Skill>
+  <Skill name="RULES-COMP_SET_TRAP">"3"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__HISTORY">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_GUNNER">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="RULES-T_STURDY">"1"</Talent>
+  <Talent name="RULES-T_TINKER">"1"</Talent>
+  <Talent name="RULES-T_ACCURATE_SHOT">"2"</Talent>
+  <Talent name="RULES-T_CRAFTSMAN__INGE">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__GUILD">"2"</Talent>
+  <Talent name="RULES-T_WELL_PREPARED">"2"</Talent>
+  <Talent name="RULES-T_DEADEYE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_MARKSMAN">"3"</Talent>
+  <Talent name="RULES-T_MASTER_TRADESMAN__INGE">"3"</Talent>
+  <Talent name="RULES-T_SNIPER">"3"</Talent>
+  <Talent name="RULES-T_ARGUMENTATIVE">"4"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__DWARFS">"4"</Talent>
+  <Talent name="RULES-T_SAVANT__INGE">"4"</Talent>
+  <Talent name="RULES-T_UNSHAKABLE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Notebook">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+  <Item name="Bolts and Rivets">"1"</Item>
+<Item name="RULES-COMP_RANGED__BLACKPOWDER">"2"</Item>
+<Item name="Engineer Tools">"2"</Item>
+<Item name="RULES-TRAP_GUILD_LICENSE">"2"</Item>
+<Item name="RULES-TRAP_WORKSHOP">"3"</Item>
+<Item name="An Old Beard Touching the Floor">"4"</Item>
+<Item name="A Firm Reject of Progress">"4"</Item>
+<Item name="An Strong Mistrust of the Unknown">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>5</Page>
+</Career>
+<Career id="FDC4-WORK_RUNEBEARER">
+<Description language="ENGLISH">"Runebearer (FDC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Fast Lad"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Runebearer"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Orderbearer"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Secret Bearer"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"1"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"4"</Attribut>
+<Attribut name="RULES-ATTR_WP">"3"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BRAWLING">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_SWIM">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__UNDGRIN_ANKOR">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__CROSSBOW">"2"</Skill>
+  <Skill name="RULES-COMP_STEALTH__UNDERGROUND">"2"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"3"</Skill>
+  <Skill name="RULES-COMP_CHARM">"3"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__ACTING">"4"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__UNDGRIN_ANKOR">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_FLEE">"1"</Talent>
+  <Talent name="RULES-T_FLEET_FOOTED">"1"</Talent>
+  <Talent name="RULES-T_SPRINTER">"1"</Talent>
+  <Talent name="RULES-T_STEP_ASIDE">"1"</Talent>
+  <Talent name="RULES-T_ENCLOSED_FIGHTER">"2"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"2"</Talent>
+  <Talent name="RULES-T_SEASONED_TRAVELLER">"2"</Talent>
+  <Talent name="RULES-T_LIGHTNING_REFLEXES">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__OUIE">"3"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"3"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"3"</Talent>
+  <Talent name="RULES-T_TUNNEL_RAT">"3"</Talent>
+  <Talent name="RULES-T_ALLEY_CAT">"4"</Talent>
+  <Talent name="RULES-T_SECRET_IDENTITY">"4"</Talent>
+  <Talent name="RULES-T_SHADOW">"4"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Good Shoes">"1"</Item>
+<Item name="RULES-TRAP_SCROLL_CASE">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="RULES-ARMO_LEATHER_JACK">"2"</Item>
+<Item name="RULES-TRAP_BACKPACK">"2"</Item>
+<Item name="A Horn">"3"</Item>
+<Item name="A Black Cloak">"4"</Item>
+<Item name="A Map of the known Undgrin Ankor">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>6</Page>
+</Career>
+<Career id="FDC4-WORK_RUNESMITH">
+<Description language="ENGLISH">"Runesmith (FDC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Apprentice Runesmith"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Runesmith"</Description>
+<Salary>"TIERS_SILVER 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Runesmith"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Runelord"</Description>
+<Salary>"TIERS_GOLD 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"3"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"1"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"4"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART__SCULPTURE">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__ALDRHUN">"1"</Skill>
+  <Skill name="DWARF-COMP_LORE__RUNES">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"1"</Skill>
+  <Skill name="DWARF-COMP_RUNESMITHING">"1"</Skill>
+  <Skill name="RULES-COMP_TRADE__BLACKSMITH">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__HISTORY">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"3"</Skill>
+  <Skill name="RULES-COMP_MELEE__TWO_HANDED">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED">"1"</Talent>
+  <Talent name="RULES-T_CRAFTSMAN__FORGE">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="FDC4-T_RUNE_MINOR">"1"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__DWARF_GUILDS">"2"</Talent>
+  <Talent name="FDC4-T_RUNE_COMMON">"2"</Talent>
+  <Talent name="RULES-T_NIMBLE_FINGERED">"2"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"2"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"3"</Talent>
+  <Talent name="RULES-T_MASTER_TRADESMAN__FORGE">"3"</Talent>
+  <Talent name="RULES-T_MENACING">"3"</Talent>
+  <Talent name="FDC4-T_RUNE_MAJOR">"3"</Talent>
+  <Talent name="RULES-T_MAGNUM_OPUS">"4"</Talent>
+  <Talent name="RULES-T_FRIGHTENING">"4"</Talent>
+  <Talent name="FDC4-T_RUNE_PERSONAL">"4"</Talent>
+  <Talent name="RULES-T_TOWER_OF_MEMORIES">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Smith Tools">"1"</Item>
+<Item name="Runesmith Tools">"1"</Item>
+<Item name="Notebook">"1"</Item>
+<Item name="One Runic Item">"2"</Item>
+<Item name="3 Runic Items">"3"</Item>
+<Item name="Own Forge">"3"</Item>
+<Item name="5 Runic Items">"4"</Item>
+<Item name="A Dead Runelord's Position">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>7</Page>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_DWARF_WARRIOR">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_SHIELDBREAKER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_DWARF_MINER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_DWARF_RANGER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_DWARF_ENGINEER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_RUNEBEARER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FDC4-WORK_RUNESMITH">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+</DATA_BOOK>

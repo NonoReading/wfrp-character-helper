@@ -1,0 +1,281 @@
+object WinEquipements: TWinEquipements
+  Left = 549
+  Height = 700
+  Top = 325
+  Width = 1100
+  Caption = 'WinEquipements'
+  ClientHeight = 700
+  ClientWidth = 1100
+  Color = clBlack
+  DesignTimePPI = 120
+  KeyPreview = True
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnKeyPress = FormKeyPress
+  object LabTheme: TLabelContour
+    Left = 10
+    Height = 20
+    Top = 10
+    Width = 50
+    Caption = 'Theme'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object CombTheme: TComboBox
+    Left = 10
+    Height = 28
+    Top = 32
+    Width = 300
+    ItemHeight = 20
+    OnChange = ThemeChange
+    Style = csDropDownList
+    TabOrder = 0
+  end
+  object ButtonFiche: TBCButtonContour
+    Left = 510
+    Height = 32
+    Top = 30
+    Width = 166
+    OnClick = ButtonFicheClick
+    Caption = 'Fiche'
+    Color = clNone
+    ParentColor = False
+    Visible = False
+  end
+  object ButtonFiltre: TBCButtonContour
+    Left = 330
+    Height = 32
+    Top = 30
+    Width = 166
+    OnClick = ButtonFiltreClick
+    Caption = 'Filtre'
+    Color = clNone
+    ParentColor = False
+  end
+  object TabEquip: TStringGrid
+    Left = 10
+    Height = 605
+    Top = 75
+    Width = 620
+    Anchors = [akTop, akLeft, akBottom]
+    Color = cl3DLight
+    ColCount = 9
+    ColumnClickSorts = True
+    FixedCols = 1
+    FixedRows = 1
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goRowSelect, goSmoothScroll]
+    RowCount = 1
+    TabOrder = 1
+    OnDblClick = TabEquipDblClick
+    OnSelection = TabEquipSelection
+  end
+  object LabPrix: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 120
+    Width = 24
+    Caption = 'Prix'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabEnc: TLabelContour
+    Left = 790
+    Height = 20
+    Top = 120
+    Width = 90
+    Caption = 'Encombrement'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabCap: TLabelContour
+    Left = 900
+    Height = 20
+    Top = 120
+    Width = 60
+    Caption = 'Capacite'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabDispo: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 190
+    Width = 90
+    Caption = 'Disponibilite'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabLivre: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 260
+    Width = 40
+    Caption = 'Livre'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object LabAcheteur: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 330
+    Width = 110
+    Caption = 'Acheteur'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffAcheteur: TEdit
+    Left = 650
+    Height = 28
+    Top = 352
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 8
+  end
+  object LabLocalite: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 400
+    Width = 110
+    Caption = 'Localite'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffLocalite: TEdit
+    Left = 650
+    Height = 28
+    Top = 422
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 9
+  end
+  object LabSaison: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 470
+    Width = 110
+    Caption = 'Saison'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+  end
+  object AffSaison: TEdit
+    Left = 650
+    Height = 28
+    Top = 492
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 10
+  end
+  object AffLib: TEdit
+    Left = 650
+    Height = 28
+    Top = 75
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 2
+  end
+  object AffPrix: TEdit
+    Left = 650
+    Height = 28
+    Top = 142
+    Width = 120
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 3
+  end
+  object AffEnc: TEdit
+    Left = 790
+    Height = 28
+    Top = 142
+    Width = 90
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 4
+  end
+  object AffCap: TEdit
+    Left = 900
+    Height = 28
+    Top = 142
+    Width = 90
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 5
+  end
+  object AffDispo: TEdit
+    Left = 650
+    Height = 28
+    Top = 212
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 6
+  end
+  object AffLivre: TEdit
+    Left = 650
+    Height = 28
+    Top = 282
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    TabOrder = 7
+  end
+  object AffRegle: TMemo
+    Left = 650
+    Height = 180
+    Top = 330
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 13
+    Visible = False
+  end
+  object LabFab: TLabelContour
+    Left = 650
+    Height = 20
+    Top = 525
+    Width = 90
+    Caption = 'Fabrication'
+    Font.Color = clWhite
+    ParentColor = False
+    ParentFont = False
+    Visible = False
+  end
+  object TabFab: TStringGrid
+    Left = 650
+    Height = 70
+    Top = 547
+    Width = 420
+    ColCount = 1
+    FixedCols = 1
+    FixedRows = 1
+    Options = [goFixedVertLine, goFixedHorzLine, goVertLine, goHorzLine, goRangeSelect, goRowSelect, goSmoothScroll]
+    RowCount = 2
+    TabOrder = 11
+    Visible = False
+    OnSelection = TabFabSelection
+  end
+  object AffFabDesc: TMemo
+    Left = 650
+    Height = 65
+    Top = 625
+    Width = 420
+    Color = cl3DLight
+    ReadOnly = True
+    ScrollBars = ssAutoVertical
+    TabOrder = 12
+    Visible = False
+  end
+end

@@ -1,0 +1,2921 @@
+<?xml version='1.0' encoding='utf-8'?>
+<DATA_BOOK>
+  <CODE_BOOK>"V5T"</CODE_BOOK>
+  <BOOK>"BOOK V5 TALENTS"</BOOK>
+  <BOOKNAME>"V5T"</BOOKNAME>
+  <language>"ENGLISH"</language>
+  <VERSION>"WFRP4"</VERSION>
+  <OFFICIAL>"2"</OFFICIAL>
+  <COMPLETE>"0"</COMPLETE>
+  <DATA_LABEL>
+    <Label language="ENGLISH">
+      <Text name="V5T-BOOK V5 TALENTS">"WFRP5 talents in WFRP4 (V5)"</Text>
+    </Label>
+    <Label language="FRANCAIS">
+      <Text name="V5T-BOOK V5 TALENTS">"Talents WFRP5 en WFRP4 (V5)"</Text>
+    </Label>
+  </DATA_LABEL>
+  <DATA_TALENT>
+    <Talent id="V5T-T_ACCURATE_SHOT">
+      <Modificateur Type="ModifyDamage" Cible="CT" Facteur="1" />
+      <Description language="ENGLISH">"Accurate Shot (V5)"</Description>
+      <Short language="ENGLISH">"Ranged hits deal +1 Damage, or +2 if you took time to aim."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_ACUTE_SENSE__*">
+      <Description language="ENGLISH">"Acute Sense (Sense) (V5)"</Description>
+      <Short language="ENGLISH">"One sense is sharpened: Perception tests spot details others miss with it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_AETHYRIC_ATTUNEMENT">
+      <Description language="ENGLISH">"Aethyric Attunement (V5)"</Description>
+      <Short language="ENGLISH">"Roll twice on the Minor Miscast table, keep the best; twice more on Major."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"2"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_AFRAID__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Afraid (Any) (V5)"</Description>
+      <Short language="ENGLISH">""</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_ALLEY_CAT">
+      <Description language="ENGLISH">"Alley Cat (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on urban Stealth; know the quietest route across familiar towns."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_AMBIDEXTROUS">
+      <Description language="ENGLISH">"Ambidextrous (V5)"</Description>
+      <Short language="ENGLISH">"No -2 SL penalty for tests using only your off-hand."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_AMPHIBIOUS">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Amphibious (V5)"</Description>
+      <Short language="ENGLISH">"Has Swim, +1 SL on Swim tests, moves at full Movement in water."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_ANIMAL_AFFINITY">
+      <Description language="ENGLISH">"Animal Affinity (V5)"</Description>
+      <Short language="ENGLISH">"Wild animals treat you as harmless unless you act aggressively."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_ANIMOSITY__*">
+      <Trait>"1"</Trait>
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Animosity (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Hates a target group: Psychology test or attacks it, +1 SL on Fellowship opposition."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__*">
+      <Description language="ENGLISH">"Arcane Magic (Lore) (V5)"</Description>
+      <Short language="ENGLISH">"Learn one Lore of Magic and one spell; add more spells for XP."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"1"</Magic>
+      <SpellMode>"NONE"</SpellMode>
+      <SpellTypes>"Arcane Magic"</SpellTypes>
+      <XpMultiplier>"100"</XpMultiplier>
+      <XpFloor>"1"</XpFloor>
+      <XpDivisor>"5"</XpDivisor>
+      <XpFree>"1"</XpFree>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARGUMENTATIVE">
+      <Description language="ENGLISH">"Argumentative (V5)"</Description>
+      <Short language="ENGLISH">"Foes must beat you at Cool vs Charm to quit a debate; -3 SL while distracted."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Artistic (Art) (V5)"</Description>
+      <Short language="ENGLISH">"Advance Art freely; Advantage on Art tests in one chosen medium."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ATTRACTIVE">
+      <Description language="ENGLISH">"Attractive (V5)"</Description>
+      <Short language="ENGLISH">"Charm on those drawn to you: use your SL or your units die, your pick."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BATTLE_RAGE">
+      <Description language="ENGLISH">"Battle Rage (V5)"</Description>
+      <Short language="ENGLISH">"Enter Frenzy without a test when allowed; no Fatigued when it ends."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BEAT_BLADE">
+      <Description language="ENGLISH">"Beat Blade (V5)"</Description>
+      <Short language="ENGLISH">"Swap your Damage for knocking the foe's weapon aside; no opposing, you gain Advantage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BELLIGERENT">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Belligerent (V5)"</Description>
+      <Short language="ENGLISH">"While holding Momentum, immune to Fear."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_BENEATH_NOTICE">
+      <Description language="ENGLISH">"Beneath Notice (V5)"</Description>
+      <Short language="ENGLISH">"Properly dressed, you pass unquestioned among your betters with any plausible excuse."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BERSERK_CHARGE">
+      <Description language="ENGLISH">"Berserk Charge (V5)"</Description>
+      <Short language="ENGLISH">"+2 Damage on the strike that ends your Charge."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BESTIAL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Bestial (V5)"</Description>
+      <Short language="ENGLISH">"No reason or speech; fears fire, only Dodges, flees when badly hurt."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_BITE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Bite (V5)"</Description>
+      <Short language="ENGLISH">"Spend lost Momentum for a free Bite attack; Damage equals Rating."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_BLATHER">
+      <Description language="ENGLISH">"Blather (V5)"</Description>
+      <Short language="ENGLISH">"When caught, opposed Charm vs Cool: they believe your excuse for 1 turn per SL."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_BLESSED__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Blessed (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Can enact Blessings of a named deity; Pray skill at Fel +10."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>356</Page>
+    </Talent>
+    <Talent id="V5T-T_BLESS__*">
+      <Description language="ENGLISH">"Bless (Divine Lore) (V5)"</Description>
+      <Short language="ENGLISH">"Choose one deity; you manifest all its Blessings. Excludes magic Talents."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"0"</Magic>
+      <SpellMode>"AUTO"</SpellMode>
+      <SpellTypes>"Blessing"</SpellTypes>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_BOOKISH">
+      <Description language="ENGLISH">"Bookish (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on every Research test."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_BOUNCE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Bounce (V5)"</Description>
+      <Short language="ENGLISH">"Doubles Movement on Charge, Leap or Sprint and ignores terrain and creatures in the way."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_BREAK_AND_ENTER">
+      <Description language="ENGLISH">"Break and Enter (V5)"</Description>
+      <Short language="ENGLISH">"Spot the quickest, quietest way in; Advantage on Pick Lock and forcing doors."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_BREATH">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Breath (V5)"</Description>
+      <Short language="ENGLISH">"Free ranged breath attack on an area, opposed BS vs Dodge; effect depends on type."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_BRIBER">
+      <Description language="ENGLISH">"Briber (V5)"</Description>
+      <Short language="ENGLISH">"Sense who takes bribes and how much; Advantage on Bribery tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CARDSHARP">
+      <Description language="ENGLISH">"Cardsharp (V5)"</Description>
+      <Short language="ENGLISH">"On a double in an opposed Gamble, reroll your opponent's test."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CAREFUL_STRIKE">
+      <Description language="ENGLISH">"Careful Strike (V5)"</Description>
+      <Short language="ENGLISH">"Melee Called Shots cost only -1 SL; none if you have Advantage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CAROUSER">
+      <Description language="ENGLISH">"Carouser (V5)"</Description>
+      <Short language="ENGLISH">"Ignore mild drink; Advantage on Consume Alcohol and poison Endurance tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CATFALL">
+      <Description language="ENGLISH">"Catfall (V5)"</Description>
+      <Short language="ENGLISH">"Falls count as deliberate: roll Athletics to cut damage, Advantage while falling."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CAT_TONGUED">
+      <Description language="ENGLISH">"Cat-tongued (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Charm tests made to lie convincingly."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CHAMPION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Champion (V5)"</Description>
+      <Short language="ENGLISH">"Winning a defensive melee Opposed test also deals Damage as if attacking."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_CHAOS_MAGIC__*">
+      <Description language="ENGLISH">"Chaos Magic (Lore) (V5)"</Description>
+      <Short language="ENGLISH">"Gain a Chaos Lore and a spell; each spell gained adds a Corruption Point, no undoing."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"1"</Magic>
+      <SpellMode>"NONE"</SpellMode>
+      <SpellTypes>"Chaos Magic"</SpellTypes>
+      <XpMultiplier>"100"</XpMultiplier>
+      <XpFloor>"1"</XpFloor>
+      <XpDivisor>"5"</XpDivisor>
+      <XpFree>"1"</XpFree>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_CHILL_GRASP">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Chill Grasp (V5)"</Description>
+      <Short language="ENGLISH">"Lose Momentum to make an Opposed touch that drains 1d10+SL Wounds, ignoring armour."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_COLD_BLOODED">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Cold-blooded (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Cool tests; Surprised persists the first time it would end."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_COMBAT_AWARE">
+      <Description language="ENGLISH">"Combat Aware (V5)"</Description>
+      <Short language="ENGLISH">"Challenging Perception test to avoid becoming Surprised."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_COMBAT_MASTER">
+      <Description language="ENGLISH">"Combat Master (V5)"</Description>
+      <Short language="ENGLISH">"You count as two people when checking who is outnumbered."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>116</Page>
+    </Talent>
+    <Talent id="V5T-T_COMBAT_REFLEXES">
+      <Description language="ENGLISH">"Combat Reflexes (V5)"</Description>
+      <Short language="ENGLISH">"Roll Combat Initiative twice and keep the better result."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_COMMANDING_PRESENCE">
+      <Description language="ENGLISH">"Commanding Presence (V5)"</Description>
+      <Short language="ENGLISH">"People follow your orders in a crisis; Advantage on Leadership tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CONCOCT">
+      <Description language="ENGLISH">"Concoct (V5)"</Description>
+      <Short language="ENGLISH">"Once a session, brew a potion on the go without a Workshop; it expires at Downtime."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CONSTRICTOR">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Constrictor (V5)"</Description>
+      <Short language="ENGLISH">"Any hit gives an Entangled Condition and may start a Grapple."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_CONSTRUCT">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Construct (V5)"</Description>
+      <Short language="ENGLISH">"Mindless magic creature: no Int, WP or Fel, uses Toughness, magical attacks."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_CONTORTIONIST">
+      <Description language="ENGLISH">"Contortionist (V5)"</Description>
+      <Short language="ENGLISH">"Squeeze through tight gaps; Advantage on Athletics to escape bonds."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_COOLHEADED">
+      <ModifyCarac name="RULES-ATTR_WP">+5</ModifyCarac>
+      <Description language="ENGLISH">"Coolheaded (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Willpower, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CORROSIVE_BLOOD">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Corrosive Blood (V5)"</Description>
+      <Short language="ENGLISH">"When wounded, all engaged foes take 1d10 damage from splashing blood."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_CORRUPTION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Corruption (Strength) (V5)"</Description>
+      <Short language="ENGLISH">"Tainted by Chaos; acts as a Corrupting Influence of the stated Strength."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_CRACK_THE_WHIP">
+      <Description language="ENGLISH">"Crack the Whip (V5)"</Description>
+      <Short language="ENGLISH">"Your animals take an Action plus a Move free; Advantage on Drive; +1 Movement in Pursuit."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Craftsman (Trade) (V5)"</Description>
+      <Short language="ENGLISH">"Advantage and free advancement for one chosen Trade specialisation."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRIMINAL">
+      <Description language="ENGLISH">"Criminal (V5)"</Description>
+      <Short language="ENGLISH">"Double criminal Income; but guards eye you with suspicion, career limits apply."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_DAEMONIC">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Daemonic (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"Magical attacks, no need for food or air; ignores blows on a 1d10 roll of Rating or more."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_DARK_VISION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Dark Vision (V5)"</Description>
+      <Short language="ENGLISH">"Sees in the dark as if it were daylight."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>357</Page>
+    </Talent>
+    <Talent id="V5T-T_DEADEYE_SHOT">
+      <Description language="ENGLISH">"Deadeye Shot (V5)"</Description>
+      <Short language="ENGLISH">"Ranged Called Shots cost only -1 SL; none if you aimed."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_DEALMAKER">
+      <Description language="ENGLISH">"Dealmaker (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Haggle tests; sense when an offer is final."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_DETECT_ARTEFACT">
+      <Description language="ENGLISH">"Detect Artefact (V5)"</Description>
+      <Short language="ENGLISH">"Touch an item to know if it holds magic; with Second Sight, learn its powers."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_DICER">
+      <Description language="ENGLISH">"Dicer (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on all Gamble tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>118</Page>
+    </Talent>
+    <Talent id="V5T-T_DIRTY_FIGHTING">
+      <Description language="ENGLISH">"Dirty Fighting (V5)"</Description>
+      <Short language="ENGLISH">"After a Called Shot to the body that wounds, trade Damage for a Low Blow! Critical."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>118</Page>
+    </Talent>
+    <Talent id="V5T-T_DISARM">
+      <Description language="ENGLISH">"Disarm (V5)"</Description>
+      <Short language="ENGLISH">"Swap your Damage to knock a held weapon 1d10 feet away; spend Momentum to catch it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>118</Page>
+    </Talent>
+    <Talent id="V5T-T_DISEASE__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Disease (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Carries a named disease; others test to avoid contracting it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_DISTRACT">
+      <Description language="ENGLISH">"Distract (V5)"</Description>
+      <Short language="ENGLISH">"Swap your Damage: foe loses Momentum and cannot gain Advantage until your next Turn."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>118</Page>
+    </Talent>
+    <Talent id="V5T-T_DISTRACTING">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Distracting (V5)"</Description>
+      <Short language="ENGLISH">"Living targets within Toughness Bonus yards get -2 SL to all tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_DOOMED">
+      <Description language="ENGLISH">"Doomed (V5)"</Description>
+      <Short language="ENGLISH">"A foretold doom: if you die that way, allies refresh Fortune, next hero gets +1 Fate."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>118</Page>
+    </Talent>
+    <Talent id="V5T-T_DRILLED">
+      <Description language="ENGLISH">"Drilled (V5)"</Description>
+      <Short language="ENGLISH">"Allies disengage freely beside you; trade Momentum to give it to drilled comrades."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_DUAL_WIELDER">
+      <Description language="ENGLISH">"Dual Wielder (V5)"</Description>
+      <Short language="ENGLISH">"Free second-weapon attack without losing Momentum; daggers gain Parry."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_EMBEZZLE">
+      <Description language="ENGLISH">"Embezzle (V5)"</Description>
+      <Short language="ENGLISH">"Earn with Bribery or Evaluate to double income; failure means you earn nothing."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ENCLOSED_FIGHTER">
+      <Description language="ENGLISH">"Enclosed Fighter (V5)"</Description>
+      <Short language="ENGLISH">"Ignore cramped-space penalties; Dodge is always allowed."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETHEREAL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Ethereal (V5)"</Description>
+      <Short language="ENGLISH">"Passes through solid objects; only harmed by magic, and its attacks are Magical."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Etiquette (Social Group) (V5)"</Description>
+      <Short language="ENGLISH">"Blend in with one social group when dressed right; the GM warns of faux pas."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FAST_HANDS">
+      <Description language="ENGLISH">"Fast Hands (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Sleight of Hand and on Brawling tests made to touch a foe."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FAST_SHOT">
+      <Description language="ENGLISH">"Fast Shot (V5)"</Description>
+      <Short language="ENGLISH">"Fire a loaded pistol before initiative begins, if not Engaged; uses your Action."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEAR">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Fear (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"Foes need Extended Psychology; until beaten they get no Momentum and give Advantage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Fearless (Enemy) (V5)"</Description>
+      <Short language="ENGLISH">"Immune to Fear from one chosen enemy group."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEINT">
+      <Description language="ENGLISH">"Feint (V5)"</Description>
+      <Short language="ENGLISH">"With Advantage over a foe without it, force them to defend with Intuition."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FIELD_DRESSING">
+      <Description language="ENGLISH">"Field Dressing (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Heal tests; improvise bandages and splints from anything."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FISHERMAN">
+      <Description language="ENGLISH">"Fisherman (V5)"</Description>
+      <Short language="ENGLISH">"Feed yourself plus Initiative Bonus others with fishing gear near water."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FLAGELLANT">
+      <Description language="ENGLISH">"Flagellant (V5)"</Description>
+      <Short language="ENGLISH">"Ignore Critical Wound penalties (not amputations); Frenzy on any Wound, no test."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FLEE">
+      <Description language="ENGLISH">"Flee! (V5)"</Description>
+      <Short language="ENGLISH">"Extra Move when you Disengage; no Broken from fleeing; +1 SL as Quarry."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_FLEET_FOOTED">
+      <ModifyCarac name="RULES-ATTR_Move">+1</ModifyCarac>
+      <Description language="ENGLISH">"Fleet-footed (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +1 Movement."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_FLY">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Fly (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"Fly up to Rating yards ignoring terrain; ranged range steps up, -20 to its own shots."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_FRENZY">
+      <Description language="ENGLISH">"Frenzy (V5)"</Description>
+      <Short language="ENGLISH">"Pass a Willpower test to Frenzy: extra attacks, ignore psychology, more melee Damage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_FRIGHTENING">
+      <Description language="ENGLISH">"Frightening (V5)"</Description>
+      <Short language="ENGLISH">"Gain Fear 1 (2 if Large); enemies who fail cannot gain Momentum, you gain Advantage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_FURIOUS_ASSAULT">
+      <Description language="ENGLISH">"Furious Assault (V5)"</Description>
+      <Short language="ENGLISH">"Once a round, after a melee hit, lose Momentum for an extra attack."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_GHOSTLY_HOWL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Ghostly Howl (V5)"</Description>
+      <Short language="ENGLISH">"Lose Momentum to howl: Deafened, 1d10 Wounds ignoring armour, Cool test or Broken."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_GREGARIOUS">
+      <Description language="ENGLISH">"Gregarious (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Gossip tests; know where the local rumours flow."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_GRIM">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Grim (V5)"</Description>
+      <Short language="ENGLISH">"At the end of its turn, gains Momentum if it has none."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_GUNNER">
+      <Description language="ENGLISH">"Gunner (V5)"</Description>
+      <Short language="ENGLISH">"Ignore the Dangerous Flaw on Blackpowder, Engineering, and Explosive weapons."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HARDY">
+      <Effet Cible="DurACuire" Forme="ProportionnelAttribut" Facteur="1" Carac="RULES-ATTR_T" />
+      <Description language="ENGLISH">"Hardy (V5)"</Description>
+      <Short language="ENGLISH">"Add your Toughness Bonus once more to your Wounds total."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HATRED__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Hatred (Group) (V5)"</Description>
+      <Short language="ENGLISH">"+1 SL against a hated group; immune to its Fear; may need Psychology test to hold back."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HOLY_HATRED">
+      <Description language="ENGLISH">"Holy Hatred (V5)"</Description>
+      <Short language="ENGLISH">"Miracles that cause Wounds deal +2 Wounds."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HOLY_VISIONS">
+      <Description language="ENGLISH">"Holy Visions (V5)"</Description>
+      <Short language="ENGLISH">"Sense holy ground, Blessings, Miracles and Chaos spells in sight; feel divine items."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HORNS">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Horns (V5)"</Description>
+      <Short language="ENGLISH">"Free horn attack on a charge for Damage SB +4."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_HUNGRY">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Hungry (V5)"</Description>
+      <Short language="ENGLISH">"After a kill or finding a fresh body, Cool test or lose next Move and Action feasting."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_HUNTER_S_EYE">
+      <Description language="ENGLISH">"Hunter's Eye (V5)"</Description>
+      <Short language="ENGLISH">"Feed yourself plus Initiative Bonus others by hunting in game-rich lands."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_IMMUNE_TO_PSYCHOLOGY">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Immune to Psychology (V5)"</Description>
+      <Short language="ENGLISH">"Ignores all Psychology rules."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_IMMUNITY__*">
+      <Trait>"1"</Trait>
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Immunity (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Completely immune to one type of harm, even from Criticals."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>358</Page>
+    </Talent>
+    <Talent id="V5T-T_IMPASSIONED_ZEAL__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Impassioned Zeal (Cause) (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Charm when speaking of your cause; Disadvantage if you deny it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_IMPLACABLE">
+      <Description language="ENGLISH">"Implacable (V5)"</Description>
+      <Short language="ENGLISH">"Each time you would gain Bleeding Conditions, gain one fewer."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_INFECTED">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Infected (V5)"</Description>
+      <Short language="ENGLISH">"Wounding a living foe forces Endurance test or a Festering Wound."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_INFESTATION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Infestation (V5)"</Description>
+      <Short language="ENGLISH">"Opponents suffer -1 SL to hit it in melee because of its parasites."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_INSPIRING">
+      <Description language="ENGLISH">"Inspiring (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Leadership tests made in combat."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_INSTINCTIVE_DICTION">
+      <Description language="ENGLISH">"Instinctive Diction (V5)"</Description>
+      <Short language="ENGLISH">"Subtract 20 from Minor Miscast rolls; below 01 means no Miscast."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_INVOKE__*">
+      <Description language="ENGLISH">"Invoke (Divine Lore) (V5)"</Description>
+      <Short language="ENGLISH">"Choose one deity; learn a Miracle and memorise more with XP. Excludes magic Talents."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"2"</Magic>
+      <SpellMode>"CHOICE"</SpellMode>
+      <SpellTypes>"Miracle"</SpellTypes>
+      <XpMultiplier>"100"</XpMultiplier>
+      <XpFloor>"0"</XpFloor>
+      <XpDivisor>"5"</XpDivisor>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_IN_FIGHTER">
+      <Description language="ENGLISH">"In-fighter (V5)"</Description>
+      <Short language="ENGLISH">"Opposed Melee to close inside the foe's reach; long weapons become improvised."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_IRON_JAW">
+      <Description language="ENGLISH">"Iron Jaw (V5)"</Description>
+      <Short language="ENGLISH">"First time per encounter you gain Stunned, gain one fewer."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_IRON_WILL">
+      <Description language="ENGLISH">"Iron Will (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Cool tests resisting others' influence or magic."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_JUMP_UP">
+      <Description language="ENGLISH">"Jump Up (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on acrobatic tests; a Challenging test to stand at once when Prone."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_KINGPIN">
+      <Description language="ENGLISH">"Kingpin (V5)"</Description>
+      <Short language="ENGLISH">"Criminal talent no longer makes law folk suspicious or blocks Careers."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_LIGHTNING_REFLEXES">
+      <ModifyCarac name="RULES-ATTR_Ag">+5</ModifyCarac>
+      <Description language="ENGLISH">"Lightning Reflexes (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Agility, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_LINGUISTICS">
+      <Description language="ENGLISH">"Linguistics (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Language tests; Language advances always cost 50 XP."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>121</Page>
+    </Talent>
+    <Talent id="V5T-T_LIP_READING">
+      <Description language="ENGLISH">"Lip Reading (V5)"</Description>
+      <Short language="ENGLISH">"Challenging Intuition test to follow speech by watching lips."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_LUCK">
+      <ModifyCarac name="RULES-ATTR_Fate">+1</ModifyCarac>
+      <Description language="ENGLISH">"Luck (V5)"</Description>
+      <Short language="ENGLISH">"+1 maximum Fortune per purchase, up to three times."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"3"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MAGICAL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Magical (V5)"</Description>
+      <Short language="ENGLISH">"Attacks count as Magical and harm creatures vulnerable only to magic."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MAGICAL_SENSE">
+      <Description language="ENGLISH">"Magical Sense (V5)"</Description>
+      <Short language="ENGLISH">"Sense any spellcasting within Perception yards and its rough direction."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MAGIC_RESISTANCE">
+      <Description language="ENGLISH">"Magic Resistance (V5)"</Description>
+      <Short language="ENGLISH">"Spells that affect you lose 3 SL; you cannot learn magic or Channelling."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MAGNUM_OPUS">
+      <Description language="ENGLISH">"Magnum Opus (V5)"</Description>
+      <Short language="ENGLISH">"Create one extraordinary masterwork; sells for ten times value, impresses others."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MANY_HEADS">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Many Heads (Number) (V5)"</Description>
+      <Short language="ENGLISH">"One free attack per healthy head; head Criticals need all heads hit; +2 SL Perception."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MARKSMAN">
+      <ModifyCarac name="RULES-ATTR_BS">+5</ModifyCarac>
+      <Description language="ENGLISH">"Marksman (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Ballistic Skill, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MARK_OF_CHAOS__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mark of Chaos (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Chaos god's mark grants Talents, bonuses and Animosity depending on the god."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_OF_DISGUISE">
+      <Description language="ENGLISH">"Master of Disguise (V5)"</Description>
+      <Short language="ENGLISH">"Become unrecognisable; use SL or units die on successful Acting tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_ORATOR">
+      <Description language="ENGLISH">"Master Orator (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Lore tests arguing a case before a magistrate or crowd."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_TRADESMAN__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Master Tradesman (Trade) (V5)"</Description>
+      <Short language="ENGLISH">"For one Trade, use your SL or your units die on a success."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MENACING">
+      <Description language="ENGLISH">"Menacing (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Intimidation; sensible thugs pick another target."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MENTAL_CORRUPTION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mental Corruption (V5)"</Description>
+      <Short language="ENGLISH">"Creature has a mental Chaos taint; roll on the Mental Corruption table."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MIMIC">
+      <Description language="ENGLISH">"Mimic (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Acting, Comedy, Clowning; copy accents; spot fake accents."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MIRACLES__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Miracles (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Can enact Miracles of a named deity; Pray skill at Fel +10."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MUTATION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mutation (V5)"</Description>
+      <Short language="ENGLISH">"Creature bears a Mutation; roll on the Physical Corruption table."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>360</Page>
+    </Talent>
+    <Talent id="V5T-T_NIGHT_VISION">
+      <Description language="ENGLISH">"Night Vision (V5)"</Description>
+      <Short language="ENGLISH">"See clearly 20 yards in faint light, and extend light sources by 20 yards."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_NIMBLE_FINGERED">
+      <ModifyCarac name="RULES-ATTR_Dex">+5</ModifyCarac>
+      <Description language="ENGLISH">"Nimble-fingered (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Dexterity, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_NOBLE_BLOOD">
+      <Description language="ENGLISH">"Noble Blood (V5)"</Description>
+      <Short language="ENGLISH">"Count as one Status Tier higher when dressed well; enter Noble career freely."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_NOSE_FOR_TROUBLE">
+      <Description language="ENGLISH">"Nose for Trouble (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Intuition tests; find the local vice spots fast."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_NUMISMATICS">
+      <Description language="ENGLISH">"Numismatics (V5)"</Description>
+      <Short language="ENGLISH">"Advantage identifying coins and flags; use SL or units die on Evaluate success."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_OLD_SALT">
+      <Description language="ENGLISH">"Old Salt (V5)"</Description>
+      <Short language="ENGLISH">"Use SL or units die on Row/Sail; you count as two crew on ocean vessels."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_ORIENTATION">
+      <Description language="ENGLISH">"Orientation (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Navigation; always know north from stars, trees, or other signs."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_PAINLESS">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Painless (V5)"</Description>
+      <Short language="ENGLISH">"Ignores non-amputation penalties from Critical Wounds; Conditions still apply."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>360</Page>
+    </Talent>
+    <Talent id="V5T-T_PANHANDLE">
+      <Description language="ENGLISH">"Panhandle (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Charm while begging; know the best spots to shelter in town."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_PERFECT_PITCH">
+      <Description language="ENGLISH">"Perfect Pitch (V5)"</Description>
+      <Short language="ENGLISH">"Learn music after a single listen; Advantage on Singing and Play tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_PETRIFYING_GAZE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Petrifying Gaze (V5)"</Description>
+      <Short language="ENGLISH">"Lose Momentum for a BS vs Initiative gaze: Stunned, or turned to stone at 6+ SL."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>360</Page>
+    </Talent>
+    <Talent id="V5T-T_PETTY_MAGIC">
+      <Description language="ENGLISH">"Petty Magic (V5)"</Description>
+      <Short language="ENGLISH">"Learn Petty Magic and a number of spells equal to Willpower Bonus; add more with XP."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"3"</Magic>
+      <SpellMode>"NONE"</SpellMode>
+      <SpellTypes>"Petty Magic"</SpellTypes>
+      <XpMultiplier>"50"</XpMultiplier>
+      <XpFloor>"0"</XpFloor>
+      <XpDivisor>"5"</XpDivisor>
+      <XpFree>"(BATTR_WP)"</XpFree>
+      <Page>123</Page>
+    </Talent>
+    <Talent id="V5T-T_PHARMACIST">
+      <Description language="ENGLISH">"Pharmacist (V5)"</Description>
+      <Short language="ENGLISH">"Alchemical remedies you create yield one extra dose."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_PILOT">
+      <Description language="ENGLISH">"Pilot (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Row and Sail tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_PUBLIC_SPEAKER">
+      <Description language="ENGLISH">"Public Speaker (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Charm to sway crowds; then use Leadership to rally them."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_PURE_SOUL">
+      <Effet Cible="AmePure" Forme="ProportionnelAttribut" Facteur="1" Carac="RULES-ATTR_T" />
+      <Effet Cible="AmePure" Forme="ProportionnelAttribut" Facteur="1" Carac="RULES-ATTR_WP" />
+      <Description language="ENGLISH">"Pure Soul (V5)"</Description>
+      <Short language="ENGLISH">"Gain twice as many Corruption Points before testing against mutation."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RAPID_RELOAD">
+      <Description language="ENGLISH">"Rapid Reload (V5)"</Description>
+      <Short language="ENGLISH">"Reduce the Reload Flaw number of your weapons by 1."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_REACTION_STRIKE">
+      <Description language="ENGLISH">"Reaction Strike (V5)"</Description>
+      <Short language="ENGLISH">"Challenging Initiative test for a free attack on a charging enemy."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_READ_WRITE">
+      <Description language="ENGLISH">"Read/Write (V5)"</Description>
+      <Short language="ENGLISH">"Read and write any language you speak."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_REGENERATION">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Regeneration (V5)"</Description>
+      <Short language="ENGLISH">"Heal 1d10 Wounds at the start of each Round; fire damage cannot be regenerated."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>360</Page>
+    </Talent>
+    <Talent id="V5T-T_RELENTLESS">
+      <Description language="ENGLISH">"Relentless (V5)"</Description>
+      <Short language="ENGLISH">"Challenging test to chase a disengaging foe with a free Move; +1 SL as Pursuer."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RESISTANCE__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Resistant (Threat) (V5)"</Description>
+      <Short language="ENGLISH">"Once a session auto-pass a test against one threat; Advantage afterwards."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RESOLUTE">
+      <Description language="ENGLISH">"Resolute (V5)"</Description>
+      <Short language="ENGLISH">"Pass a Challenging Cool test to keep Momentum when you gain a Condition."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_REVERSAL">
+      <Description language="ENGLISH">"Reversal (V5)"</Description>
+      <Short language="ENGLISH">"Keep Momentum when you win an opposed Melee test yet still get struck."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RIPOSTE">
+      <Description language="ENGLISH">"Riposte (V5)"</Description>
+      <Short language="ENGLISH">"Win an opposed defence in melee and you deal Damage as the attacker."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RIVER_GUIDE">
+      <Description language="ENGLISH">"River Guide (V5)"</Description>
+      <Short language="ENGLISH">"No test for river travel unless Difficult or worse; none with local Lore."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_ROBUST">
+      <Description language="ENGLISH">"Robust (V5)"</Description>
+      <Short language="ENGLISH">"Heal 2 extra Wounds whenever you test to heal."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_ROUGHRIDER">
+      <Description language="ENGLISH">"Roughrider (V5)"</Description>
+      <Short language="ENGLISH">"Mount takes Action and Move without a Ride test; Advantage; +1 Movement in Pursuit."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_ROVER">
+      <Description language="ENGLISH">"Rover (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on rural Stealth; find routes, game, water, and shelter outdoors."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__*">
+      <FreeSpecialisation>"1"</FreeSpecialisation>
+      <Description language="ENGLISH">"Savant (Lore Specialisation) (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on tests with one chosen Lore specialisation you have."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVVY">
+      <ModifyCarac name="RULES-ATTR_Int">+5</ModifyCarac>
+      <Description language="ENGLISH">"Savvy (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Intelligence, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SCALE_SHEER_SURFACE">
+      <Description language="ENGLISH">"Scale Sheer Surface (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Climb; try even near-impossible surfaces up to Very Hard."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SCHEMER">
+      <Description language="ENGLISH">"Schemer (V5)"</Description>
+      <Short language="ENGLISH">"On Gossip or Lore (Politics) success, use SL or your units die."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SEASONED_TRAVELLER">
+      <Description language="ENGLISH">"Seasoned Traveller (V5)"</Description>
+      <Short language="ENGLISH">"Advance the local Lore (Local) of any region you are in, even off-career."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SEA_LEGS">
+      <Description language="ENGLISH">"Sea Legs (V5)"</Description>
+      <Short language="ENGLISH">"No seasickness tests normally; Advantage on them in bad weather."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SECOND_SIGHT">
+      <Description language="ENGLISH">"Second Sight (V5)"</Description>
+      <Short language="ENGLISH">"You can perceive the Winds of Magic."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SECRET_IDENTITY">
+      <Description language="ENGLISH">"Secret Identity (V5)"</Description>
+      <Short language="ENGLISH">"Adopt a false Career and Status persona without testing; Earning test needed for income."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SHADOW">
+      <Description language="ENGLISH">"Shadow (V5)"</Description>
+      <Short language="ENGLISH">"When spotted while tailing, choose to be seen and keep following, or vanish."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SHARP">
+      <ModifyCarac name="RULES-ATTR_I">+5</ModifyCarac>
+      <Description language="ENGLISH">"Sharp (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Initiative, not counted toward Advances."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SHARPSHOOTER">
+      <Description language="ENGLISH">"Sharpshooter (V5)"</Description>
+      <Short language="ENGLISH">"Ignore Prone and cover penalties on ranged tests; attempt trick shots."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SHIELDSMAN">
+      <Description language="ENGLISH">"Shieldsman (V5)"</Description>
+      <Short language="ENGLISH">"Once a round, lose Momentum to share shield AP with an ally or shove a foe 2 yards."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SIXTH_SENSE">
+      <Description language="ENGLISH">"Sixth Sense (V5)"</Description>
+      <Short language="ENGLISH">"Challenging Intuition test to notice hidden danger at the last moment."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_SIZE__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Size (Any) (V5)"</Description>
+      <Short language="ENGLISH">""</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>360</Page>
+    </Talent>
+    <Talent id="V5T-T_SKITTISH">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Skittish (V5)"</Description>
+      <Short language="ENGLISH">"Spectacular magic or loud noises give it +3 Broken Conditions."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SLAYER">
+      <Description language="ENGLISH">"Slayer (V5)"</Description>
+      <Short language="ENGLISH">"Charging a larger creature automatically gains you Momentum."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_SMALL">
+      <Description language="ENGLISH">"Small (V5)"</Description>
+      <Short language="ENGLISH">"You are Small in Size; see the Bestiary for what that means."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_SNIPER">
+      <Description language="ENGLISH">"Sniper (V5)"</Description>
+      <Short language="ENGLISH">"No penalty at Long Range, only -1 SL at Extreme Range when shooting."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_SPEEDREADER">
+      <Description language="ENGLISH">"Speedreader (V5)"</Description>
+      <Short language="ENGLISH">"Skim pages at a glance; successful Extended Research tests add double SL."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Can cast spells from the named Lores; gets Channelling and Language (Magick)."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPRINTER">
+      <Description language="ENGLISH">"Sprinter (V5)"</Description>
+      <Short language="ENGLISH">"Gain Advantage on Athletics tests to run and jump."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_STEALTHY">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Stealthy (V5)"</Description>
+      <Short language="ENGLISH">"Gets Stealth (Rural) at Agility +10."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_STEP_ASIDE">
+      <Description language="ENGLISH">"Step Aside (V5)"</Description>
+      <Short language="ENGLISH">"After a successful Dodge, move up to 2 yards and leave Engagement for free."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_STOMP">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Stomp (V5)"</Description>
+      <Short language="ENGLISH">"Larger creature may spend lost Momentum for a free Stomp, Damage SB."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_STONE_SOUP">
+      <Description language="ENGLISH">"Stone Soup (V5)"</Description>
+      <Short language="ENGLISH">"Foraging tests always feed you in addition to the other characters fed."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_STOUT_HEARTED">
+      <Description language="ENGLISH">"Stout-hearted (V5)"</Description>
+      <Short language="ENGLISH">"First time per encounter you gain Broken, you gain one fewer."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>126</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIDER__*">
+      <Description language="ENGLISH">"Striding Gait (Terrain) (V5)"</Description>
+      <Short language="ENGLISH">"Ignore movement penalties in one chosen terrain; +2 SL to pursuits there."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIKE_MIGHTY_BLOW">
+      <Modificateur Type="ModifyDamage" Cible="CC" Facteur="1" />
+      <Description language="ENGLISH">"Strike Mighty Blow (V5)"</Description>
+      <Short language="ENGLISH">"Melee hits do +1 Damage, or +2 if the attack had Advantage."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIKE_TO_INJURE">
+      <Description language="ENGLISH">"Strike to Injure (V5)"</Description>
+      <Short language="ENGLISH">"Roll twice on Critical Wound tables and pick; no Called Shot penalty for takedowns."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIKE_TO_STUN">
+      <Description language="ENGLISH">"Strike to Stun (V5)"</Description>
+      <Short language="ENGLISH">"Improvised weapons gain Pummel; no Called Shot penalty for Silent Takedown with them."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRONG_BACK">
+      <Description language="ENGLISH">"Strong Back (V5)"</Description>
+      <Short language="ENGLISH">"+1 SL on Opposed Strength tests and +1 Encumbrance; second level gives +3 each."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"2"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRONG_LEGS">
+      <Description language="ENGLISH">"Strong Legs (V5)"</Description>
+      <Short language="ENGLISH">"On sprint or leap, use either your rolled SL or the units die."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRONG_MINDED">
+      <Description language="ENGLISH">"Strong-minded (V5)"</Description>
+      <Short language="ENGLISH">"Once per session, take one test with no negative modifiers."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRONG_SWIMMER">
+      <Description language="ENGLISH">"Strong Swimmer (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Swim tests and +2 SL in swimming pursuits."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STUPID">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Stupid (V5)"</Description>
+      <Short language="ENGLISH">"Needs an Intelligence test each Round or loses Move and Action, unless guided by allies."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_STURDY">
+      <Effet Cible="BonusEncomb" Forme="ProportionnelAttribut" Facteur="1" Carac="RULES-ATTR_S" />
+      <Description language="ENGLISH">"Sturdy (V5)"</Description>
+      <Short language="ENGLISH">"Count Strength Bonus twice when working out carrying capacity."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SUAVE">
+      <ModifyCarac name="RULES-ATTR_Fel">+5</ModifyCarac>
+      <Description language="ENGLISH">"Suave (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Fellowship that does not count as an advance."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SUPER_NUMERATE">
+      <Description language="ENGLISH">"Super Numerate (V5)"</Description>
+      <Short language="ENGLISH">"Mental maths without tools, Advantage on Evaluate tests, perfect sense of time."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SUPPORTIVE">
+      <Description language="ENGLISH">"Supportive (V5)"</Description>
+      <Short language="ENGLISH">"No Charm penalty versus higher Status; Advantage on Charm to flatter your betters."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SURE_SHOT">
+      <Description language="ENGLISH">"Sure Shot (V5)"</Description>
+      <Short language="ENGLISH">"Ranged attacks do +1 Damage and may ignore Partial armour; Impale ignores Weakpoints."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SURGERY">
+      <Description language="ENGLISH">"Surgery (V5)"</Description>
+      <Short language="ENGLISH">"On Heal outside combat use SL or units die; can treat Critical Wounds needing surgery."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_SWARM">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Swarm (V5)"</Description>
+      <Short language="ENGLISH">"Acts as one creature; drains 1 Wound a Round from engaged foes, 5x Wounds, easy to shoot."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TAIL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Tail (V5)"</Description>
+      <Short language="ENGLISH">"Lose Momentum for a free tail sweep, Damage SB +2, may knock smaller foes Prone."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TENACIOUS">
+      <Description language="ENGLISH">"Tenacious (V5)"</Description>
+      <Short language="ENGLISH">"First time per encounter you gain Fatigued, you gain one fewer."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_TENTACLES">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"# Tentacles (V5)"</Description>
+      <Short language="ENGLISH">"A number of tentacles, each with a free SB +0 attack that can Entangle and Grapple."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TERRITORIAL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Territorial (V5)"</Description>
+      <Short language="ENGLISH">"Defends an area to the death and does not chase beyond it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TERROR">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Terror (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"First sight: Psychology test or Broken Conditions equal to Rating; also causes Fear."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TINKER">
+      <Description language="ENGLISH">"Tinker (V5)"</Description>
+      <Short language="ENGLISH">"Trade skills count as Basic for repairs; with 1+ advance, Advantage and half the time."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_TONGUE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Tongue (V5)"</Description>
+      <Short language="ENGLISH">"Lose Momentum for a free ranged tongue attack that Entangles and pulls smaller foes in."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>362</Page>
+    </Talent>
+    <Talent id="V5T-T_TOWER_OF_MEMORIES">
+      <Description language="ENGLISH">"Tower of Memories (V5)"</Description>
+      <Short language="ENGLISH">"On Lore tests, use your rolled SL or the units die."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_TRACKER">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Tracker (V5)"</Description>
+      <Short language="ENGLISH">"Gets the Track skill at Intelligence +10."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_TRAINED__*">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Trained (Any) (V5)"</Description>
+      <Short language="ENGLISH">"Animal trained in the named tasks, such as Drive, Guard, Mount or War."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_TRAPPER">
+      <Description language="ENGLISH">"Trapper (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Set Trap tests; craft a small animal trap or covered pit in an hour."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_TRICK_RIDER">
+      <Description language="ENGLISH">"Trick Rider (V5)"</Description>
+      <Short language="ENGLISH">"Use Perform skills and unmodified Dodge while mounted."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_TUNNEL_FIGHTER">
+      <Description language="ENGLISH">"Tunnel Fighter (V5)"</Description>
+      <Short language="ENGLISH">"Advantage on Underground Stealth; sense distance travelled and depth below ground."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_UNDEAD">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Undead (V5)"</Description>
+      <Short language="ENGLISH">"Neither living nor dead: no need for air or food; some effects target undead only."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_UNSHAKEABLE">
+      <Description language="ENGLISH">"Unshakeable (V5)"</Description>
+      <Short language="ENGLISH">"No test needed to resist Broken from blackpowder shots at you."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_UNSTABLE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Unstable (V5)"</Description>
+      <Short language="ENGLISH">"Loses 2 Wounds when a round ends engaged with foes who hold Momentum while it does not."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_VAMPIRIC">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Vampiric (V5)"</Description>
+      <Short language="ENGLISH">"A successful Bite heals as many Wounds as the foe loses; its only way to heal."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_VENOM">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Venom (Difficulty) (V5)"</Description>
+      <Short language="ENGLISH">"Wounds cause a Poisoned Condition; listed Difficulty applies to recovery tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_VERY_RESILIENT">
+      <ModifyCarac name="RULES-ATTR_T">+5</ModifyCarac>
+      <Description language="ENGLISH">"Very Resilient (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Toughness that does not count as an advance."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_VERY_STRONG">
+      <ModifyCarac name="RULES-ATTR_S">+5</ModifyCarac>
+      <Description language="ENGLISH">"Very Strong (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Strength that does not count as an advance."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_VOMIT">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Vomit (V5)"</Description>
+      <Short language="ENGLISH">"Give up Move and Action to spew acid at foes within 2 yards: TB +4 damage, Stunned."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_WALLCRAWLER">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Wallcrawler (V5)"</Description>
+      <Short language="ENGLISH">"Moves at full Movement on walls and ceilings; automatically passes Climb tests."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_WARD">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Ward (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"After any blow, roll 1d10: Rating or higher ignores it, even a Critical."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_WARRIOR_BORN">
+      <ModifyCarac name="RULES-ATTR_WS">+5</ModifyCarac>
+      <Description language="ENGLISH">"Warrior Born (V5)"</Description>
+      <Short language="ENGLISH">"Permanent +5 Weapon Skill that does not count as an advance."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WAR_LEADER">
+      <Description language="ENGLISH">"War Leader (V5)"</Description>
+      <Short language="ENGLISH">"Allies you lead may use your Leadership instead of Cool to resist Fear."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WAR_WIZARD">
+      <Description language="ENGLISH">"War Wizard (V5)"</Description>
+      <Short language="ENGLISH">""</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WATERMAN">
+      <Description language="ENGLISH">"Waterman (V5)"</Description>
+      <Short language="ENGLISH">"On Row or Sail in rivers and lakes, use rolled SL or units die; counts as two crew."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WEALTHY">
+      <Description language="ENGLISH">"Wealthy (V5)"</Description>
+      <Short language="ENGLISH">"+1 gold crown on Career income; second level raises it to +3."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"2"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WEB">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Web (Rating) (V5)"</Description>
+      <Short language="ENGLISH">"Successful hits give 1 Entangled Condition of the given Strength."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"99"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>363</Page>
+    </Talent>
+    <Talent id="V5T-T_WELL_PREPARED">
+      <Description language="ENGLISH">"Well-prepared (V5)"</Description>
+      <Short language="ENGLISH">"Once per session, produce a handy Encumbrance 0 item and pay for it."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Page>128</Page>
+    </Talent>
+    <Talent id="V5T-T_WITCH">
+      <Description language="ENGLISH">"Witch! (V5)"</Description>
+      <Short language="ENGLISH">"Learn one spell from a Colour Lore or Witchcraft without training; Channelling is Basic."</Short>
+      <Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+      <Max>"1"</Max>
+      <PDF>""</PDF>
+      <Test language="ENGLISH">""</Test>
+      <Magic>"1"</Magic>
+      <SpellMode>"NONE"</SpellMode>
+      <SpellTypes>"Arcane Magic"</SpellTypes>
+      <XpMultiplier>"50"</XpMultiplier>
+      <XpFloor>"0"</XpFloor>
+      <XpDivisor>"1"</XpDivisor>
+      <XpOffset>"2"</XpOffset>
+      <XpFree>"1"</XpFree>
+      <Page>128</Page>
+    </Talent>
+  </DATA_TALENT>
+  <DATA_TALENT_SPECIALIZATION>
+    <Talent id="V5T-T_ACUTE_SENSE__OUIE">
+      <Description language="ENGLISH">"Acute Sense (Hearing) (V5)"</Description>
+      <Generique>"V5T-T_ACUTE_SENSE__*"</Generique>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_ACUTE_SENSE__VUE">
+      <Description language="ENGLISH">"Acute Sense (Sight) (V5)"</Description>
+      <Generique>"V5T-T_ACUTE_SENSE__*"</Generique>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_ACUTE_SENSE__GOUT">
+      <Description language="ENGLISH">"Acute Sense (Taste) (V5)"</Description>
+      <Generique>"V5T-T_ACUTE_SENSE__*"</Generique>
+      <Page>114</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__BETE">
+      <Description language="ENGLISH">"Arcane Magic (Beasts) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__DEMON">
+      <Description language="ENGLISH">"Arcane Magic (Daemonology) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__MORT">
+      <Description language="ENGLISH">"Arcane Magic (Death) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__FEU">
+      <Description language="ENGLISH">"Arcane Magic (Fire) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__CIEUX">
+      <Description language="ENGLISH">"Arcane Magic (Heavens) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__HEDGECRAFT">
+      <Description language="ENGLISH">"Arcane Magic (Hedgecraft) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__VIE">
+      <Description language="ENGLISH">"Arcane Magic (Life) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__LUMIERE">
+      <Description language="ENGLISH">"Arcane Magic (Light) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__NECRO">
+      <Description language="ENGLISH">"Arcane Magic (Necromancy) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__OMBRE">
+      <Description language="ENGLISH">"Arcane Magic (Shadows) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARCANE_MAGIC__SORCEL">
+      <Description language="ENGLISH">"Arcane Magic (Witchcraft) (V5)"</Description>
+      <Generique>"V5T-T_ARCANE_MAGIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__BUTCHERY">
+      <Description language="ENGLISH">"Artistic (Butchery) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__CALLIGRAPHY">
+      <Description language="ENGLISH">"Artistic (Calligraphy) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__CARTOGRAPHY">
+      <Description language="ENGLISH">"Artistic (Cartography) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__DRAWING">
+      <Description language="ENGLISH">"Artistic (Drawing) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__ENGRAVING">
+      <Description language="ENGLISH">"Artistic (Engraving) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__ICONS">
+      <Description language="ENGLISH">"Artistic (Icons) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__MOSAICS">
+      <Description language="ENGLISH">"Artistic (Mosaics) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__PAINTING">
+      <Description language="ENGLISH">"Artistic (Painting) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__SCULPTURE">
+      <Description language="ENGLISH">"Artistic (Sculpture) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__TATTOO">
+      <Description language="ENGLISH">"Artistic (Tattoo) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__WEAVING">
+      <Description language="ENGLISH">"Artistic (Weaving) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_ARTISTIC__WRITING">
+      <Description language="ENGLISH">"Artistic (Writing) (V5)"</Description>
+      <Generique>"V5T-T_ARTISTIC__*"</Generique>
+      <Page>115</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__APOTH">
+      <Description language="ENGLISH">"Craftsman (Apothecary) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__BARB">
+      <Description language="ENGLISH">"Craftsman (Barber) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__BATEA">
+      <Description language="ENGLISH">"Craftsman (Boatbuilder) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__CARTO">
+      <Description language="ENGLISH">"Craftsman (Cartographer) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__INGE">
+      <Description language="ENGLISH">"Craftsman (Engineer) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__EXPLO">
+      <Description language="ENGLISH">"Craftsman (Explosives) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_CRAFTSMAN__HERBO">
+      <Description language="ENGLISH">"Craftsman (Herbalist) (V5)"</Description>
+      <Generique>"V5T-T_CRAFTSMAN__*"</Generique>
+      <Page>117</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__ALL">
+      <Description language="ENGLISH">"Etiquette (All) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__CRIM">
+      <Description language="ENGLISH">"Etiquette (Criminals) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__CULTIST">
+      <Description language="ENGLISH">"Etiquette (Cultists) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__GUILD">
+      <Description language="ENGLISH">"Etiquette (Guilder) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__NOBLE">
+      <Description language="ENGLISH">"Etiquette (Nobles) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__ERUD">
+      <Description language="ENGLISH">"Etiquette (Scholars) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__SERV">
+      <Description language="ENGLISH">"Etiquette (Servants) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_ETIQUETTE__SOLD">
+      <Description language="ENGLISH">"Etiquette (Soldiers) (V5)"</Description>
+      <Generique>"V5T-T_ETIQUETTE__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__BEASTS">
+      <Description language="ENGLISH">"Fearless (Beasts) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__BOUNTIES">
+      <Description language="ENGLISH">"Fearless (Bounties) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__CRIM">
+      <Description language="ENGLISH">"Fearless (Criminals) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__TOUT">
+      <Description language="ENGLISH">"Fearless (Everything) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__INTRU">
+      <Description language="ENGLISH">"Fearless (Intruders) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__MERCHANTS">
+      <Description language="ENGLISH">"Fearless (Merchants) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__OUTLAWS">
+      <Description language="ENGLISH">"Fearless (Outlaws) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__PAUPERS">
+      <Description language="ENGLISH">"Fearless (Paupers) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__RIVERWARDENS">
+      <Description language="ENGLISH">"Fearless (Riverwardens) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__UNDEAD">
+      <Description language="ENGLISH">"Fearless (Undead) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__WATCHMEN">
+      <Description language="ENGLISH">"Fearless (Watchmen) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__WITCHES">
+      <Description language="ENGLISH">"Fearless (Witches) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_FEARLESS__WRECKERS">
+      <Description language="ENGLISH">"Fearless (Wreckers) (V5)"</Description>
+      <Generique>"V5T-T_FEARLESS__*"</Generique>
+      <Page>119</Page>
+    </Talent>
+    <Talent id="V5T-T_HATRED__HERET">
+      <Description language="ENGLISH">"Hatred (Heretics) (V5)"</Description>
+      <Generique>"V5T-T_HATRED__*"</Generique>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_HATRED__OUTLAWS">
+      <Description language="ENGLISH">"Hatred (Outlaws) (V5)"</Description>
+      <Generique>"V5T-T_HATRED__*"</Generique>
+      <Page>120</Page>
+    </Talent>
+    <Talent id="V5T-T_MARK_OF_CHAOS__KHORNE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mark of Chaos (Khorne) (V5)"</Description>
+      <Generique>"V5T-T_MARK_OF_CHAOS__*"</Generique>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MARK_OF_CHAOS__NURGLE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mark of Chaos (Nurgle) (V5)"</Description>
+      <Generique>"V5T-T_MARK_OF_CHAOS__*"</Generique>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MARK_OF_CHAOS__SLAANESH">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mark of Chaos (Slaanesh) (V5)"</Description>
+      <Generique>"V5T-T_MARK_OF_CHAOS__*"</Generique>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MARK_OF_CHAOS__TZEENTCH">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Mark of Chaos (Tzeentch) (V5)"</Description>
+      <Generique>"V5T-T_MARK_OF_CHAOS__*"</Generique>
+      <Page>359</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_TRADESMAN__APOTH">
+      <Description language="ENGLISH">"Master Tradesman (Apothecary) (V5)"</Description>
+      <Generique>"V5T-T_MASTER_TRADESMAN__*"</Generique>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_TRADESMAN__BATEA">
+      <Description language="ENGLISH">"Master Tradesman (Boatbuilder) (V5)"</Description>
+      <Generique>"V5T-T_MASTER_TRADESMAN__*"</Generique>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_TRADESMAN__INGE">
+      <Description language="ENGLISH">"Master Tradesman (Engineer) (V5)"</Description>
+      <Generique>"V5T-T_MASTER_TRADESMAN__*"</Generique>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_MASTER_TRADESMAN__HERB">
+      <Description language="ENGLISH">"Master Tradesman (Herbalist) (V5)"</Description>
+      <Generique>"V5T-T_MASTER_TRADESMAN__*"</Generique>
+      <Page>122</Page>
+    </Talent>
+    <Talent id="V5T-T_RESISTANCE__CHAOS">
+      <Description language="ENGLISH">"Resistant (Chaos) (V5)"</Description>
+      <Generique>"V5T-T_RESISTANCE__*"</Generique>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RESISTANCE__MALA">
+      <Description language="ENGLISH">"Resistant (Disease) (V5)"</Description>
+      <Generique>"V5T-T_RESISTANCE__*"</Generique>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_RESISTANCE__POIS">
+      <Description language="ENGLISH">"Resistant (Poison) (V5)"</Description>
+      <Generique>"V5T-T_RESISTANCE__*"</Generique>
+      <Page>124</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__ART">
+      <Description language="ENGLISH">"Savant (Art) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__CHEMISTRY">
+      <Description language="ENGLISH">"Savant (Chemistry) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__INGE">
+      <Description language="ENGLISH">"Savant (Engineering) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__FOLKLORE">
+      <Description language="ENGLISH">"Savant (Folklore) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__HERB">
+      <Description language="ENGLISH">"Savant (Herbs) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__LOI">
+      <Description language="ENGLISH">"Savant (Law) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__LOCAL">
+      <Description language="ENGLISH">"Savant (Local) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__MEDE">
+      <Description language="ENGLISH">"Savant (Medicine) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__POLITICS">
+      <Description language="ENGLISH">"Savant (Politics) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__FLUV">
+      <Description language="ENGLISH">"Savant (Riverways) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SAVANT__THEO">
+      <Description language="ENGLISH">"Savant (Theology) (V5)"</Description>
+      <Generique>"V5T-T_SAVANT__*"</Generique>
+      <Page>125</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__BETE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Beasts) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__DEMON">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Daemonology) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__MORT">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Death) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__FEU">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Fire) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__CIEUX">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Heavens) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__HEDGECRAFT">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Hedgecraft) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__VIE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Life) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__LUMIERE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Light) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__NECRO">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Necromancy) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__OMBRE">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Shadows) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_SPELLCASTER__SORCEL">
+      <Trait>"1"</Trait>
+      <Description language="ENGLISH">"Spellcaster (Witchcraft) (V5)"</Description>
+      <Generique>"V5T-T_SPELLCASTER__*"</Generique>
+      <Page>361</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIDER__ALL">
+      <Description language="ENGLISH">"Striding Gait (All) (V5)"</Description>
+      <Generique>"V5T-T_STRIDER__*"</Generique>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIDER__COASTAL">
+      <Description language="ENGLISH">"Striding Gait (Coastal) (V5)"</Description>
+      <Generique>"V5T-T_STRIDER__*"</Generique>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIDER__ROCKY">
+      <Description language="ENGLISH">"Striding Gait (Rocky) (V5)"</Description>
+      <Generique>"V5T-T_STRIDER__*"</Generique>
+      <Page>127</Page>
+    </Talent>
+    <Talent id="V5T-T_STRIDER__WETLAND">
+      <Description language="ENGLISH">"Striding Gait (Wetland) (V5)"</Description>
+      <Generique>"V5T-T_STRIDER__*"</Generique>
+      <Page>127</Page>
+    </Talent>
+  </DATA_TALENT_SPECIALIZATION>
+</DATA_BOOK>

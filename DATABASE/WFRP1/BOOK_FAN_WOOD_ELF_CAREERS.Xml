@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"WEC1"</CODE_BOOK>
+<BOOK>"BOOK FAN WOOD ELF CAREERS"</BOOK>
+<BOOKNAME>"FAN WOOD ELF CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made Wood Elf careers for Warhammer Fantasy Roleplay 1st Edition, Wood Elven Culture by Psychedelic Goblin (Forest Runner created by Garett Lepper). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="WEC1-COMP_FORAGE">
+<Description language="ENGLISH">"Forage"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="WEC1-COMP_SECRET_SIGNS__ELVEN_WARRIOR">
+<Description language="ENGLISH">"Elven Warrior"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="WEC1-COMP_SECRET_SIGNS__SENTINEL_CALLS">
+<Description language="ENGLISH">"Sentinel Calls"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="WEC1-WORK_ARTIST_S_APPRENTICE">
+<Description language="ENGLISH">"Artist's Apprentice"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Art"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_FORAGER">
+<Description language="ENGLISH">"Forager (WEC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Fish; Forage; Herb Lore; Identify Plants; Orientation; Scale Sheer Surface"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FISH">"100"</Skill>
+<Skill name="WEC1-COMP_FORAGE">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_FOREST_RUNNER">
+<Description language="ENGLISH">"Forest Runner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Dodge Blow; Flee!; Fleet Footed; Follow Trail; Orientation; Silent Move Rural"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FLEE">"100"</Skill>
+<Skill name="RULES-COMP_FLEET_FOOTED">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_INCEPTOR">
+<Description language="ENGLISH">"Inceptor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write; Astronomy or Speak Additional Language or History or Identify Plants"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY/RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE/RULES-COMP_HISTORY/RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_RED_BRANCH_WARRIOR">
+<Description language="ENGLISH">"Red Branch Warrior"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Disarm; Dodge Blow; Scale Sheer Surface; Silent Move Rural; Street Fighter; Strike Mighty Blow; Strike to Stun; Secret Signs - Elven Warrior"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__ELVEN_WARRIOR">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_SENTINEL">
+<Description language="ENGLISH">"Sentinel"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing; Concealment Rural; Dodge Blow; Follow Trail; Mimic; Orientation; Scale Sheer Surface; Specialist Weapon - Blowgun; Silent Move Rural; Secret Signs - Sentinel Calls"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_MIMIC">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__BLOWPIPE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__SENTINEL_CALLS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_TALECRAFTER">
+<Description language="ENGLISH">"Talecrafter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Charm; Etiquette; History; Public Speaking; Story Telling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_ARTIST">
+<Description language="ENGLISH">"Artist (WEC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art; Magical Sense"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="WRDM-COMP_SENSE_MAGIC">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_COUNCILLOR">
+<Description language="ENGLISH">"Councillor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Charm; Etiquette; History; Public Speaking; Read/Write; Speak Additional Language"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_HEALER">
+<Description language="ENGLISH">"Healer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cure Disease; Heal Wounds; Herb Lore; Identify Plants; Immunity to Disease; Manufacture Drugs; Surgery"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="RULES-COMP_SURGERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_RED_BRANCH_UNIT_LEADER">
+<Description language="ENGLISH">"Red Branch Unit Leader"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Disarm; Dodge Blow; Scale Sheer Surface; Silent Move Rural; Street Fighter; Strike Mighty Blow; Strike to Stun; Secret Signs - Elven Warrior; Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__ELVEN_WARRIOR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_RED_BRANCH_COMMANDO">
+<Description language="ENGLISH">"Red Branch Commando"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Disarm; Dodge Blow; Scale Sheer Surface; Silent Move Rural; Street Fighter; Strike Mighty Blow; Strike to Stun; Secret Signs - Elven Warrior; Follow Trail; Shadowing; Flee!; Orientation; Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__ELVEN_WARRIOR">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+<Skill name="RULES-COMP_FLEE">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_RED_BRANCH_WARLORD">
+<Description language="ENGLISH">"Red Branch Warlord"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Disarm; Dodge Blow; Scale Sheer Surface; Silent Move Rural; Street Fighter; Strike Mighty Blow; Strike to Stun; Secret Signs - Elven Warrior; Strike to Injure; Tactics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__ELVEN_WARRIOR">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="BOTR-COMP_TACTICS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_SAVANT">
+<Description language="ENGLISH">"Savant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Magick; Astronomy; Cartography; Speak Additional Language; History; Identify Plants; Linguistics; Magical Sense; Read/Write; Rune Lore"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="WRDM-COMP_SENSE_MAGIC">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RUNE_LORE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_SENTINEL_PATROL_LEADER">
+<Description language="ENGLISH">"Sentinel Patrol Leader"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing; Concealment Rural; Dodge Blow; Follow Trail; Mimic; Orientation; Scale Sheer Surface; Specialist Weapon - Blowgun; Silent Move Rural; Secret Signs - Sentinel Calls; Disarm; Marksmanship; Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_MIMIC">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__BLOWPIPE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__SENTINEL_CALLS">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_SENTINEL_CAPTAIN">
+<Description language="ENGLISH">"Sentinel Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing; Concealment Rural; Dodge Blow; Follow Trail; Mimic; Orientation; Scale Sheer Surface; Specialist Weapon - Blowgun; Silent Move Rural; Secret Signs - Sentinel Calls; Disarm; Marksmanship; Strike to Stun; Strike to Injure; Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_MIMIC">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__BLOWPIPE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="WEC1-COMP_SECRET_SIGNS__SENTINEL_CALLS">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WEC1-WORK_WARDANCER">
+<Description language="ENGLISH">"Wardancer (WEC1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acrobatics; Ambidextrous; Concealment Rural; Dance; Distract; Dodge Blow; Marksmanship; Specialist Weapon - Fist; Strike Mighty Blow; Silent Move Rural; Street Fighter; Strike to Injure; Transfix; Warchant; Whirling Death"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACROBATICS">"100"</Skill>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="APOCN-COMP_DISTRACT">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="APOCN-COMP_TRANSFIX">"100"</Skill>
+<Skill name="APOCN-COMP_WARCHANT">"100"</Skill>
+<Skill name="APOCN-COMP_WHIRLING_DEATH">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="WEC1-WORK_RED_BRANCH_WARRIOR">"WEC1-WORK_RED_BRANCH_UNIT_LEADER"</Link>
+<Link name="WEC1-WORK_RED_BRANCH_WARRIOR">"WEC1-WORK_RED_BRANCH_COMMANDO"</Link>
+<Link name="WEC1-WORK_RED_BRANCH_UNIT_LEADER">"WEC1-WORK_RED_BRANCH_WARLORD"</Link>
+<Link name="WEC1-WORK_SENTINEL">"WEC1-WORK_SENTINEL_PATROL_LEADER"</Link>
+<Link name="WEC1-WORK_SENTINEL_PATROL_LEADER">"WEC1-WORK_SENTINEL_CAPTAIN"</Link>
+<Link name="WEC1-WORK_ARTIST_S_APPRENTICE">"WEC1-WORK_ARTIST"</Link>
+<Link name="WEC1-WORK_INCEPTOR">"WEC1-WORK_SAVANT"</Link>
+<Link name="RULES-WORK_HERBALIST">"WEC1-WORK_HEALER"</Link>
+<Link name="WEC1-WORK_SAVANT">"WEC1-WORK_COUNCILLOR"</Link>
+<Link name="WEC1-WORK_RED_BRANCH_WARRIOR">"WEC1-WORK_WARDANCER"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_ARTIST_S_APPRENTICE">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_FORAGER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_FOREST_RUNNER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_INCEPTOR">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_RED_BRANCH_WARRIOR">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_SENTINEL">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_TALECRAFTER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_ARTIST">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_COUNCILLOR">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_HEALER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_RED_BRANCH_UNIT_LEADER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_RED_BRANCH_COMMANDO">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_RED_BRANCH_WARLORD">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_SAVANT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_SENTINEL_PATROL_LEADER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_SENTINEL_CAPTAIN">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="WEC1-WORK_WARDANCER">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+</DATA_BOOK>

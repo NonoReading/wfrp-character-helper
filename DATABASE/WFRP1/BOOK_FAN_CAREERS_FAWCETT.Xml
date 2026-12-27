@@ -1,0 +1,1498 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"FCW1"</CODE_BOOK>
+<BOOK>"BOOK FAN CAREERS FAWCETT"</BOOK>
+<BOOKNAME>"FAN CAREERS FAWCETT"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 1st Edition, written by Andrew R. Fawcett (www.criticalhit.co.uk): WFRP Basic Careers and WFRP Advanced Careers. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="FCW1-COMP_ADVANCED_CAREERS">
+<Description language="ENGLISH">"Advanced Careers"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="FCW1-COMP_TERATOLOGY">
+<Description language="ENGLISH">"Teratology"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="FCW1-COMP_SECRET_LANGUAGE__ASSASSIN">
+<Description language="ENGLISH">"Assassin"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FCW1-COMP_SECRET_LANGUAGE__MOURNER_S_GUILD">
+<Description language="ENGLISH">"Mourner's Guild"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="FCW1-COMP_SECRET_SIGNS__ASSASSIN">
+<Description language="ENGLISH">"Assassin"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="FCW1-COMP_SPECIALIST_WEAPON__BOLT_THROWER">
+<Description language="ENGLISH">"Bolt Thrower"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FCW1-COMP_SPECIALIST_WEAPON__CANNON">
+<Description language="ENGLISH">"Cannon"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="FCW1-COMP_SPECIALIST_WEAPON__STONE_THROWERS">
+<Description language="ENGLISH">"Stone Throwers"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="FCW1-WORK_ALMONER">
+<Description language="ENGLISH">"Almoner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather; Secret Language - Thief; Secret Signs - Thief; Wit; 25% chance of Street Fighting; 10% chance of Heal Wounds."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__THIEVES">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__THIEVES_SIGNS">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"25"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon; Leather Jack; D6 Gold Crowns."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Leather Jack">"1"</Item>
+<Item name="D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_ARCHER">
+<Description language="ENGLISH">"Archer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Specialist Weapon - Longbow; 75% chance of Marksmanship; 50% chance of Very Strong; 25% chance of Dodge Blow."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LONGBOW">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"75"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"50"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather jacket; 25% chance of a Mail Shirt; Helmet; Longbow and arrows; Dagger."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JACKET">"1"</Item>
+<Item name="Helmet">"1"</Item>
+<Item name="Longbow and arrows">"1"</Item>
+<Item name="Dagger">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_BAILIFF">
+<Description language="ENGLISH">"Bailiff"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care; Carpentry; Identify Plants; 35% chance of Stewardship; 25% chance of Drive Cart; 20% chance of Evaluate; 10% chance of Carpentry; 10% chance of Ride - Horse."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="APOCN-COMP_STEWARDSHIP">"35"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"25"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"20"</Skill>
+<Skill name="RULES-COMP_RIDE">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jerkin."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_BOOKBINDER">
+<Description language="ENGLISH">"Bookbinder"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art - can bind books; Read/Write; Secret Language - Guilder; 25% chance of Scroll Lore."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Bookbinding tools."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Bookbinding tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_CLERK">
+<Description language="ENGLISH">"Clerk"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Evaluate; Read/Write; 25% chance of Secret Language - Classical; 25% chance of Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"25"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Writing equipment."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_COWHERD">
+<Description language="ENGLISH">"Cowherd"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care - Cows; Charm Animal; Musician - Wind Instruments; Specialist Weapon - Sling; 50% chance of Animal Training - Dog; 75% chance of Herb Lore; 75% chance of Very Resilient."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP__WIND_INSTRUMENTS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__SLING">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"50"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"75"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"75"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon; Sling and ammunition; Staff."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Sling and ammunition">"1"</Item>
+<Item name="Staff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_DYER">
+<Description language="ENGLISH">"Dyer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art - can decorate clothes; Herb Lore; Identify Plants; Prepare Poisons (Herbal); 25% chance of Immunity to Poison; 25% chance of Tailor."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"25"</Skill>
+<Skill name="RULES-COMP_TAILOR">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Big vat of dye; Noxious berries."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Big vat of dye">"1"</Item>
+<Item name="Noxious berries">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_FARMER">
+<Description language="ENGLISH">"Farmer (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care; Drive Cart; Herb Lore; Identify Plant; 25 % chance of Very Resilient; 25% chance of Very Strong."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"25"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Improvised weapon (pitch fork or a pick axe); worn clothes."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Improvised weapon">"1"</Item>
+<Item name="worn clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_FERRYMAN">
+<Description language="ENGLISH">"Ferryman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Fish; River Lore; Row; 25% chance of Boat Building; 25% chance of Swim."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FISH">"100"</Skill>
+<Skill name="RULES-COMP_RIVER_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_BOAT_BUILDING">"25"</Skill>
+<Skill name="RULES-COMP_SWIM">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jack; 25% chance of Boat (moored or hidden at nearest water.)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Leather Jack">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_FOWLER">
+<Description language="ENGLISH">"Fowler"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Training - Hawk; Concealment Rural; Game Hunting; Secret Sign's - Woodsman's' ; Silent Move Rural; 25% chance of Secret Language - Ranger; 10% chance of Animal Care - Hawk."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__WOODSMAN">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__RANGER">"25"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jack; Hand weapon; Hawk; 10% chance of bow and ammunition."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Leather Jack">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_TRANSPORT_LIVESTOCK_HAWK">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_HAWKER">
+<Description language="ENGLISH">"Hawker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather; Evaluate; Haggle; Wit; 25% chance of Numismatics."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Tray on neck-strap or large bag containing goods; Purse with 2D6 Gold Crowns in assorted change."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Tray on neck-strap or large bag containing goods">"1"</Item>
+<Item name="Purse with 2D6 Gold Crowns in assorted change">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_HERALD">
+<Description language="ENGLISH">"Herald"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette; Heraldry; Public Speaking; Read/Write; Ride - Horse; Secret Language - Classical."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Horse, saddle and harness; Livery; Hand weapon; Parchment."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Horse, saddle and harness">"1"</Item>
+<Item name="Livery">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Parchment">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_HERMIT">
+<Description language="ENGLISH">"Hermit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Drive Cart; 50% chance of Stoneworking; 25% chance of Carpentry; 25% chance of Herb Lore; 25% chance of Identify Plants; 10% chance of Heal Wounds."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_STONEWORKING">"50"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"25"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"25"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"25"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jack; Lantern; Shovel; Pick."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Leather Jack">"1"</Item>
+<Item name="RULES-EQUIP_MISC_ILLUMINATION_LANTERN">"1"</Item>
+<Item name="Shovel">"1"</Item>
+<Item name="Pick">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_INNKEEPER">
+<Description language="ENGLISH">"Innkeeper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Brewing; Consume Alcohol; Read/Write; 25% chance of Street Fighting."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BREWING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"3D6 Gold Crowns; Inn; D3+2 Servants."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="3D6 Gold Crowns">"1"</Item>
+<Item name="Inn">"1"</Item>
+<Item name="D3+2 Servants">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_JESTER">
+<Description language="ENGLISH">"Jester (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Clown; Dance; 75% chance of Juggle; 25% chance of Jest; 25% chance of Mimic; 25% chance of Wit; 10% chance of Acrobatics; 10% chance of Contortionist; 10% chance of Ventriloquism."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CLOWN">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_JUGGLE">"75"</Skill>
+<Skill name="RULES-COMP_JEST">"25"</Skill>
+<Skill name="RULES-COMP_MIMIC">"25"</Skill>
+<Skill name="RULES-COMP_WIT">"25"</Skill>
+<Skill name="RULES-COMP_ACROBATICS">"10"</Skill>
+<Skill name="RULES-COMP_CONTORTIONIST">"10"</Skill>
+<Skill name="RULES-COMP_VENTRILOQUISM">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Colourful clothes; Jester's stick; D6 Coloured wooden balls."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Colourful clothes">"1"</Item>
+<Item name="Jester's stick">"1"</Item>
+<Item name="D6 Coloured wooden balls">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_MESSENGER">
+<Description language="ENGLISH">"Messenger (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care; Orientation; Read/Write; Ride - Horse; 50% chance of Etiquette; 25% chance of Secret Sign's - Scout's; 10% chance of Trick Riding."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"50"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__SCOUT">"25"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Horse, saddle and harness; Bow or crossbow and ammunition; Mail shirt; Rope - 10 yards; Shield."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Horse, saddle and harness">"1"</Item>
+<Item name="Bow or crossbow and ammunition">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Rope - 10 yards">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_MINER">
+<Description language="ENGLISH">"Miner (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Immunity to Poison; Mining; Strike Mighty Blow; 75% chance of Metallurgy; 75% chance of Very Resilient; 25% chance of Very Strong."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"100"</Skill>
+<Skill name="RULES-COMP_MINING">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_METALLURGY">"75"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"75"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Pick axe; Helmet."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Pick axe">"1"</Item>
+<Item name="Helmet">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_PILGRIM">
+<Description language="ENGLISH">"Pilgrim"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Read/Write; 50% chance of Orientation; 50% chance of Theology; 25% chance of Astronomy; 25% chance of Secret Language - Classical."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"50"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"50"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"25"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Robes or Leather Jack; Religious symbol; Backpack with bed-roll; Staff."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Robes or Leather Jack">"1"</Item>
+<Item name="Religious symbol">"1"</Item>
+<Item name="Backpack with bed-roll">"1"</Item>
+<Item name="Staff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_SERVANT">
+<Description language="ENGLISH">"Servant (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Club; 3D6 Silver Shillings."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Club">"1"</Item>
+<Item name="3D6 Silver Shillings">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_SEWER_JACK">
+<Description language="ENGLISH">"Sewer Jack"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow; Orientation (underground only); Strike Mighty Blow; Strike to Injure; Strike to Stun; 25% chance of Immunity to Disease; 25% chance of Immunity to Poison."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"25"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail shirt; Helmet; Hand weapon."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Helmet">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_SWINEHERD">
+<Description language="ENGLISH">"Swineherd"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care - Pig; Charm Animal; Musician - Wind Instruments; Specialist Weapon - Sling; 50% chance of Animal Training - Dog; 75% chance of Herb Lore; 75% chance of Very Resilient."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP__WIND_INSTRUMENTS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__SLING">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"50"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"75"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"75"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon; Sling and ammunition; Staff."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Sling and ammunition">"1"</Item>
+<Item name="Staff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_ARCHITECT">
+<Description language="ENGLISH">"Architect"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art - can draw construction templates; Engineering; Read/Write; Secret Language - Guilder; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_ENGINEER">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Writing equipment and parchment."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Writing equipment and parchment">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_ASSASSIN_S_AGENT">
+<Description language="ENGLISH">"Assassin's Agent"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Concealment Urban; Dodge Blow; Flee!; Secret Language - Assassin, Thief; Secret Signs - Assassin, Thief; Silent Move Rural; Silent Move Urban; Street Fighter; Wit; 50% chance of Disguise."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FLEE">"100"</Skill>
+<Skill name="FCW1-COMP_SECRET_LANGUAGE__ASSASSIN">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__THIEVES">"100"</Skill>
+<Skill name="FCW1-COMP_SECRET_SIGNS__ASSASSIN">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__THIEVES_SIGNS">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"List of contacts."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="List of contacts">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_ASTRONOMER">
+<Description language="ENGLISH">"Astronomer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Magick; Astronomy; Cartography - can draw astronomical charts; Divination; Evaluate; Magical Sense; Read/Write; Secret Language - Classical."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__MAGICK">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="BOTR-COMP_DIVINATION">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Big telescope; Charts and tables; Observatory."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Big telescope">"1"</Item>
+<Item name="Charts and tables">"1"</Item>
+<Item name="Observatory">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_BOWYER">
+<Description language="ENGLISH">"Bowyer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Carpentry - can craft bows; Drive Cart; Secret Language - Guilder; Secret Signs - Artisan; Specialist Weapon - Longbow."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__ARTISAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LONGBOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Wood crafting tools."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Wood crafting tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_BUTLER">
+<Description language="ENGLISH">"Butler"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Brewing; Consume Alcohol; Etiquette; Heraldry."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BREWING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Good quality clothes; Silver tray; D6 Servants."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good quality clothes">"1"</Item>
+<Item name="Silver tray">"1"</Item>
+<Item name="D6 Servants">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_BUYER">
+<Description language="ENGLISH">"Buyer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Evaluate; Haggle; Numismatics; Read/Write; Secret Language - Guilder; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Ledger; Purse with up to 50 Gold Crowns; 1 Scribe; D6 Porters; 25% chance of D3 Bodyguards."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Ledger">"1"</Item>
+<Item name="Purse with up to 50 Gold Crowns">"1"</Item>
+<Item name="1 Scribe">"1"</Item>
+<Item name="D6 Porters">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_CARTOGRAPHER">
+<Description language="ENGLISH">"Cartographer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art; Cartography; Read/Write; Secret Language - Classical; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Parchment; Quill and ink."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Parchment">"1"</Item>
+<Item name="Quill and ink">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_CHAMBERLAIN">
+<Description language="ENGLISH">"Chamberlain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Blather; Charm; Court Intrigue; Dynastic Knowledge; Etiquette; Evaluate; Heraldry; Influence; Intimidate; Read/Write; Stewardship; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="APOCN-COMP_COURT_INTRIGUE">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="APOCN-COMP_STEWARDSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Good quality clothes; D3 Scribes; D3 Clerks; 1 Bailiff."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good quality clothes">"1"</Item>
+<Item name="D3 Scribes">"1"</Item>
+<Item name="D3 Clerks">"1"</Item>
+<Item name="1 Bailiff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_CORONER">
+<Description language="ENGLISH">"Coroner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Evaluate; Read/Write; Secret Language - Mourner's Guild."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="FCW1-COMP_SECRET_LANGUAGE__MOURNER_S_GUILD">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Writing equipment."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_DIPLOMAT">
+<Description language="ENGLISH">"Diplomat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"40"</Advance>
+</AdvanceScheme>
+<Skills>"Acting; Blather; Charm; Etiquette; Evaluate; Dynastic Knowledge; Heraldry; Law; Linguistics; Public Speaking; Read/Write; Secret Language - Classical; Seduction; Speak Additional Language; Wit."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Expensive clothes; Hand weapon; 2D6 Bodyguards; Town House."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Expensive clothes">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="2D6 Bodyguards">"1"</Item>
+<Item name="Town House">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_ENGINEER">
+<Description language="ENGLISH">"Engineer (FCW1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art; Carpentry; Engineering; Evaluate; Read/Write; Secret Language - Guilder; Specialist Weapons - Bolt Thrower, Cannon, Stone Throwers; Stoneworking."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_ENGINEER">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="FCW1-COMP_SPECIALIST_WEAPON__BOLT_THROWER">"100"</Skill>
+<Skill name="FCW1-COMP_SPECIALIST_WEAPON__CANNON">"100"</Skill>
+<Skill name="FCW1-COMP_SPECIALIST_WEAPON__STONE_THROWERS">"100"</Skill>
+<Skill name="RULES-COMP_STONEWORKING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"."</Trappings>
+</Career>
+<Career id="FCW1-WORK_FALCONER">
+<Description language="ENGLISH">"Falconer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care - Hawk; Animal Training - Hawk; Concealment Rural; Game Hunting; Silent Move Rural."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jack; Thick leather gauntlets; Hawk; Hand weapon."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Thick leather gauntlets">"1"</Item>
+<Item name="RULES-EQUIP_TRANSPORT_LIVESTOCK_HAWK">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_FLAGELLANT">
+<Description language="ENGLISH">"Flagellant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+</AdvanceScheme>
+<Skills>"Daemon Lore; Identify Undead; Specialist Weapon - Flail weapons; Strike Mighty Blow; Strike to Injure; Theology."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_UNDEAD">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Whip or Flail."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Whip or Flail">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_FURRIER">
+<Description language="ENGLISH">"Furrier"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Drive Cart; Secret Language - Guilder; Secret Signs - Artisan; Tailor - can make clothes from fur and animal hide."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__ARTISAN">"100"</Skill>
+<Skill name="RULES-COMP_TAILOR">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jack; Furs, pelts and blankets."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Furs, pelts and blankets">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_INTERPRETER">
+<Description language="ENGLISH">"Interpreter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"40"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette; Law; Linguistics; Public Speaking; Read/Write; Secret Language - Classical; Secret Signs - Lawyer; Speak Additional Language."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__LAWYER">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon; Expensive clothes."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Expensive clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_LOCKSMITH">
+<Description language="ENGLISH">"Locksmith"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Drive Cart; Metallurgy; Pick Lock; Secret Language - Guilder; Secret Signs - Artisan's; Smithing."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_METALLURGY">"100"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__GUILDER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__ARTISAN">"100"</Skill>
+<Skill name="RULES-COMP_SMITHING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Apron; Tools."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Apron">"1"</Item>
+<Item name="Tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_MONEYER">
+<Description language="ENGLISH">"Moneyer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Art - carve coins; Metallurgy; Numismatics; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_METALLURGY">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Metalworking tools."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_TOOLS_METAL_WORKING_TOOLS">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_PLAYWRIGHT">
+<Description language="ENGLISH">"Playwright"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Acting; Blather; Charm; Etiquette; Heraldry; History; Linguistics; Public Speaking; Read/Write; Secret Language - Classical; Story Telling; Wit."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"10D6 Gold Crowns; Quills, ink and plenty of parchment."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="10D6 Gold Crowns">"1"</Item>
+<Item name="Quills, ink and plenty of parchment">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_STEWARD">
+<Description language="ENGLISH">"Steward"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Blather; Charm; Etiquette; Evaluate; Heraldry; Read/Write; Stewardship; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="APOCN-COMP_STEWARDSHIP">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Good quality clothes; D3 Scribes; D3 Clerks; 1 Bailiff."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good quality clothes">"1"</Item>
+<Item name="D3 Scribes">"1"</Item>
+<Item name="D3 Clerks">"1"</Item>
+<Item name="1 Bailiff">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_TERATOLOGIST">
+<Description language="ENGLISH">"Teratologist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Follow Trail; Magic Sense; Orientation; Read/Write; Teratology (new skill, see below)."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="WRDM-COMP_SENSE_MAGIC">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="FCW1-COMP_TERATOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="FCW1-WORK_USURER">
+<Description language="ENGLISH">"Usurer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Evaluate; Numismatics; Super Numerate."</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand weapon; D6 Bodyguards."</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="D6 Bodyguards">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_BAWD">"FCW1-WORK_ALMONER"</Link>
+<Link name="RULES-WORK_BEGGAR">"FCW1-WORK_ALMONER"</Link>
+<Link name="RULES-WORK_FOOTPAD">"FCW1-WORK_ALMONER"</Link>
+<Link name="RULES-WORK_JAILER">"FCW1-WORK_ALMONER"</Link>
+<Link name="RULES-WORK_RAT_CATCHER">"FCW1-WORK_ALMONER"</Link>
+<Link name="FCW1-WORK_SERVANT">"FCW1-WORK_ALMONER"</Link>
+<Link name="RULES-WORK_THIEF">"FCW1-WORK_ALMONER"</Link>
+<Link name="FCW1-WORK_ALMONER">"BOTR-WORK_AGITATOR"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_BAWD"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_BODYGUARD"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_FENCE"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_SMUGGLER"</Link>
+<Link name="FCW1-WORK_ALMONER">"RULES-WORK_THIEF"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"FCW1-WORK_ARCHER"</Link>
+<Link name="RULES-WORK_HUNTER">"FCW1-WORK_ARCHER"</Link>
+<Link name="RULES-WORK_OUTLAW">"FCW1-WORK_ARCHER"</Link>
+<Link name="RULES-WORK_SCOUT">"FCW1-WORK_ARCHER"</Link>
+<Link name="RULES-WORK_SOLDIER">"FCW1-WORK_ARCHER"</Link>
+<Link name="RULES-WORK_TARGETEER">"FCW1-WORK_ARCHER"</Link>
+<Link name="FCW1-WORK_ARCHER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="FCW1-WORK_ARCHER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="FCW1-WORK_ARCHER">"RULES-WORK_FOOTPAD"</Link>
+<Link name="FCW1-WORK_ARCHER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="FCW1-WORK_ARCHER">"RULES-WORK_TARGETEER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"FCW1-WORK_BAILIFF"</Link>
+<Link name="FCW1-WORK_SERVANT">"FCW1-WORK_BAILIFF"</Link>
+<Link name="RULES-WORK_WOODSMAN">"FCW1-WORK_BAILIFF"</Link>
+<Link name="FCW1-WORK_BAILIFF">"FCW1-WORK_CHAMBERLAIN"</Link>
+<Link name="FCW1-WORK_BAILIFF">"RULES-WORK_GAMBLER"</Link>
+<Link name="FCW1-WORK_BAILIFF">"RULES-WORK_GAMEKEEPER"</Link>
+<Link name="FCW1-WORK_BAILIFF">"RULES-WORK_OUTLAW"</Link>
+<Link name="FCW1-WORK_BAILIFF">"FCW1-WORK_STEWARD"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_BOOKBINDER"</Link>
+<Link name="RULES-WORK_STUDENT">"FCW1-WORK_BOOKBINDER"</Link>
+<Link name="FCW1-WORK_BOOKBINDER">"RULES-WORK_ARTISAN"</Link>
+<Link name="FCW1-WORK_BOOKBINDER">"FCW1-WORK_CLERK"</Link>
+<Link name="FCW1-WORK_BOOKBINDER">"RULES-WORK_FORGER"</Link>
+<Link name="FCW1-WORK_BOOKBINDER">"RULES-WORK_SCRIBE"</Link>
+<Link name="RULES-WORK_STUDENT">"FCW1-WORK_CLERK"</Link>
+<Link name="RULES-WORK_TRADER">"FCW1-WORK_CLERK"</Link>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"FCW1-WORK_CLERK"</Link>
+<Link name="FCW1-WORK_CLERK">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="FCW1-WORK_CLERK">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_CLERK">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FCW1-WORK_COWHERD">"DSS-WORK_MOUNTAINEER"</Link>
+<Link name="FCW1-WORK_COWHERD">"MOW1-WORK_FALCONER"</Link>
+<Link name="FCW1-WORK_COWHERD">"MOW1-WORK_FARMER"</Link>
+<Link name="FCW1-WORK_COWHERD">"RULES-WORK_DRUID"</Link>
+<Link name="FCW1-WORK_COWHERD">"RULES-WORK_MILITIAMAN"</Link>
+<Link name="FCW1-WORK_COWHERD">"RULES-WORK_OUTLAW"</Link>
+<Link name="FCW1-WORK_COWHERD">"RULES-WORK_RUSTLER"</Link>
+<Link name="FCW1-WORK_COWHERD">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_ALCHEMISTS_APPRENTICE">"FCW1-WORK_DYER"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_DYER"</Link>
+<Link name="RULES-WORK_HERBALIST">"FCW1-WORK_DYER"</Link>
+<Link name="FCW1-WORK_DYER">"RULES-WORK_ALCHEMISTS_APPRENTICE"</Link>
+<Link name="FCW1-WORK_DYER">"RULES-WORK_ARTISAN"</Link>
+<Link name="FCW1-WORK_DYER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_DYER">"RULES-WORK_PHARMACIST"</Link>
+<Link name="RULES-WORK_FISHERMAN">"FCW1-WORK_FARMER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"FCW1-WORK_FARMER"</Link>
+<Link name="RULES-WORK_LABOURER">"FCW1-WORK_FARMER"</Link>
+<Link name="FCW1-WORK_FARMER">"RULES-WORK_BAWD"</Link>
+<Link name="FCW1-WORK_FARMER">"RULES-WORK_HERDSMAN"</Link>
+<Link name="FCW1-WORK_FARMER">"RULES-WORK_OUTLAW"</Link>
+<Link name="RULES-WORK_BOATMAN">"FCW1-WORK_FERRYMAN"</Link>
+<Link name="RULES-WORK_FISHERMAN">"FCW1-WORK_FERRYMAN"</Link>
+<Link name="FCW1-WORK_FERRYMAN">"RULES-WORK_BOATMAN"</Link>
+<Link name="FCW1-WORK_FERRYMAN">"DSS-WORK_PILOT"</Link>
+<Link name="FCW1-WORK_FERRYMAN">"RULES-WORK_SEAMAN"</Link>
+<Link name="FCW1-WORK_FERRYMAN">"RULES-WORK_SMUGGLER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"FCW1-WORK_FOWLER"</Link>
+<Link name="RULES-WORK_HUNTER">"FCW1-WORK_FOWLER"</Link>
+<Link name="RULES-WORK_WOODSMAN">"FCW1-WORK_FOWLER"</Link>
+<Link name="FCW1-WORK_FOWLER">"FCW1-WORK_FALCONER"</Link>
+<Link name="FCW1-WORK_FOWLER">"RULES-WORK_OUTLAW"</Link>
+<Link name="FCW1-WORK_FOWLER">"RULES-WORK_RUSTLER"</Link>
+<Link name="FCW1-WORK_FOWLER">"RULES-WORK_SCOUT"</Link>
+<Link name="FCW1-WORK_HAWKER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_HAWKER">"RULES-WORK_FENCE"</Link>
+<Link name="FCW1-WORK_HAWKER">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_HAWKER">"RULES-WORK_THIEF"</Link>
+<Link name="FCW1-WORK_SERVANT">"FCW1-WORK_HERALD"</Link>
+<Link name="RULES-WORK_SQUIRE">"FCW1-WORK_HERALD"</Link>
+<Link name="FCW1-WORK_HERALD">"RULES-WORK_BODYGUARD"</Link>
+<Link name="FCW1-WORK_HERALD">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FCW1-WORK_HERALD">"RULES-WORK_FREELANCE"</Link>
+<Link name="FCW1-WORK_HERALD">"RULES-WORK_RACONTEUR"</Link>
+<Link name="FCW1-WORK_HERALD">"FCW1-WORK_STEWARD"</Link>
+<Link name="RULES-WORK_DRUID">"FCW1-WORK_HERMIT"</Link>
+<Link name="RULES-WORK_HERBALIST">"FCW1-WORK_HERMIT"</Link>
+<Link name="RULES-WORK_LABOURER">"FCW1-WORK_HERMIT"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"FCW1-WORK_HERMIT"</Link>
+<Link name="FCW1-WORK_HERMIT">"RULES-WORK_COACHMAN"</Link>
+<Link name="FCW1-WORK_HERMIT">"RULES-WORK_DRUID"</Link>
+<Link name="FCW1-WORK_HERMIT">"RULES-WORK_HERBALIST"</Link>
+<Link name="FCW1-WORK_HERMIT">"RULES-WORK_PEDLAR"</Link>
+<Link name="FCW1-WORK_HERMIT">"RULES-WORK_ROADWARDEN"</Link>
+<Link name="RULES-WORK_BAWD">"FCW1-WORK_INNKEEPER"</Link>
+<Link name="FCW1-WORK_SERVANT">"FCW1-WORK_INNKEEPER"</Link>
+<Link name="FCW1-WORK_INNKEEPER">"RULES-WORK_ARTISAN"</Link>
+<Link name="FCW1-WORK_INNKEEPER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="RULES-WORK_ENTERTAINER">"FCW1-WORK_JESTER"</Link>
+<Link name="RULES-WORK_OUTLAW">"FCW1-WORK_JESTER"</Link>
+<Link name="RULES-WORK_THIEF">"FCW1-WORK_JESTER"</Link>
+<Link name="FCW1-WORK_JESTER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_JESTER">"RULES-WORK_ENTERTAINER"</Link>
+<Link name="FCW1-WORK_JESTER">"RULES-WORK_OUTLAW"</Link>
+<Link name="FCW1-WORK_JESTER">"RULES-WORK_RACONTEUR"</Link>
+<Link name="FCW1-WORK_HERALD">"FCW1-WORK_MESSENGER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"FCW1-WORK_MESSENGER"</Link>
+<Link name="FCW1-WORK_MESSENGER">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="FCW1-WORK_MESSENGER">"RULES-WORK_MERCENARY"</Link>
+<Link name="FCW1-WORK_MESSENGER">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_LABOURER">"FCW1-WORK_MINER"</Link>
+<Link name="FCW1-WORK_MINER">"RULES-WORK_BODYGUARD"</Link>
+<Link name="FCW1-WORK_MINER">"FCW1-WORK_ENGINEER"</Link>
+<Link name="FCW1-WORK_MINER">"RULES-WORK_SAPPER"</Link>
+<Link name="FCW1-WORK_MINER">"RULES-WORK_TUNNEL_FIGHTER"</Link>
+<Link name="BOTR-WORK_AGITATOR">"FCW1-WORK_PILGRIM"</Link>
+<Link name="RULES-WORK_BEGGAR">"FCW1-WORK_PILGRIM"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FCW1-WORK_PILGRIM"</Link>
+<Link name="RULES-WORK_DRUID">"FCW1-WORK_PILGRIM"</Link>
+<Link name="RULES-WORK_INITIATE">"FCW1-WORK_PILGRIM"</Link>
+<Link name="RULES-WORK_SEER">"FCW1-WORK_PILGRIM"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_BEGGAR"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FCW1-WORK_PILGRIM">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_INITIATE"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_SEER"</Link>
+<Link name="FCW1-WORK_PILGRIM">"RULES-WORK_THIEF"</Link>
+<Link name="RULES-WORK_BODYGUARD">"FCW1-WORK_SEWER_JACK"</Link>
+<Link name="RULES-WORK_MERCENARY">"FCW1-WORK_SEWER_JACK"</Link>
+<Link name="RULES-WORK_RAT_CATCHER">"FCW1-WORK_SEWER_JACK"</Link>
+<Link name="RULES-WORK_TUNNEL_FIGHTER">"FCW1-WORK_SEWER_JACK"</Link>
+<Link name="FCW1-WORK_SEWER_JACK">"RULES-WORK_BODYGUARD"</Link>
+<Link name="FCW1-WORK_SEWER_JACK">"RULES-WORK_FOOTPAD"</Link>
+<Link name="FCW1-WORK_SEWER_JACK">"RULES-WORK_RAT_CATCHER"</Link>
+<Link name="FCW1-WORK_SEWER_JACK">"RULES-WORK_THIEF"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"DSS-WORK_MOUNTAINEER"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"MOW1-WORK_FALCONER"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"MOW1-WORK_FARMER"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"RULES-WORK_DRUID"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"RULES-WORK_MILITIAMAN"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"RULES-WORK_OUTLAW"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"RULES-WORK_RUSTLER"</Link>
+<Link name="FCW1-WORK_SWINEHERD">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"FCW1-WORK_ARCHITECT"</Link>
+<Link name="FCW1-WORK_ENGINEER">"FCW1-WORK_ARCHITECT"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FCW1-WORK_ARCHITECT"</Link>
+<Link name="FCW1-WORK_ARCHITECT">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="FCW1-WORK_ARCHITECT">"RULES-WORK_SAPPER"</Link>
+<Link name="FCW1-WORK_ARCHITECT">"RULES-WORK_SCHOLAR"</Link>
+<Link name="RULES-WORK_ASSASSIN">"FCW1-WORK_ASSASSIN_S_AGENT"</Link>
+<Link name="RULES-WORK_OUTLAW_CHIEF">"FCW1-WORK_ASSASSIN_S_AGENT"</Link>
+<Link name="RULES-WORK_RACKETEER">"FCW1-WORK_ASSASSIN_S_AGENT"</Link>
+<Link name="FCW1-WORK_ASSASSIN_S_AGENT">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_ASSASSIN_S_AGENT">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="FCW1-WORK_ASSASSIN_S_AGENT">"RULES-WORK_RACKETEER"</Link>
+<Link name="FCW1-WORK_ASSASSIN_S_AGENT">"BOTR-WORK_SPY"</Link>
+<Link name="FCW1-WORK_ASSASSIN_S_AGENT">"RULES-WORK_THIEF"</Link>
+<Link name="RULES-WORK_DRUID">"FCW1-WORK_ASTRONOMER"</Link>
+<Link name="RULES-WORK_STUDENT">"FCW1-WORK_ASTRONOMER"</Link>
+<Link name="RULES-WORK_WIZARD_1">"FCW1-WORK_ASTRONOMER"</Link>
+<Link name="RULES-WORK_WIZARDS_APPRENTICE">"FCW1-WORK_ASTRONOMER"</Link>
+<Link name="FCW1-WORK_ASTRONOMER">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FCW1-WORK_ASTRONOMER">"RULES-WORK_WIZARD_1"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_BOWYER"</Link>
+<Link name="FCW1-WORK_BOWYER">"RULES-WORK_SOLDIER"</Link>
+<Link name="FCW1-WORK_SERVANT">"FCW1-WORK_BUTLER"</Link>
+<Link name="FCW1-WORK_BUTLER">"FCW1-WORK_STEWARD"</Link>
+<Link name="RULES-WORK_TRADER">"FCW1-WORK_BUYER"</Link>
+<Link name="FCW1-WORK_BUYER">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_BUYER">"RULES-WORK_RACKETEER"</Link>
+<Link name="FCW1-WORK_BUYER">"FCW1-WORK_USURER"</Link>
+<Link name="RULES-WORK_EXPLORER">"FCW1-WORK_CARTOGRAPHER"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FCW1-WORK_CARTOGRAPHER"</Link>
+<Link name="FCW1-WORK_CARTOGRAPHER">"RULES-WORK_EXPLORER"</Link>
+<Link name="FCW1-WORK_CARTOGRAPHER">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="FCW1-WORK_STEWARD">"FCW1-WORK_CHAMBERLAIN"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"FCW1-WORK_DIPLOMAT"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"RULES-WORK_LAWYER"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"RULES-WORK_NOBLE"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FCW1-WORK_CHAMBERLAIN">"BOTR-WORK_SPY"</Link>
+<Link name="FCW1-WORK_CLERK">"FCW1-WORK_CORONER"</Link>
+<Link name="RULES-WORK_INITIATE">"FCW1-WORK_CORONER"</Link>
+<Link name="RULES-WORK_PHYSICIANS_STUDENT">"FCW1-WORK_CORONER"</Link>
+<Link name="RULES-WORK_SCRIBE">"FCW1-WORK_CORONER"</Link>
+<Link name="FCW1-WORK_CORONER">"RULES-WORK_INITIATE"</Link>
+<Link name="FCW1-WORK_CORONER">"RULES-WORK_SCRIBE"</Link>
+<Link name="RULES-WORK_LAWYER">"FCW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_NOBLE">"FCW1-WORK_DIPLOMAT"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FCW1-WORK_DIPLOMAT"</Link>
+<Link name="FCW1-WORK_DIPLOMAT">"RULES-WORK_EXPLORER"</Link>
+<Link name="FCW1-WORK_DIPLOMAT">"RULES-WORK_NOBLE"</Link>
+<Link name="FCW1-WORK_DIPLOMAT">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FCW1-WORK_DIPLOMAT">"BOTR-WORK_SPY"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"FCW1-WORK_ENGINEER"</Link>
+<Link name="RULES-WORK_ARTISAN">"FCW1-WORK_ENGINEER"</Link>
+<Link name="RULES-WORK_NOBLE">"FCW1-WORK_FALCONER"</Link>
+<Link name="FCW1-WORK_FALCONER">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="FCW1-WORK_FALCONER">"RULES-WORK_SCOUT"</Link>
+<Link name="FCW1-WORK_FALCONER">"RULES-WORK_TARGETEER"</Link>
+<Link name="RULES-WORK_CLERIC_1">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_DRUID">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_INITIATE">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_SEER">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_WITCH_HUNTER">"FCW1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_FURRIER"</Link>
+<Link name="RULES-WORK_HUNTER">"FCW1-WORK_FURRIER"</Link>
+<Link name="RULES-WORK_TRAPPER">"FCW1-WORK_FURRIER"</Link>
+<Link name="RULES-WORK_WOODSMAN">"FCW1-WORK_FURRIER"</Link>
+<Link name="FCW1-WORK_FURRIER">"RULES-WORK_MERCHANT"</Link>
+<Link name="RULES-WORK_LAWYER">"FCW1-WORK_INTERPRETER"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FCW1-WORK_INTERPRETER"</Link>
+<Link name="FCW1-WORK_INTERPRETER">"FCW1-WORK_DIPLOMAT"</Link>
+<Link name="FCW1-WORK_INTERPRETER">"RULES-WORK_LAWYER"</Link>
+<Link name="FCW1-WORK_INTERPRETER">"RULES-WORK_NOBLE"</Link>
+<Link name="FCW1-WORK_INTERPRETER">"RULES-WORK_SCHOLAR"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_LOCKSMITH"</Link>
+<Link name="FCW1-WORK_LOCKSMITH">"FCW1-WORK_ENGINEER"</Link>
+<Link name="FCW1-WORK_LOCKSMITH">"RULES-WORK_THIEF"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"FCW1-WORK_MONEYER"</Link>
+<Link name="RULES-WORK_COUNTERFEITER">"FCW1-WORK_MONEYER"</Link>
+<Link name="RULES-WORK_FORGER">"FCW1-WORK_MONEYER"</Link>
+<Link name="RULES-WORK_TRADER">"FCW1-WORK_MONEYER"</Link>
+<Link name="FCW1-WORK_MONEYER">"RULES-WORK_ALCHEMISTS_APPRENTICE"</Link>
+<Link name="FCW1-WORK_MONEYER">"RULES-WORK_COUNTERFEITER"</Link>
+<Link name="FCW1-WORK_MONEYER">"RULES-WORK_FENCE"</Link>
+<Link name="FCW1-WORK_MONEYER">"RULES-WORK_FORGER"</Link>
+<Link name="FCW1-WORK_MONEYER">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_MONEYER">"FCW1-WORK_USURER"</Link>
+<Link name="RULES-WORK_ARTISAN">"FCW1-WORK_PLAYWRIGHT"</Link>
+<Link name="RULES-WORK_DEMAGOGUE">"FCW1-WORK_PLAYWRIGHT"</Link>
+<Link name="RULES-WORK_ENTERTAINER">"FCW1-WORK_PLAYWRIGHT"</Link>
+<Link name="RULES-WORK_STUDENT">"FCW1-WORK_PLAYWRIGHT"</Link>
+<Link name="FCW1-WORK_PLAYWRIGHT">"RULES-WORK_CHARLATAN"</Link>
+<Link name="FCW1-WORK_PLAYWRIGHT">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="FCW1-WORK_STEWARD">"RULES-WORK_LAWYER"</Link>
+<Link name="FCW1-WORK_STEWARD">"RULES-WORK_MERCHANT"</Link>
+<Link name="FCW1-WORK_STEWARD">"RULES-WORK_SCHOLAR"</Link>
+<Link name="FCW1-WORK_STEWARD">"BOTR-WORK_SPY"</Link>
+<Link name="RULES-WORK_EXPLORER">"FCW1-WORK_TERATOLOGIST"</Link>
+<Link name="RULES-WORK_SCHOLAR">"FCW1-WORK_TERATOLOGIST"</Link>
+<Link name="FCW1-WORK_TERATOLOGIST">"RULES-WORK_EXPLORER"</Link>
+<Link name="RULES-WORK_COUNTERFEITER">"FCW1-WORK_USURER"</Link>
+<Link name="RULES-WORK_THIEF">"FCW1-WORK_USURER"</Link>
+<Link name="RULES-WORK_FENCE">"FCW1-WORK_USURER"</Link>
+<Link name="RULES-WORK_RACKETEER">"FCW1-WORK_USURER"</Link>
+<Link name="FCW1-WORK_USURER">"RULES-WORK_FENCE"</Link>
+<Link name="FCW1-WORK_USURER">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="FCW1-WORK_USURER">"RULES-WORK_RACKETEER"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

@@ -1,0 +1,443 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"LAUR"</CODE_BOOK>
+<BOOK>"BOOK FAN LAURELORN CAREERS"</BOOK>
+<BOOKNAME>"FAN LAURELORN CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made Wood Elf careers and divine spells for Warhammer Fantasy Roleplay 1st Edition, The Elves of the Laurelorn. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="LAUR-COMP_PLANT_CARE">
+<Description language="ENGLISH">"Plant Care"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="LAUR-COMP_SECRET_SIGNS__WAYWATCHER">
+<Description language="ENGLISH">"Waywatcher"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="LAUR-WORK_FOREST_GUARDIAN">
+<Description language="ENGLISH">"Forest Guardian"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dowsing; Herb Lore; Identify Plants; Orientation; Plant Care"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DOWSING">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="LAUR-COMP_PLANT_CARE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dowsing Rods, Sickle, Sling Bag"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dowsing Rods">"1"</Item>
+<Item name="Sickle">"1"</Item>
+<Item name="Sling Bag">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_GLADE_GUARD">
+<Description language="ENGLISH">"Glade Guard"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm; Dodge Blow; Strike Mighty Blow; Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sleeved Mail Shirt, Sword or Axe, 50% chance of a Shield, 50% chance of a Spear"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="50% chance of a Shield">"1"</Item>
+<Item name="50% chance of a Spear">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_GLADE_RIDER">
+<Description language="ENGLISH">"Glade Rider"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care; Charm Animal; Follow Trail; Orientation; Ride - Horse; Trick Riding; 50% chance of Specialist Weapon - Lance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven steed, trappings and harness, Leather Jack, Sword or Axe, Shield, Spear"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven steed, trappings and harness">"1"</Item>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Spear">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_TELLER">
+<Description language="ENGLISH">"Teller"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Charm; Etiquette; History; Law; Public Speaking; Story Telling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven steed, trappings and harness, Leather Jack, Sword or Axe, Shield, Spear"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven steed, trappings and harness">"1"</Item>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Spear">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_WOOD_ELF_SCOUT">
+<Description language="ENGLISH">"Wood Elf Scout"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Follow Trail; Orientation; Scale Sheer Surface; Secret Signs - Waywatcher; Silent Move Rural; Spot Trap"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="LAUR-COMP_SECRET_SIGNS__WAYWATCHER">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven bow and arrows, Leather Jerkin"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven bow and arrows">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_FAR_RIDER">
+<Description language="ENGLISH">"Far Rider"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Disarm; Dodge Blow; Secret Signs - Waywatcher; Shadowing; Silent Move Rural; Secret Language - Ranger; Speak Additional Language; Specialist Weapon - Lance; Specialist Weapon - Two Handed"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="LAUR-COMP_SECRET_SIGNS__WAYWATCHER">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__RANGER">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven steed, trappings and harness, Elven bow and arrows, Sleeved Mail Shirt, Sword or Axe, Shield, Spear"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven steed, trappings and harness">"1"</Item>
+<Item name="Elven bow and arrows">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Spear">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_WARHAWK_RIDER">
+<Description language="ENGLISH">"Warhawk Rider"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care; Animal Training; Charm Animal; Game Hunting; Orientation; Ride - Warhawk; Specialist Weapon - Lance"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven bow and arrows, Shield, Sleeved Mail Shirt, Spear, Sword or Axe, Warhawk, trappings and harness"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven bow and arrows">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="Spear">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="Warhawk, trappings and harness">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="LAUR-WORK_WAYWATCHER">
+<Description language="ENGLISH">"Waywatcher"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment Rural; Follow Trail; Herb Lore; Marksmanship; Orientation; Prepare Poisons; Ride - Horse; Secret Signs - Waywatcher; Set Traps; Silent Move Rural; Specialist Weapon - Net; Spot Traps"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="LAUR-COMP_SECRET_SIGNS__WAYWATCHER">"100"</Skill>
+<Skill name="RULES-COMP_SET_TRAP">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__NET">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Elven bow and arrows, Leather Jack, Rope - 20 yards, Sword or Axe, Camouflaged cloak and clothes"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Elven bow and arrows">"1"</Item>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Rope - 20 yards">"1"</Item>
+<Item name="Sword or Axe">"1"</Item>
+<Item name="Camouflaged cloak and clothes">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_HERBALIST">"LAUR-WORK_FOREST_GUARDIAN"</Link>
+<Link name="RULES-WORK_PHYSICIANS_STUDENT">"LAUR-WORK_FOREST_GUARDIAN"</Link>
+<Link name="LAUR-WORK_FOREST_GUARDIAN">"RULES-WORK_INITIATE"</Link>
+<Link name="LAUR-WORK_FOREST_GUARDIAN">"RULES-WORK_PHYSICIAN"</Link>
+<Link name="LAUR-WORK_FOREST_GUARDIAN">"RULES-WORK_SEER"</Link>
+<Link name="LAUR-WORK_FOREST_GUARDIAN">"LAUR-WORK_TELLER"</Link>
+<Link name="RULES-WORK_MERCENARY">"LAUR-WORK_GLADE_GUARD"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"LAUR-WORK_GLADE_GUARD"</Link>
+<Link name="RULES-WORK_WATCHMAN">"LAUR-WORK_GLADE_GUARD"</Link>
+<Link name="RULES-WORK_WOODSMAN">"LAUR-WORK_GLADE_GUARD"</Link>
+<Link name="LAUR-WORK_GLADE_GUARD">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="LAUR-WORK_GLADE_GUARD">"RULES-WORK_TEMPLAR"</Link>
+<Link name="DSS-WORK_FARMER">"LAUR-WORK_GLADE_RIDER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"LAUR-WORK_GLADE_RIDER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"LAUR-WORK_GLADE_RIDER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"LAUR-WORK_GLADE_RIDER"</Link>
+<Link name="LAUR-WORK_GLADE_RIDER">"LAUR-WORK_FAR_RIDER"</Link>
+<Link name="LAUR-WORK_GLADE_RIDER">"LAUR-WORK_WOOD_ELF_SCOUT"</Link>
+<Link name="RULES-WORK_AGITATOR">"LAUR-WORK_TELLER"</Link>
+<Link name="RULES-WORK_MINSTREL">"LAUR-WORK_TELLER"</Link>
+<Link name="RULES-WORK_RACONTEUR">"LAUR-WORK_TELLER"</Link>
+<Link name="RULES-WORK_TRADER">"LAUR-WORK_TELLER"</Link>
+<Link name="LAUR-WORK_TELLER">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="LAUR-WORK_TELLER">"RULES-WORK_INITIATE"</Link>
+<Link name="LAUR-WORK_TELLER">"RULES-WORK_MERCHANT"</Link>
+<Link name="LAUR-WORK_TELLER">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="RULES-WORK_BOUNTY_HUNTER">"LAUR-WORK_WOOD_ELF_SCOUT"</Link>
+<Link name="RULES-WORK_HUNTER">"LAUR-WORK_WOOD_ELF_SCOUT"</Link>
+<Link name="RULES-WORK_TRAPPER">"LAUR-WORK_WOOD_ELF_SCOUT"</Link>
+<Link name="LAUR-WORK_WOOD_ELF_SCOUT">"RULES-WORK_MERCENARY"</Link>
+<Link name="LAUR-WORK_WOOD_ELF_SCOUT">"RULES-WORK_TEMPLAR"</Link>
+<Link name="LAUR-WORK_WOOD_ELF_SCOUT">"APOCN-WORK_WARDANCER"</Link>
+<Link name="LAUR-WORK_WOOD_ELF_SCOUT">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="LAUR-WORK_WOOD_ELF_SCOUT">"LAUR-WORK_FAR_RIDER"</Link>
+<Link name="LAUR-WORK_FAR_RIDER">"RULES-WORK_SPY"</Link>
+<Link name="LAUR-WORK_FAR_RIDER">"APOCN-WORK_WARDANCER"</Link>
+<Link name="LAUR-WORK_FAR_RIDER">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"LAUR-WORK_WARHAWK_RIDER"</Link>
+<Link name="RULES-WORK_HUNTER">"LAUR-WORK_WARHAWK_RIDER"</Link>
+<Link name="RULES-WORK_TRAPPER">"LAUR-WORK_WARHAWK_RIDER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_BEAR">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_BOAR">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_HAWK">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_HORSE">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_HOUND">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="WCOMP-WORK_BEASTFRIEND_WILD_CAT">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="RULES-WORK_MERCENARY">"LAUR-WORK_WAYWATCHER"</Link>
+<Link name="LAUR-WORK_WAYWATCHER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="LAUR-WORK_WAYWATCHER">"RULES-WORK_SPY"</Link>
+<Link name="LAUR-WORK_WAYWATCHER">"RULES-WORK_TEMPLAR"</Link>
+<Link name="LAUR-WORK_WAYWATCHER">"APOCN-WORK_WARDANCER"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_FOREST_GUARDIAN">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_GLADE_GUARD">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_GLADE_RIDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_TELLER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_WOOD_ELF_SCOUT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_FAR_RIDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_WARHAWK_RIDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-RACE_ELF"</Specie>
+<Career name="LAUR-WORK_WAYWATCHER">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SPELL_V1>
+<SpellV1 id="LAUR-SPELL_RAISE_FOG">
+<Description language="ENGLISH">"Raise Fog"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A clump of moss mixed with a pinch of algae"</Ingredients>
+<AreaOfEffect>"20 yards radius"</AreaOfEffect>
+</SpellV1>
+<SpellV1 id="LAUR-SPELL_SPEAK_WITH_DRYAD">
+<Description language="ENGLISH">"Speak with Dryad"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A twig from a tree inhabited by a dryad"</Ingredients>
+</SpellV1>
+<SpellV1 id="LAUR-SPELL_SPEAK_WITH_TREEMAN">
+<Description language="ENGLISH">"Speak with Treeman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Leaf from a treeman"</Ingredients>
+</SpellV1>
+<SpellV1 id="LAUR-SPELL_DEDICATE_DIVINE_SYMBOL">
+<Description language="ENGLISH">"Dedicate Divine Symbol"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"Symbol of the appropriate deity"</Ingredients>
+</SpellV1>
+<SpellV1 id="LAUR-SPELL_CALL_DIVINE_CREATURE">
+<Description language="ENGLISH">"Call Divine Creature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"4 hours"</Duration>
+<Ingredients>"A silver horn"</Ingredients>
+</SpellV1>
+<SpellV1 id="LAUR-SPELL_CALL_DRYAD">
+<Description language="ENGLISH">"Call Dryad"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"14"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"4 hours"</Duration>
+<Ingredients>"Leaf from a lornalim tree"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

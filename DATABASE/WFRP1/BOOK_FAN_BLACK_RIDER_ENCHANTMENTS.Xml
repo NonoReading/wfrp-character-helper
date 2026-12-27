@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"BRE1"</CODE_BOOK>
+<BOOK>"BOOK FAN BLACK RIDER ENCHANTMENTS"</BOOK>
+<BOOKNAME>"FAN BLACK RIDER ENCHANTMENTS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="BRE1-SPELL_WITHER">
+<Description language="ENGLISH">"Wither"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Black Rider"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"line of sight"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"lock of hair from victim + small dead animal"</Ingredients>
+</SpellV1>
+<SpellV1 id="BRE1-SPELL_BREATH_OF_YVGANY">
+<Description language="ENGLISH">"Breath of Yvgany"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Black Rider"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"instant + D6 rounds"</Duration>
+<Ingredients>"fistful of dead flies"</Ingredients>
+</SpellV1>
+<SpellV1 id="BRE1-SPELL_ENFEEBLE">
+<Description language="ENGLISH">"Enfeeble"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Black Rider"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"line of sight"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"lock of the victim's hair + piece of rotten meat/fish + rancid kvas"</Ingredients>
+</SpellV1>
+<SpellV1 id="BRE1-SPELL_SAP_STRENGTH">
+<Description language="ENGLISH">"Sap Strength"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Black Rider"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"touch"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"none"</Ingredients>
+</SpellV1>
+<SpellV1 id="BRE1-SPELL_CRUSH_SPIRIT">
+<Description language="ENGLISH">"Crush Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Black Rider"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"?"</MagicPoints>
+<Range>"line of sight"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a straw doll + the caster's blood + a flame"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

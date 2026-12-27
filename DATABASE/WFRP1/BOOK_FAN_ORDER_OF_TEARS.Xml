@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"OTR1"</CODE_BOOK>
+<BOOK>"BOOK FAN ORDER OF TEARS"</BOOK>
+<BOOKNAME>"FAN ORDER OF TEARS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="OTR1-SPELL_DEFROST">
+<Description language="ENGLISH">"Defrost"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yard radius around the caster."</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a preserved type of plant to be defrosted."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_ZONE_OF_SHADOWS">
+<Description language="ENGLISH">"Zone of Shadows"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"3 yards"</Range>
+<Duration>"concentration"</Duration>
+<Ingredients>"A box lined with mirrors in wich a ray of moonlight has been captured."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_HANDS_OF_THE_MIND">
+<Description language="ENGLISH">"Hands of the Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 Mp per round"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"as long as mp are spent."</Duration>
+<Ingredients>"a pair of cut crystal hands (20gc)"</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_WIND_WHISPER">
+<Description language="ENGLISH">"Wind Whisper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"1mp per syllable."</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a small sealed vial of wind from a lightning storm."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_WIND_WHISPER_ILL2">
+<Description language="ENGLISH">"Wind Whisper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Illusion"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"1mp per syllable."</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a small sealed vial of wind from a lightning storm."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_BECOME_MUTE">
+<Description language="ENGLISH">"Become Mute"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a small sealed vial of helium."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_BECOME_MUTE_DRU1">
+<Description language="ENGLISH">"Become Mute"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Druidic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a small sealed vial of helium."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_SUMMON_ELEMENTAL_MOUNT">
+<Description language="ENGLISH">"Summon Elemental Mount"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"3 yards"</Range>
+<Duration>"untill sunrise/sunset"</Duration>
+<Ingredients>"a miniture model of the mount, made out of stone."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_PURGE_INFECTION">
+<Description language="ENGLISH">"Purge Infection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"touch"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a red hot lancet plated in silver."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_ARMAGEDDON_STORM">
+<Description language="ENGLISH">"Armageddon Storm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"9 per round."</MagicPoints>
+<Range>"a sphere up to 48 yards away"</Range>
+<Duration>"as long as mp are spent."</Duration>
+<Ingredients>"a globe of hot smoke."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_ARMAGEDDON_STORM_ELE3">
+<Description language="ENGLISH">"Armageddon Storm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"9 per round."</MagicPoints>
+<Range>"a sphere up to 48 yards away"</Range>
+<Duration>"as long as mp are spent."</Duration>
+<Ingredients>"a globe of hot smoke."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_MAGICAL_CHAINS">
+<Description language="ENGLISH">"Magical Chains"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"20 mp"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"permenant"</Duration>
+<Ingredients>"a length of mythril chain."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_MAGICAL_CHAINS_BAT4">
+<Description language="ENGLISH">"Magical Chains"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20 mp"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"permenant"</Duration>
+<Ingredients>"a length of mythril chain."</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_BLADE_STRIKE">
+<Description language="ENGLISH">"Blade Strike"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a smll mythril knife"</Ingredients>
+</SpellV1>
+<SpellV1 id="OTR1-SPELL_BLADE_STORM">
+<Description language="ENGLISH">"Blade Storm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instant"</Duration>
+<Ingredients>"a smll mythril knife"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

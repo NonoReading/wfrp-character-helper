@@ -1,0 +1,1496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"FWC4"</CODE_BOOK>
+<BOOK>"BOOK FAN WFRP4 CAREERS"</BOOK>
+<BOOKNAME>"FAN-MADE CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"These are fan made careers and in no way endorsed by Games Workshop or Cubicle 7. Warhammer Fantasy Roleplay 4th Edition and all associated names are (R) or TM, and/or (c) Games Workshop Limited."</DISCLAIMER>
+  <DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="FWC4-BOOK FAN WFRP4 CAREERS">"Fan-made Careers"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="FWC4-BOOK FAN WFRP4 CAREERS">"Fan-made Careers"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SKILL>
+<Skill id="FWC4-COMP_ATTUNEMENT__*">
+<Attribut>"RULES-ATTR_WP"</Attribut>
+<Description language="ENGLISH">"Attunement (Any)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>2</Page>
+</Skill>
+</DATA_SKILL>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="FWC4-COMP_ATTUNEMENT__AIR">
+<Description language="ENGLISH">"Attunement (Air)"</Description>
+<Generique>"FWC4-COMP_ATTUNEMENT__*"</Generique>
+<Page>2</Page>
+</Skill>
+<Skill id="FWC4-COMP_ATTUNEMENT__EARTH">
+<Description language="ENGLISH">"Attunement (Earth)"</Description>
+<Generique>"FWC4-COMP_ATTUNEMENT__*"</Generique>
+<Page>2</Page>
+</Skill>
+<Skill id="FWC4-COMP_ATTUNEMENT__FIRE">
+<Description language="ENGLISH">"Attunement (Fire)"</Description>
+<Generique>"FWC4-COMP_ATTUNEMENT__*"</Generique>
+<Page>2</Page>
+</Skill>
+<Skill id="FWC4-COMP_ATTUNEMENT__WATER">
+<Description language="ENGLISH">"Attunement (Water)"</Description>
+<Generique>"FWC4-COMP_ATTUNEMENT__*"</Generique>
+<Page>2</Page>
+</Skill>
+<Skill id="FWC4-COMP_ATTUNEMENT__MERGED">
+<Description language="ENGLISH">"Attunement (Merged)"</Description>
+<Generique>"FWC4-COMP_ATTUNEMENT__*"</Generique>
+<Page>2</Page>
+</Skill>
+<Skill id="RULES-COMP_ENTERTAIN__SHOWMANSHIP">
+<Description language="ENGLISH">"Entertain (Showmanship)"</Description>
+<Generique>"RULES-COMP_ENTERTAIN__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LANGUAGE__ELEMENTUM">
+<Description language="ENGLISH">"Language (Elementum)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LANGUAGE__RANGER_TONGUE">
+<Description language="ENGLISH">"Language (Ranger Tongue)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LANGUAGE__RUNECRAFT">
+<Description language="ENGLISH">"Language (Runecraft)"</Description>
+<Generique>"RULES-COMP_LANGUAGE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__ELEMENTS">
+<Description language="ENGLISH">"Lore (Elements)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_LORE__FORESTS">
+<Description language="ENGLISH">"Lore (Forests)"</Description>
+<Generique>"RULES-COMP_LORE__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_SECRET_SIGNS__ELEMENTALIST">
+<Description language="ENGLISH">"Secret Signs (Elementalist)"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+<Page>1</Page>
+</Skill>
+<Skill id="RULES-COMP_TRADE__TATTOO">
+<Description language="ENGLISH">"Trade (Tattoo)"</Description>
+<Generique>"RULES-COMP_TRADE__*"</Generique>
+<Page>1</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_TALENT>
+<Talent id="FWC4-T_DEFENDER_OF_THE_FOREST">
+<Description language="ENGLISH">"Defender of the Forest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"(BATTR_WP)"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>1</Page>
+</Talent>
+<Talent id="FWC4-T_RUNECRAFT">
+<Description language="ENGLISH">"Runecraft"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_MASTER_RUNECRAFT">
+<Description language="ENGLISH">"Master Runecraft"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_CONTROLLED_STRIKES">
+<Description language="ENGLISH">"Controlled Strikes"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_WAR_ELEMENTALIST">
+<Description language="ENGLISH">"War Elementalist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>""</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>1</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_GLANCE">
+<Description language="ENGLISH">"Elemental Glance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"(BATTR_I)"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_SENSE">
+<Description language="ENGLISH">"Elemental Sense"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"(BATTR_I)"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_ENTROPY_RELAPSE">
+<Description language="ENGLISH">"Entropy Relapse"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_PRIMAL_FOCUS">
+<Description language="ENGLISH">"Primal Focus"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"(BATTR_I)"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>3</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_MAGIC__*">
+<Magic>"1"</Magic>
+<SpellMode>"NONE"</SpellMode>
+<SpellTypes>"Domain Magic,Ritual"</SpellTypes>
+<XpMultiplier>"100"</XpMultiplier>
+<XpFloor>"1"</XpFloor>
+<XpDivisor>"(BATTR_Int)"</XpDivisor>
+<Description language="ENGLISH">"Elemental Magic (Any)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_TRIFLING_MAGIC">
+<Magic>"3"</Magic>
+<SpellMode>"NONE"</SpellMode>
+<SpellTypes>"Minor Magic"</SpellTypes>
+<XpMultiplier>"50"</XpMultiplier>
+<XpFloor>"0"</XpFloor>
+<XpDivisor>"(BATTR_WP)"</XpDivisor>
+<XpFree>"(BATTR_WP)"</XpFree>
+<Description language="ENGLISH">"Trifling Magic"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>3</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_MERGE">
+<Magic>"3"</Magic>
+<SpellMode>"NONE"</SpellMode>
+<SpellTypes>"Domain Magic,Ritual"</SpellTypes>
+<XpMultiplier>"500"</XpMultiplier>
+<XpFloor>"0"</XpFloor>
+<XpDivisor>"1"</XpDivisor>
+<XpOffset>"2"</XpOffset>
+<Description language="ENGLISH">"Elemental Merge"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Max>"1"</Max>
+<PDF>""</PDF>
+<Test language="ENGLISH">""</Test>
+<Page>2</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="FWC4-T_ELEMENTAL_MAGIC__AIR">
+<Description language="ENGLISH">"Elemental Magic (Air)"</Description>
+<Generique>"FWC4-T_ELEMENTAL_MAGIC__*"</Generique>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_MAGIC__EARTH">
+<Description language="ENGLISH">"Elemental Magic (Earth)"</Description>
+<Generique>"FWC4-T_ELEMENTAL_MAGIC__*"</Generique>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_MAGIC__FIRE">
+<Description language="ENGLISH">"Elemental Magic (Fire)"</Description>
+<Generique>"FWC4-T_ELEMENTAL_MAGIC__*"</Generique>
+<Page>2</Page>
+</Talent>
+<Talent id="FWC4-T_ELEMENTAL_MAGIC__WATER">
+<Description language="ENGLISH">"Elemental Magic (Water)"</Description>
+<Generique>"FWC4-T_ELEMENTAL_MAGIC__*"</Generique>
+<Page>2</Page>
+</Talent>
+<Talent id="RULES-T_STRIDER__RURAL">
+<Description language="ENGLISH">"Strider (Rural)"</Description>
+<Generique>"RULES-T_STRIDER__*"</Generique>
+<Page>1</Page>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_CAREER>
+<Career id="FWC4-WORK_EXECUTIONER">
+<Description language="ENGLISH">"Executioner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_BURG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Headsman"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Executioner"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Executioner"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Justice"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"1"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"2"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"4"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"0"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"3"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MELEE__TWO_HANDED">"1"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+  <Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_BRIBERY">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"2"</Skill>
+  <Skill name="RULES-COMP_TRADE__CARPENTER">"2"</Skill>
+  <Skill name="RULES-COMP_ENTERTAIN__SHOWMANSHIP">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__TORTURE">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__GRUMBARTH">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"3"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__LAW">"3"</Skill>
+  <Skill name="RULES-COMP_CHARM">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__NOBLE">"4"</Skill>
+  <Skill name="RULES-COMP_TRACK">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_CAREFUL_STRIKE">"1"</Talent>
+  <Talent name="RULES-T_MENACING">"1"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"1"</Talent>
+  <Talent name="RULES-T_VERY_STRONG">"1"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"2"</Talent>
+  <Talent name="RULES-T_NOSE_FOR_TROUBLE">"2"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"2"</Talent>
+  <Talent name="RULES-T_COOLHEADED">"2"</Talent>
+  <Talent name="RULES-T_DEALMAKER">"3"</Talent>
+  <Talent name="RULES-T_HARDY">"3"</Talent>
+  <Talent name="RULES-T_FURIOUS_ASSAULT">"3"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"3"</Talent>
+  <Talent name="RULES-T_FRIGHTENING">"4"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__NOBLE">"4"</Talent>
+  <Talent name="RULES-T_PUBLIC_SPEAKER">"4"</Talent>
+  <Talent name="RULES-T_REACTION_STRIKE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMB_GREAT_AXE">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_JERKIN">"1"</Item>
+<Item name="Hood">"1"</Item>
+<Item name="2 Mandrake Root">"1"</Item>
+<Item name="Instruments of Torture">"2"</Item>
+<Item name="RULES-TRAP_MANACLES">"2"</Item>
+<Item name="RULES-TRAP_MOP">"2"</Item>
+<Item name="RULES-TRAP_BUCKET">"2"</Item>
+<Item name="Trade Tools (Carpenter)">"2"</Item>
+<Item name="RULES-COMB_GREAT_AXE (Q)">"3"</Item>
+<Item name="Magistrate's Writ">"3"</Item>
+<Item name="Riding Horse with Saddle and Tack">"3"</Item>
+<Item name="Assistant (Student Lawyer)">"3"</Item>
+<Item name="Noble's Writ">"4"</Item>
+<Item name="Quality Greatsword">"4"</Item>
+<Item name="Assistant (Investigator)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FWC4-WORK_WOOD_ELF_CLAN_WARRIOR">
+<Description language="ENGLISH">"Wood Elf Clan Warrior"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARR"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Glade Guard"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Deepwood Scout"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Waywatcher"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Waystalker"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"1"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2"</Attribut>
+<Attribut name="RULES-ATTR_Int">"3"</Attribut>
+<Attribut name="RULES-ATTR_WP">"4"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_HEAL">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_RANGED__BOW">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL">"1"</Skill>
+  <Skill name="RULES-COMP_TRACK">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__FORESTS">"2"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"2"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__RANGER">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__RANGER_TONGUE">"2"</Skill>
+  <Skill name="RULES-COMP_CHARM_ANIMAL">"3"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"3"</Skill>
+  <Skill name="RULES-COMP_COOL">"3"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"3"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"4"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ACCURATE_SHOT">"1"</Talent>
+  <Talent name="RULES-T_MARKSMAN">"1"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"1"</Talent>
+  <Talent name="RULES-T_STRIDER__BOID">"1"</Talent>
+  <Talent name="RULES-T_FAST_SHOT">"2"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"2"</Talent>
+  <Talent name="RULES-T_LIP_READING">"2"</Talent>
+  <Talent name="FWC4-T_DEFENDER_OF_THE_FOREST">"2"</Talent>
+  <Talent name="RULES-T_DEADEYE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_SHARPSHOOTER">"3"</Talent>
+  <Talent name="RULES-T_SNIPER">"3"</Talent>
+  <Talent name="RULES-T_SHADOW">"3"</Talent>
+  <Talent name="RULES-T_SURE_SHOT">"4"</Talent>
+  <Talent name="RULES-T_STEP_ASIDE">"4"</Talent>
+  <Talent name="RULES-T_FEARLESS__HOMBET">"4"</Talent>
+  <Talent name="RULES-T_HATRED__HBETE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Sturdy Boots">"1"</Item>
+<Item name="UPINA-COMB_CLOAK">"1"</Item>
+<Item name="RULES-PROJ_LONGBOW">"1"</Item>
+<Item name="RULES-MUNI_ARROW" quantite="2">"1"</Item>
+<Item name="RULES-COMP_MELEE__BASIC">"2"</Item>
+<Item name="RULES-ARMO_LEATHER_JERKIN+RULES-ARMO_LEATHER_LEGGINGS">"2"</Item>
+<Item name="UPINA-COMB_CLOAK">"2"</Item>
+<Item name="RULES-PROJ_ELF_BOW">"2"</Item>
+<Item name="RULES-MUNI_ARROW" quantite="2">"2"</Item>
+<Item name="RULES-COMP_MELEE__BASIC" quantite="2">"3"</Item>
+<Item name="RULES-PROJ_ELF_BOW">"3"</Item>
+<Item name="RULES-MUNI_ELF_ARROW">"3"</Item>
+<Item name="UPINA-COMB_CLOAK">"3"</Item>
+<Item name="Prey">"4"</Item>
+<Item name="A Band of Waywatchers">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FWC4-WORK_VAMPIRE_HUNTER">
+<Description language="ENGLISH">"Vampire Hunter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Ghoul-killer"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Vampire Hunter"</Description>
+<Salary>"TIERS_BRASS 4"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Vampire Hunter"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Killer of the Dead"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"4"</Attribut>
+<Attribut name="RULES-ATTR_I">"0"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"3"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"0"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COOL">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__*">"1"</Skill>
+  <Skill name="RULES-COMP_ATHLETICS">"2"</Skill>
+  <Skill name="RULES-COMP_CLIMB">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"2"</Skill>
+  <Skill name="RULES-COMP_LORE__VAMPIRES">"2"</Skill>
+  <Skill name="RULES-COMP_RANGED__CROSSBOW">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__CLASSICAL">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__HISTORY">"3"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__TORTURE">"4"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_COOLHEADED">"1"</Talent>
+  <Talent name="RULES-T_NIGHT_VISION">"1"</Talent>
+  <Talent name="RULES-T_SHADOW">"1"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"1"</Talent>
+  <Talent name="RULES-T_CAREFUL_STRIKE">"2"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"2"</Talent>
+  <Talent name="RULES-T_STOUT_HEARTED">"2"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"2"</Talent>
+  <Talent name="RULES-T_ACCURATE_SHOT">"3"</Talent>
+  <Talent name="RULES-T_FEARLESS__MVIV">"3"</Talent>
+  <Talent name="RULES-T_FURIOUS_ASSAULT">"3"</Talent>
+  <Talent name="RULES-T_RELENTLESS">"3"</Talent>
+  <Talent name="RULES-T_BERSERK_CHARGE">"4"</Talent>
+  <Talent name="RULES-T_IMPLACABLE">"4"</Talent>
+  <Talent name="RULES-T_TENACIOUS">"4"</Talent>
+  <Talent name="RULES-T_TUNNEL_RAT">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMP_MELEE__BASIC">"1"</Item>
+<Item name="RULES-ARMO_LEATHER_JACK">"1"</Item>
+<Item name="Wooden Stake">"1"</Item>
+<Item name="RULES-PROJ_CROSSBOW/RULES-PROJ_CROSSBOW_PISTOL">"2"</Item>
+<Item name="12 Silver Bolts">"2"</Item>
+<Item name="RULES-ARMO_MAIL_SHIRT">"2"</Item>
+<Item name="Blessed Water">"3"</Item>
+<Item name="Silvered Blade">"3"</Item>
+<Item name="Death-haunted Nightmares">"4"</Item>
+<Item name="Trophy from a Slain Vampire">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FWC4-WORK_RUNEPRIEST">
+<Description language="ENGLISH">"Runepriest"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACAD"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Apprentice"</Description>
+<Salary>"TIERS_BRASS 5"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Journeyman"</Description>
+<Salary>"TIERS_SILVER 3"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Runelord"</Description>
+<Salary>"TIERS_GOLD 4"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"2"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"3"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"0"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"0"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"1"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="DWARF-COMP_LORE__RUNES">"1"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__METALLURGY">"1"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"1"</Skill>
+  <Skill name="RULES-COMP_ART__ENGRAVING">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__RUNECRAFT">"1"</Skill>
+  <Skill name="RULES-COMP_TRADE__BLACKSMITH">"1"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__GUILDER">"2"</Skill>
+  <Skill name="RULES-COMP_RESEARCH">"2"</Skill>
+  <Skill name="RULES-COMP_MELEE__BASIC">"2"</Skill>
+  <Skill name="RULES-COMP_HAGGLE">"2"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"3"</Skill>
+  <Skill name="RULES-COMP_LEADERSHIP">"3"</Skill>
+  <Skill name="RULES-COMP_COOL">"3"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__GUILDER">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__HERALDRY">"4"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="FWC4-T_RUNECRAFT">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="RULES-T_ARTISTIC">"1"</Talent>
+  <Talent name="RULES-T_CRAFTSMAN__FORGE">"1"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__TOUCH">"2"</Talent>
+  <Talent name="RULES-T_ETIQUETTE__GUILD">"2"</Talent>
+  <Talent name="RULES-T_STRIKE_MIGHTY_BLOW">"2"</Talent>
+  <Talent name="RULES-T_NIMBLE_FINGERED">"2"</Talent>
+  <Talent name="FWC4-T_MASTER_RUNECRAFT">"3"</Talent>
+  <Talent name="RULES-T_MASTER_TRADESMAN__FORGE">"3"</Talent>
+  <Talent name="FWC4-T_CONTROLLED_STRIKES">"3"</Talent>
+  <Talent name="RULES-T_STRIKE_TO_STUN">"3"</Talent>
+  <Talent name="RULES-T_STRIKE_TO_INJURE">"4"</Talent>
+  <Talent name="RULES-T_MAGNUM_OPUS">"4"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"4"</Talent>
+  <Talent name="RULES-T_SCHEMER">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FWC4-WORK_SPELLSINGER">
+<Description language="ENGLISH">"Spellsinger (FWC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Handmaiden / Steward"</Description>
+<Salary>"TIERS_BRASS 3"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Spellsinger"</Description>
+<Salary>"TIERS_SILVER 1"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Spellweaver"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Highweaver"</Description>
+<Salary>"TIERS_GOLD 1"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"0"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"2"</Attribut>
+<Attribut name="RULES-ATTR_I">"1"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"3"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHANNELLING__*">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__MAGICK">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__MAGIC">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__HERBS">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+  <Skill name="RULES-COMP_STEALTH__RURAL/RULES-COMP_MELEE__POLEARM">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM/RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_DODGE">"2"</Skill>
+  <Skill name="RULES-COMP_HEAL">"2"</Skill>
+  <Skill name="RULES-COMP_NAVIGATION">"2"</Skill>
+  <Skill name="RULES-COMP_TRADE__HERBALIST/RULES-COMP_TRADE__TATTOO">"2"</Skill>
+  <Skill name="RULES-COMP_TRACK">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_CARE">"3"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_TRAINING__*">"3"</Skill>
+  <Skill name="RULES-COMP_COOL">"3"</Skill>
+  <Skill name="RULES-COMP_RIDE__HORSE">"3"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"4"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_AETHYRIC_ATTUNEMENT">"1"</Talent>
+  <Talent name="RULES-T_PETTY_MAGIC">"1"</Talent>
+  <Talent name="RULES-T_ROVER">"1"</Talent>
+  <Talent name="RULES-T_SECOND_SIGHT">"1"</Talent>
+  <Talent name="RULES-T_ARCANE_MAGIC__*">"2"</Talent>
+  <Talent name="RULES-T_STRIDER__RURAL">"2"</Talent>
+  <Talent name="RULES-T_DETECT_ARTEFACT">"2"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"2"</Talent>
+  <Talent name="RULES-T_ACUTE_SENSE__*">"3"</Talent>
+  <Talent name="RULES-T_INSTINCTIVE_DICTION">"3"</Talent>
+  <Talent name="RULES-T_MAGICAL_SENSE">"3"</Talent>
+  <Talent name="RULES-T_ORIENTATION">"3"</Talent>
+  <Talent name="RULES-T_HARDY">"4"</Talent>
+  <Talent name="RULES-T_FRIGHTENING">"4"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"4"</Talent>
+  <Talent name="RULES-T_SAVANT__MAGIE">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-TRAP_SLING_BAG+Various Herbs">"1"</Item>
+<Item name="Runic Beads on a Long String (Grimoire)">"1"</Item>
+<Item name="RULES-COMB_QUARTERSTAFF">"1"</Item>
+<Item name="Trade Tools (Herbalist or Tattoo)">"2"</Item>
+<Item name="RULES-COMB_SICKLE">"2"</Item>
+  <Item name="Handmaiden / Steward">"3"</Item>
+<Item name="Light Horse">"3"</Item>
+<Item name="Handmaiden / Steward">"4"</Item>
+<Item name="Sacred Forest Glade (Magic)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+<Career id="FWC4-WORK_ELEMENTALIST">
+<Description language="ENGLISH">"Elementalist (FWC4)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANG"</Class>
+<SUBCHAPTER_LEVEL>
+<Level id="1">
+<Description language="ENGLISH">"Elementalist Apprentice"</Description>
+<Salary>"TIERS_BRASS 2"</Salary>
+</Level>
+<Level id="2">
+<Description language="ENGLISH">"Elementalist"</Description>
+<Salary>"TIERS_SILVER 2"</Salary>
+</Level>
+<Level id="3">
+<Description language="ENGLISH">"Master Elementalist"</Description>
+<Salary>"TIERS_SILVER 5"</Salary>
+</Level>
+<Level id="4">
+<Description language="ENGLISH">"Lord of the Elements"</Description>
+<Salary>"TIERS_GOLD 2"</Salary>
+</Level>
+</SUBCHAPTER_LEVEL>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_WS">"1"</Attribut>
+<Attribut name="RULES-ATTR_BS">"0"</Attribut>
+<Attribut name="RULES-ATTR_S">"0"</Attribut>
+<Attribut name="RULES-ATTR_T">"0"</Attribut>
+<Attribut name="RULES-ATTR_I">"3"</Attribut>
+<Attribut name="RULES-ATTR_Ag">"2"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"0"</Attribut>
+<Attribut name="RULES-ATTR_Int">"1"</Attribut>
+<Attribut name="RULES-ATTR_WP">"1"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"4"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill name="FWC4-COMP_ATTUNEMENT__*">"1"</Skill>
+  <Skill name="RULES-COMP_DODGE">"1"</Skill>
+  <Skill name="RULES-COMP_INTUITION">"1"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__ELEMENTUM">"1"</Skill>
+  <Skill name="RULES-COMP_LORE__ELEMENTS">"1"</Skill>
+  <Skill name="RULES-COMP_MELEE__POLEARM">"1"</Skill>
+  <Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+  <Skill name="RULES-COMP_SECRET_SIGNS__ELEMENTALIST">"1"</Skill>
+  <Skill name="RULES-COMP_CHARM">"2"</Skill>
+  <Skill name="RULES-COMP_COOL">"2"</Skill>
+  <Skill name="RULES-COMP_ENDURANCE">"2"</Skill>
+  <Skill name="RULES-COMP_GOSSIP">"2"</Skill>
+  <Skill name="RULES-COMP_INTIMIDATE">"2"</Skill>
+  <Skill name="RULES-COMP_PERCEPTION">"2"</Skill>
+  <Skill name="RULES-COMP_ANIMAL_CARE">"3"</Skill>
+  <Skill name="RULES-COMP_EVALUATE">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__*">"3"</Skill>
+  <Skill name="RULES-COMP_LORE__GEOLOGY">"3"</Skill>
+  <Skill name="RULES-COMP_CONSUME_ALCOHOL">"4"</Skill>
+  <Skill name="RULES-COMP_LANGUAGE__*">"4"</Skill>
+  </SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="FWC4-T_ELEMENTAL_GLANCE">"1"</Talent>
+  <Talent name="FWC4-T_PRIMAL_FOCUS">"1"</Talent>
+  <Talent name="RULES-T_READ_WRITE">"1"</Talent>
+  <Talent name="FWC4-T_TRIFLING_MAGIC">"1"</Talent>
+  <Talent name="RULES-T_BENEATH_NOTICE">"2"</Talent>
+  <Talent name="FWC4-T_ELEMENTAL_MAGIC__*">"2"</Talent>
+  <Talent name="FWC4-T_ENTROPY_RELAPSE">"2"</Talent>
+  <Talent name="RULES-T_SIXTH_SENSE">"2"</Talent>
+  <Talent name="RULES-T_COMBAT_REFLEXES">"3"</Talent>
+  <Talent name="RULES-T_INSTINCTIVE_DICTION">"3"</Talent>
+  <Talent name="FWC4-T_ELEMENTAL_SENSE">"3"</Talent>
+  <Talent name="RULES-T_MENACING">"3"</Talent>
+  <Talent name="RULES-T_COMBAT_AWARE">"4"</Talent>
+  <Talent name="FWC4-T_ELEMENTAL_MERGE">"4"</Talent>
+  <Talent name="RULES-T_IRON_WILL">"4"</Talent>
+  <Talent name="FWC4-T_WAR_ELEMENTALIST">"4"</Talent>
+  </SUBCHAPTER_TALENT>
+<SUBCHAPTER_ITEM>
+<Item name="Grimoire">"1"</Item>
+<Item name="RULES-COMB_QUARTERSTAFF">"1"</Item>
+<Item name="Attunement to Place of Elemental Power">"2"</Item>
+<Item name="Apprentice">"3"</Item>
+<Item name="Elemental Magic Item">"3"</Item>
+<Item name="Apprentice">"4"</Item>
+<Item name="Attunement to Elemental Circle">"4"</Item>
+<Item name="Workshop (Elements)">"4"</Item>
+</SUBCHAPTER_ITEM>
+<Page>1</Page>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="FWC4-WORK_EXECUTIONER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_WELF"</Specie>
+<Career name="FWC4-WORK_WOOD_ELF_CLAN_WARRIOR">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HALFLING"</Specie>
+<Career name="FWC4-WORK_VAMPIRE_HUNTER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="FWC4-WORK_VAMPIRE_HUNTER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_DWARF"</Specie>
+<Career name="FWC4-WORK_RUNEPRIEST">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_WELF"</Specie>
+<Career name="FWC4-WORK_SPELLSINGER">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="FWC4-WORK_ELEMENTALIST">"X"</Career>
+  </Entry>
+<Entry>
+<Specie>"RULES-SPECIE_WELF"</Specie>
+<Career name="FWC4-WORK_ELEMENTALIST">"X"</Career>
+  </Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SPELL>
+<Sort id="FWC4-SPELL_BOULDERS_EARTH">
+<Description language="ENGLISH">"Boulders (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_DETECTION_OF_TREACHEROUS_AREAS_EARTH">
+<Description language="ENGLISH">"Detection of treacherous areas (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_GENTLE_FALL_AIR">
+<Description language="ENGLISH">"Gentle Fall (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_GUST_AIR">
+<Description language="ENGLISH">"Gust (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_HEARING_THE_EARTH_EARTH">
+<Description language="ENGLISH">"Hearing the Earth (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_HIDING_TRACES_EARTH">
+<Description language="ENGLISH">"Hiding Traces (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>8</Page>
+</Sort>
+<Sort id="FWC4-SPELL_HUMID_WATER">
+<Description language="ENGLISH">"Humid (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"10m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_IDENTIFY_TOXIC_FUMES_AIR">
+<Description language="ENGLISH">"Identify Toxic Fumes (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_LIGHT_FIRE">
+<Description language="ENGLISH">"Light (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(ATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_OBEDIENT_FLAME_FIRE">
+<Description language="ENGLISH">"Obedient Flame (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_PROTECTION_FROM_RAIN_WATER">
+<Description language="ENGLISH">"Protection from Rain (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_T) hours"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"0"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_SCULPTURING_EARTH">
+<Description language="ENGLISH">"Sculpturing (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_WATER_MIRROR_WATER">
+<Description language="ENGLISH">"Water Mirror (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Instant"</Duration>
+<Range>"6m"</Range>
+<Talent>"FWC4-T_TRIFLING_MAGIC"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Minor Magic"</TypSpell>
+<Page>9</Page>
+</Sort>
+<Sort id="FWC4-SPELL_AIR_CLOAK_AIR">
+<Description language="ENGLISH">"Air Cloak (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_AIR_SPEAR_AIR">
+<Description language="ENGLISH">"Air Spear (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CONTROL_OF_THE_AIR_ELEMENTAL_AIR">
+<Description language="ENGLISH">"Control of the Air Elemental (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_GLIDER_AIR">
+<Description language="ENGLISH">"Glider (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_OXIDATION_AIR">
+<Description language="ENGLISH">"Oxidation (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_STEAM_CLOUD_AIR">
+<Description language="ENGLISH">"Steam Cloud (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_VOID_SPHERE_AIR">
+<Description language="ENGLISH">"Void Sphere (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>10</Page>
+</Sort>
+<Sort id="FWC4-SPELL_WHIRLWIND_AIR">
+<Description language="ENGLISH">"Whirlwind (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (1 mile)"</Target>
+<Duration>"(ATTR_WP) minutes"</Duration>
+<Range>"(BATTR_WP) miles (sight range)"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>11</Page>
+</Sort>
+<Sort id="FWC4-SPELL_WIND_BLOW_AIR">
+<Description language="ENGLISH">"Wind Blow (Air)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>11</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CONTROL_OF_THE_EARTH_ELEMENTAL_EARTH">
+<Description language="ENGLISH">"Control of the Earth Elemental (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>11</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CRUMBLING_WALLS_EARTH">
+<Description language="ENGLISH">"Crumbling Walls (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>11</Page>
+</Sort>
+<Sort id="FWC4-SPELL_EARTHQUAKE_EARTH">
+<Description language="ENGLISH">"Earthquake (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect ((ATTR_WP) miles)"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>11</Page>
+</Sort>
+<Sort id="FWC4-SPELL_FINDING_A_MINERAL_EARTH">
+<Description language="ENGLISH">"Finding a Mineral (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"special"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"1"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_HAIL_OF_STONES_EARTH">
+<Description language="ENGLISH">"Hail of Stones (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_I)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_ROCK_WALL_EARTH">
+<Description language="ENGLISH">"Rock Wall (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_SOFT_GROUND_EARTH">
+<Description language="ENGLISH">"Soft Ground (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_STONE_SKIN_EARTH">
+<Description language="ENGLISH">"Stone Skin (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_UNITY_WITH_A_STONE_EARTH">
+<Description language="ENGLISH">"Unity with a Stone (Earth)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>12</Page>
+</Sort>
+<Sort id="FWC4-SPELL_ARSON_FIRE">
+<Description language="ENGLISH">"Arson (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_BLINDING_FLASH_FIRE">
+<Description language="ENGLISH">"Blinding Flash (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CONTROL_OF_THE_FIRE_ELEMENTAL_FIRE">
+<Description language="ENGLISH">"Control of the Fire Elemental (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_DRYING_FIRE">
+<Description language="ENGLISH">"Drying (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_FIREBALL_FIRE">
+<Description language="ENGLISH">"Fireball (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_FIRE_RESISTANCE_FIRE">
+<Description language="ENGLISH">"Fire Resistance (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_FIRESTORM_FIRE">
+<Description language="ENGLISH">"Firestorm (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect ((BATTR_WP) miles)"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>13</Page>
+</Sort>
+<Sort id="FWC4-SPELL_LAVA_WALK_FIRE">
+<Description language="ENGLISH">"Lava Walk (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds+"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"5"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>14</Page>
+</Sort>
+<Sort id="FWC4-SPELL_MELTING_FIRE">
+<Description language="ENGLISH">"Melting (Fire)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__FIRE"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>14</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CALLING_RAIN_WATER">
+<Description language="ENGLISH">"Calling Rain (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect ((BATTR_WP) miles)"</Target>
+<Duration>"(ATTR_WP) minutes"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>14</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CONTROL_OF_THE_WATER_ELEMENTAL_WATER">
+<Description language="ENGLISH">"Control of the Water Elemental (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>14</Page>
+</Sort>
+<Sort id="FWC4-SPELL_CREATION_OF_A_SPRING_WATER">
+<Description language="ENGLISH">"Creation of a Spring (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"(BATTR_WP) minutes"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_EXTINCTION_WATER">
+<Description language="ENGLISH">"Extinction (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (ATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"2"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_THE_FONT_OF_LIFE_WATER">
+<Description language="ENGLISH">"The Font of Life (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Until next dawn"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_GLAZE_WATER">
+<Description language="ENGLISH">"Glaze (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (BATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"4"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_THE_PARTING_WATER">
+<Description language="ENGLISH">"The Parting (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (ATTR_WP)m"</Target>
+<Duration>"(ATTR_WP) minutes"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_UNDERWATER_BREATHING_WATER">
+<Description language="ENGLISH">"Underwater breathing (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"3"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_WATER_STREAM_WATER">
+<Description language="ENGLISH">"Water Stream (Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>15</Page>
+</Sort>
+<Sort id="FWC4-SPELL_FIERY_TORNADO_AIR_EARTH_FIRE_WATER">
+<Description language="ENGLISH">"Fiery Tornado (Air, Earth, Fire, Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (1 mile)"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP) miles (sight range)"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MERGE"</Talent>
+<Level>"13"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>16</Page>
+</Sort>
+<Sort id="FWC4-SPELL_MAGMA_SCAR_AIR_EARTH_FIRE_WATER">
+<Description language="ENGLISH">"Magma Scar (Air, Earth, Fire, Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (ATTR_WP)m"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(BATTR_WP) miles (sight range)"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MERGE"</Talent>
+<Level>"13"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>16</Page>
+</Sort>
+<Sort id="FWC4-SPELL_MOUNTAIN_TSUNAMI_AIR_EARTH_FIRE_WATER">
+<Description language="ENGLISH">"Mountain Tsunami (Air, Earth, Fire, Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (ATTR_WP)m"</Target>
+<Duration>"Instant"</Duration>
+<Range>"(BATTR_WP) miles (sight range)"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MERGE"</Talent>
+<Level>"13"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>16</Page>
+</Sort>
+<Sort id="FWC4-SPELL_OBSIDIAN_STORM_AIR_EARTH_FIRE_WATER">
+<Description language="ENGLISH">"Obsidian Storm (Air, Earth, Fire, Water)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect ((BATTR_WP) miles)"</Target>
+<Duration>"(BATTR_WP) Rounds"</Duration>
+<Range>"(ATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MERGE"</Talent>
+<Level>"13"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>16</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_ARRANGEMENT_ENTROPY_RITUAL">
+<Description language="ENGLISH">"Arrangement (Entropy Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"8 hours"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR,FWC4-T_ELEMENTAL_MAGIC__EARTH,FWC4-T_ELEMENTAL_MAGIC__FIRE,FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>17</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_ATTACHMENT_OF_THE_ELEMENTAL_AIR_EARTH_FIRE_WATER_RITUAL">
+<Description language="ENGLISH">"Attachment of the Elemental (Air, Earth, Fire, Water Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Full 2 days"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR,FWC4-T_ELEMENTAL_MAGIC__EARTH,FWC4-T_ELEMENTAL_MAGIC__FIRE,FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"24"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>17</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_COAL_INTO_A_DIAMOND_AIR_RITUAL">
+<Description language="ENGLISH">"Coal into a Diamond (Air Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Full 8 days"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR"</Talent>
+<Level>"22"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>17</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_CONVERSATION_WITH_THE_ELEMENTAL_SPIRIT_AIR_EARTH_FIRE_WATER_RITUAL">
+<Description language="ENGLISH">"Conversation with the Elemental Spirit (Air, Earth, Fire, Water Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"24 hours"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR,FWC4-T_ELEMENTAL_MAGIC__EARTH,FWC4-T_ELEMENTAL_MAGIC__FIRE,FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"14"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>17</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_CREATION_OF_THE_ELEMENTAL_HEART_AIR_EARTH_FIRE_WATER_RITUAL">
+<Description language="ENGLISH">"Creation of the Elemental Heart (Air, Earth, Fire, Water Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Full 12 days"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR,FWC4-T_ELEMENTAL_MAGIC__EARTH,FWC4-T_ELEMENTAL_MAGIC__FIRE,FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"22"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_CRYSTAL_SUSPENSION_EARTH_RITUAL">
+<Description language="ENGLISH">"Crystal Suspension (Earth Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"6 hours"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"14"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_DEHYDRATION_WATER_RITUAL">
+<Description language="ENGLISH">"Dehydration (Water Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"2 hours"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_OBSIDIAN_BLADE_MERGED_RITUAL">
+<Description language="ENGLISH">"Obsidian Blade (Merged Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1 hour"</Duration>
+<Range>"Touch"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MERGE"</Talent>
+<Level>"22"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_PREPARE_CRYSTAL_VESSEL_ENTROPY_RITUAL">
+<Description language="ENGLISH">"Prepare Crystal Vessel (Entropy Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"24 hours"</Duration>
+<Range>"You"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__AIR,FWC4-T_ELEMENTAL_MAGIC__EARTH,FWC4-T_ELEMENTAL_MAGIC__FIRE,FWC4-T_ELEMENTAL_MAGIC__WATER"</Talent>
+<Level>"14"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+<Sort id="FWC4-RITUAL_ROCK_FORMING_EARTH_RITUAL">
+<Description language="ENGLISH">"Rock Forming (Earth Ritual)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Area of Effect (ATTR_WP)m"</Target>
+<Duration>"2 hours"</Duration>
+<Range>"(BATTR_WP)m"</Range>
+<Talent>"FWC4-T_ELEMENTAL_MAGIC__EARTH"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Ritual"</TypSpell>
+<Page>18</Page>
+</Sort>
+</DATA_SPELL>
+</DATA_BOOK>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"OUR1"</CODE_BOOK>
+<BOOK>"BOOK FAN OURO FORGE"</BOOK>
+<BOOKNAME>"FAN OURO FORGE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made items for Warhammer Fantasy Roleplay 1st Edition, from Ouro's Forge #36 and #60 by Paul Slevin (1999). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_EQUIPMENT_V1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_NORTHERN_HAWK_WHIP">
+<Description language="ENGLISH">"Northern Hawk Whip"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_POISONED_AXE_WHIRLING_MIST">
+<Description language="ENGLISH">"Poisoned Axe of the Whirling Mist"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MISSILE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_SPARKING_BLADE_RAMILATHIL">
+<Description language="ENGLISH">"Sparking Blade of Ramilathil (Gentle Darkness)"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_BLATHIMERIPTES">
+<Description language="ENGLISH">"Blathimeriptes (The Creeping Doom)"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_MURDER_PINS">
+<Description language="ENGLISH">"Murder Pins"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Cost>"2/-"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_BLIGHT_BOW">
+<Description language="ENGLISH">"Blight Bow"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MISSILE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_SHATTERING_BOLTS">
+<Description language="ENGLISH">"Shattering Bolts"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MISSILE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_WEAPON_HUNTING_WEDGES">
+<Description language="ENGLISH">"Hunting Wedges"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MISSILE"</SubCategory>
+<Cost>"+20% of the ammunition price"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_ARMOUR_DEATHS_HEAD">
+<Description language="ENGLISH">"Death's Head Armour"</Description>
+<Category>"RULES-V1CAT_ARMOUR"</Category>
+<ArmourPoints>"1"</ArmourPoints>
+<Locations>"RULES-V1LOC_ALL"</Locations>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_MISC_ROPE_OF_HOOKS">
+<Description language="ENGLISH">"Rope of Hooks"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_MISC_CROSSBOW_CLIP">
+<Description language="ENGLISH">"Crossbow Clip"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"10/-"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_MISC_ANKLE_QUIVER">
+<Description language="ENGLISH">"Ankle Quiver"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"5/-"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="OUR1-EQUIP_MISC_STEEL_SCREW_TOP_VIAL">
+<Description language="ENGLISH">"Steel Screw-Top Vial"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"1GC per dose held"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+</DATA_EQUIPMENT_V1>
+</DATA_BOOK>

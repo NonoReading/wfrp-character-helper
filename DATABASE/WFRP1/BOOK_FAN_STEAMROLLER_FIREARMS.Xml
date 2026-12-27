@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"STM1"</CODE_BOOK>
+<BOOK>"BOOK FAN STEAMROLLER FIREARMS"</BOOK>
+<BOOKNAME>"FAN STEAMROLLER FIREARMS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made firearms for Warhammer Fantasy Roleplay 1st Edition, from Firearms from Steamroller's Stockpiling Shop by Kenneth Madsen (Warhammer Forever, MADness Ventures DesignStudio, 1994-1999). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_EQUIPMENT_V1>
+<EquipmentV1 id="STM1-EQUIP_WEAPON_FIREARM_SAWN_OFF_RIFLE">
+<Description language="ENGLISH">"Sawn-off Rifle"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_FIREARM"</SubCategory>
+<Cost>"85GC"</Cost>
+<Encumbrance>"85"</Encumbrance>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<RangeBands>
+<RangeBand>
+<Band>"RULES-V1RANGE_POINTBLANK"</Band>
+<Distance>"2"</Distance>
+<Strength>"6"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_SHORT"</Band>
+<Distance>"10"</Distance>
+<Strength>"5"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_LONG"</Band>
+<Distance>"18"</Distance>
+<Strength>"4"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_EXTREME"</Band>
+<Distance>"25"</Distance>
+<Strength>"3"</Strength>
+</RangeBand>
+</RangeBands>
+<Reload>"3 rounds to load, 1 round to fire"</Reload>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="STM1-EQUIP_WEAPON_FIREARM_GIANT_STOPPER">
+<Description language="ENGLISH">"Schmeid &amp; Weissner No.2 'Giant Stopper'"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_FIREARM"</SubCategory>
+<Cost>"90GC"</Cost>
+<Encumbrance>"230"</Encumbrance>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<RangeBands>
+<RangeBand>
+<Band>"RULES-V1RANGE_POINTBLANK"</Band>
+<Distance>"4"</Distance>
+<Strength>"8"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_SHORT"</Band>
+<Distance>"8"</Distance>
+<Strength>"7"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_LONG"</Band>
+<Distance>"28"</Distance>
+<Strength>"7"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_EXTREME"</Band>
+<Distance>"50"</Distance>
+<Strength>"6"</Strength>
+</RangeBand>
+</RangeBands>
+<Reload>"2 rounds to load, 1 round to fire (per barrel)"</Reload>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="STM1-EQUIP_WEAPON_FIREARM_STEAMROLLER_SPECIAL">
+<Description language="ENGLISH">"Steamroller Special"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_FIREARM"</SubCategory>
+<Cost>"300GC"</Cost>
+<Encumbrance>"110"</Encumbrance>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<RangeBands>
+<RangeBand>
+<Band>"RULES-V1RANGE_POINTBLANK"</Band>
+<Distance>"4"</Distance>
+<Strength>"9"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_SHORT"</Band>
+<Distance>"10"</Distance>
+<Strength>"8"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_LONG"</Band>
+<Distance>"25"</Distance>
+<Strength>"8"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_EXTREME"</Band>
+<Distance>"85"</Distance>
+<Strength>"7"</Strength>
+</RangeBand>
+</RangeBands>
+<Reload>"3 rounds to load, 1 round to fire"</Reload>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="STM1-EQUIP_WEAPON_FIREARM_STEAMROLLER_BLASTER">
+<Description language="ENGLISH">"Steamroller Blaster"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_FIREARM"</SubCategory>
+<Cost>"7000GC"</Cost>
+<Encumbrance>"600"</Encumbrance>
+<RangeBands>
+<RangeBand>
+<Band>"RULES-V1RANGE_POINTBLANK"</Band>
+<Distance>"5"</Distance>
+<Strength>"9"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_SHORT"</Band>
+<Distance>"56"</Distance>
+<Strength>"8"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_LONG"</Band>
+<Distance>"112"</Distance>
+<Strength>"8"</Strength>
+</RangeBand>
+<RangeBand>
+<Band>"RULES-V1RANGE_EXTREME"</Band>
+<Distance>"500"</Distance>
+<Strength>"7"</Strength>
+</RangeBand>
+</RangeBands>
+<Reload>"2 rounds to load, 1 round to fire (per barrel)"</Reload>
+<Note>""</Note>
+</EquipmentV1>
+</DATA_EQUIPMENT_V1>
+</DATA_BOOK>

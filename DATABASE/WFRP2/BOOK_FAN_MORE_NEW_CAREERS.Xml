@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"MNC2"</CODE_BOOK>
+<BOOK>"BOOK FAN MORE NEW CAREERS"</BOOK>
+<BOOKNAME>"FAN MORE NEW CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 2nd Edition, More New Careers by Simon Sullivan (http://www.geocities.com/leonpoi19/wfrp.html). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_CAREER>
+<Career id="MNC2-CARE_FORGER">
+<Description language="ENGLISH">"Forger (MNC2)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, BS +10%, S +10%, T +5%, Ag +20%, Int +15%, WP +15%, Fel +10%"</MainProfile>
+<SecondaryProfile>"W +3"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Genealogy/Heraldry), Evaluate, Perception, Read/Write, Secret Language (Thieve's Tongue), Secret Signs (Thief), Trade (Artist or Smith)"</Skills>
+<Talents>"Streetwise, Super Numerate or Artistic"</Talents>
+<Trappings>"Coin Die or Magnifying Glass, Trade Tools (Artisan or Engraver's Kit), Writing Equipment or 30 gc and 15 counterfeit gc"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Coin Die/Magnifying Glass">"1"</Item>
+<Item name="Trade Tools (Artisan or Engraver's Kit)">"1"</Item>
+<Item name="Writing Equipment/30 gc">"1"</Item>
+<Item name="15 counterfeit gc">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_GENEALOGY_AND_HERALDRY">"1"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE_THIEVES_TONGUE">"1"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS_THIEF">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_ARTIST/RULES-COMP_TRADE_SMITH">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_STREETWISE">"1"</Talent>
+<Talent name="RULES-T_SUPER_NUMERATE/RULES-T_ARTISTIC">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"MNC2 p.1"</Source>
+</Career>
+<Career id="MNC2-CARE_INVESTIGATOR">
+<Description language="ENGLISH">"Investigator (MNC2)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +20%, BS +10%, S +5%, T +10%, Ag +15%, Int +15%, WP +15%, Fel +20%"</MainProfile>
+<SecondaryProfile>"A +1, W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Law), Common Knowledge (any two), Dodge Blow, Follow Trail, Gossip, Intimidate, Perception, Pick Lock, Read/Write, Search, Shadowing"</Skills>
+<Talents>"Disarm, Street Fighting or Wrestling, Strike to Stun"</Talents>
+<Trappings>"Leather Jack and Leather Scullcap, Manacles, Knuckle Dusters, Lock Picks"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_JACK">"1"</Item>
+<Item name="RULES-ARMO_V2_LEATHER_LEATHER_SKULLCAP">"1"</Item>
+<Item name="RULES-EQUI_TOOLS_MANACLES">"1"</Item>
+<Item name="RULES-COMB_V2_GAUNTLET_KNUCKLE_DUSTER">"1"</Item>
+<Item name="RULES-EQUI_TOOLS_LOCK_PICKS">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_LAW">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_DISARM">"1"</Talent>
+<Talent name="RULES-T_STREET_FIGHTING/RULES-T_WRESTLING">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_STUN">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"MNC2 p.2"</Source>
+</Career>
+<Career id="MNC2-CARE_PIT_KING">
+<Description language="ENGLISH">"Pit King (MNC2)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +25%, S +10%, T +10%, Ag +15%, Int +5%, WP +15%, Fel +10%"</MainProfile>
+<SecondaryProfile>"A +1, W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"25"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"5"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Charm or Intimidate, Dodge Blow, Gamble or Consume Alcohol"</Skills>
+<Talents>"Ambidextrous or Street Fighting, Disarm or Wrestling, Menacing or Public Speaking, Quick Draw or Strike to Injure, Specialist Weapon (any one non-ranged), Very Resilient or Very Strong"</Talents>
+<Trappings>"Great Weapon, Flail or Morning Star, Shield or Buckler or Main Gauche, Any other weapon, Medium Armour (Full Mail Armour), Fans or Admiring Crowd or Notoriety"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-COMB_V2_GREAT_WEAPON">"1"</Item>
+<Item name="RULES-COMB_V2_FLAIL/RULES-COMB_V2_MORNING_STAR">"1"</Item>
+<Item name="RULES-COMB_V2_SHIELD/RULES-COMB_V2_BUCKLER/RULES-COMB_V2_MAIN_GAUCHE">"1"</Item>
+<Item name="RULES-COMB_V2_*/RULES-PROJ_V2_*">"1"</Item>
+<Item name="RULES-ARMO_V2_CHAIN_FULL_MAIL_ARMOUR">"1"</Item>
+<Item name="Fans/Admiring Crowd/Notoriety">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM/RULES-COMP_INTIMIDATE">"1"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"1"</Skill>
+<Skill name="RULES-COMP_GAMBLE/RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_AMBIDEXTROUS/RULES-T_STREET_FIGHTING">"1"</Talent>
+<Talent name="RULES-T_DISARM/RULES-T_WRESTLING">"1"</Talent>
+<Talent name="RULES-T_MENACING/RULES-T_PUBLIC_SPEAKING">"1"</Talent>
+<Talent name="RULES-T_QUICK_DRAW/RULES-T_STRIKE_TO_INJURE">"1"</Talent>
+<Talent name="RULES-T_SPECIALIST_WEAPON_GROUP__*">"1"</Talent>
+<Talent name="RULES-T_VERY_RESILIENT/RULES-T_VERY_STRONG">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"MNC2 p.3"</Source>
+</Career>
+<Career id="MNC2-CARE_PLAYWRIGHT">
+<Description language="ENGLISH">"Playwright (MNC2)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, T +5%, Ag +10%, Int +20%, WP +10%, Fel +20%"</MainProfile>
+<SecondaryProfile>"W +4"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (History), Blather, Charm, Common Knowledge (Bretonnia, the Empire, Estalia, or Tilea), Consume Alcohol, Gossip, Gamble or Haggle, Performer (Actor), Read/Write, Speak Language (Breton, Classical, Estalian, Reikspiel, or Tilean), Trade (Playwright)"</Skills>
+<Talents>"Etiquette, Public Speaking, Savvy, Suave"</Talents>
+<Trappings>"One set of Good Craftsmanship Clothing, Writing Kit"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good Craftsmanship Clothing (set)">"1"</Item>
+<Item name="RULES-EQUI_TOOLS_WRITING_KIT">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_HISTORY">"1"</Skill>
+<Skill name="RULES-COMP_BLATHER">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_BRETONNIA/RULES-COMP_COMMON_KNOWLEDGE_THE_EMPIRE/RULES-COMP_COMMON_KNOWLEDGE_ESTALIA/RULES-COMP_COMMON_KNOWLEDGE_TILEA">"1"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_GAMBLE/RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_ACTOR">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_BRETON/RULES-COMP_SPEAK_LANGUAGE_CLASSICAL/RULES-COMP_SPEAK_LANGUAGE_ESTALIAN/RULES-COMP_SPEAK_LANGUAGE_REIKSPIEL/RULES-COMP_SPEAK_LANGUAGE_TILEAN">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_PLAYWRIGHT">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_ETIQUETTE">"1"</Talent>
+<Talent name="RULES-T_PUBLIC_SPEAKING">"1"</Talent>
+<Talent name="RULES-T_SAVVY">"1"</Talent>
+<Talent name="RULES-T_SUAVE">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"MNC2 p.3"</Source>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_LINK_V2>
+<Link name="MNC2-CARE_FORGER">"RULES-CARE_CHARLATAN"</Link>
+<Link name="MNC2-CARE_FORGER">"RULES-CARE_CRIME_LORD"</Link>
+<Link name="MNC2-CARE_FORGER">"RULES-CARE_FENCE"</Link>
+<Link name="MNC2-CARE_FORGER">"RULES-CARE_MASTER_THIEF"</Link>
+<Link name="MNC2-CARE_FORGER">"RULES-CARE_RACKETEER"</Link>
+<Link name="RULES-CARE_SCRIBE">"MNC2-CARE_FORGER"</Link>
+<Link name="RULES-CARE_THIEF">"MNC2-CARE_FORGER"</Link>
+<Link name="RULES-CARE_ARTISAN">"MNC2-CARE_FORGER"</Link>
+<Link name="RULES-CARE_CHARLATAN">"MNC2-CARE_FORGER"</Link>
+<Link name="RULES-CARE_FENCE">"MNC2-CARE_FORGER"</Link>
+<Link name="MNC2-CARE_INVESTIGATOR">"RULES-CARE_CAPTAIN"</Link>
+<Link name="MNC2-CARE_INVESTIGATOR">"UTOC-CARE_LAWYER"</Link>
+<Link name="MNC2-CARE_INVESTIGATOR">"RULES-CARE_RACKETEER"</Link>
+<Link name="MNC2-CARE_INVESTIGATOR">"RULES-CARE_SPY"</Link>
+<Link name="MNC2-CARE_INVESTIGATOR">"RULES-CARE_VAMPIRE_HUNTER"</Link>
+<Link name="RULES-CARE_BOUNTY_HUNTER">"MNC2-CARE_INVESTIGATOR"</Link>
+<Link name="RULES-CARE_ROADWARDEN">"MNC2-CARE_INVESTIGATOR"</Link>
+<Link name="RULES-CARE_WATCHMAN">"MNC2-CARE_INVESTIGATOR"</Link>
+<Link name="RULES-CARE_INTERROGATOR">"MNC2-CARE_INVESTIGATOR"</Link>
+<Link name="RULES-CARE_SERGEANT">"MNC2-CARE_INVESTIGATOR"</Link>
+<Link name="MNC2-CARE_PIT_KING">"RULES-CARE_ASSASSIN"</Link>
+<Link name="MNC2-CARE_PIT_KING">"RULES-CARE_JUDICIAL_CHAMPION"</Link>
+<Link name="MNC2-CARE_PIT_KING">"RULES-CARE_SERGEANT"</Link>
+<Link name="MNC2-CARE_PIT_KING">"RULES-CARE_VETERAN"</Link>
+<Link name="RULES-CARE_PIT_FIGHTER">"MNC2-CARE_PIT_KING"</Link>
+<Link name="RULES-CARE_DUELLIST">"MNC2-CARE_PIT_KING"</Link>
+<Link name="RULES-CARE_OUTLAW_CHIEF">"MNC2-CARE_PIT_KING"</Link>
+<Link name="RULES-CARE_SERGEANT">"MNC2-CARE_PIT_KING"</Link>
+<Link name="RULES-CARE_VETERAN">"MNC2-CARE_PIT_KING"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_CHARLATAN"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_DEMAGOGUE"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_MINSTREL"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_NOBLE"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_OUTLAW"</Link>
+<Link name="MNC2-CARE_PLAYWRIGHT">"RULES-CARE_SPY"</Link>
+<Link name="RULES-CARE_AGITATOR">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_COURTIER">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_ENTERTAINER">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_MINSTREL">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_NOBLE">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_SCHOLAR">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_SCRIBE">"MNC2-CARE_PLAYWRIGHT"</Link>
+<Link name="RULES-CARE_STUDENT">"MNC2-CARE_PLAYWRIGHT"</Link>
+</DATA_CAREER_LINK_V2>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_ACADEMIC_KNOWLEDGE_GENEALOGY_AND_HERALDRY">
+<Description language="ENGLISH">"Academic Knowledge (Genealogy and Heraldry)"</Description>
+<Generique>"RULES-COMP_ACADEMIC_KNOWLEDGE_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_TRADE_ARTIST">
+<Description language="ENGLISH">"Trade (Artist)"</Description>
+<Generique>"RULES-COMP_TRADE_*"</Generique>
+</Skill>
+<Skill id="RULES-COMP_TRADE_PLAYWRIGHT">
+<Description language="ENGLISH">"Trade (Playwright)"</Description>
+<Generique>"RULES-COMP_TRADE_*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+</DATA_BOOK>

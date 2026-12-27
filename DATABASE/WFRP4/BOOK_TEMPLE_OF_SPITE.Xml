@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"TEMPLE"</CODE_BOOK>
+<BOOK>"BOOK TEMPLE OF SPITE"</BOOK>
+<BOOKNAME>"TEMPLE OF SPITE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP4"</VERSION>
+<OFFICIAL>"1"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"No part of this publication may be reproduced, stored in a retrieval system, or transmitted in any form by any means, electronic, mechanical, photocopying, recording, or otherwise, without the prior permission of the publishers. Warhammer Fantasy Roleplay 4th Edition (c) Copyright Games Workshop Limited 2026. Warhammer Fantasy Roleplay 4th Edition, the Warhammer Fantasy Roleplay 4th Edition logo, GW, Games Workshop, Warhammer, The Game of Fantasy Battles, the twin-tailed comet logo, and all associated logos, illustrations, images, names, creatures, races, vehicles, locations, weapons, characters, and the distinctive likeness thereof, are either (R) or TM, and/or (c) Games Workshop Limited, variably registered around the world, and used under licence. Cubicle 7 Entertainment and the Cubicle 7 Entertainment logo are trademarks of Cubicle 7 Entertainment Limited. All rights reserved."</DISCLAIMER>
+<DATA_LABEL>
+<Label language="ENGLISH">
+<Text name="TEMPLE-BOOK TEMPLE OF SPITE">"Temple of Spite"</Text>
+</Label>
+<Label language="FRANCAIS">
+<Text name="TEMPLE-BOOK TEMPLE OF SPITE">"Temple of Spite"</Text>
+</Label>
+</DATA_LABEL>
+<DATA_SPELL>
+<Sort id="TEMPLE-DARK_ARNZIPAL_S_DIMENSIONAL_DOOR">
+<Description language="ENGLISH">"Arnzipal's Dimensional Door"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"2 (linked portals)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_ARNZIPAL_S_BLACK_HORROR">
+<Description language="ENGLISH">"Arnzipal's Black Horror"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus x2 yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"17"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>64</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_BLADEWIND">
+<Description language="ENGLISH">"Bladewind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_CHILLWIND">
+<Description language="ENGLISH">"Chillwind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Special)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Half Willpower Yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DARK_HAND_OF_DESTRUCTION">
+<Description language="ENGLISH">"Dark Hand of Destruction"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"6"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DARKSTAR_CLOAK">
+<Description language="ENGLISH">"Darkstar Cloak"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"You"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DEATH_SPASM">
+<Description language="ENGLISH">"Death Spasm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DISTURBING_VOICES">
+<Description language="ENGLISH">"Disturbing Voices"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 hours"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DOMINION">
+<Description language="ENGLISH">"Dominion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower bonus yards)"</Target>
+<Duration>"Willpower Bonus Minutes"</Duration>
+<Range>"Willpower Bonus x2 yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"15"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_DOOMBOLT">
+<Description language="ENGLISH">"Doombolt"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>65</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_GRASPING_DARKNESS">
+<Description language="ENGLISH">"Grasping Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Special"</Duration>
+<Range>"Intelligence yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_MEMORY_LEECH">
+<Description language="ENGLISH">"Memory Leech"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Permanent"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_PARALYSING_NIGHTMARES">
+<Description language="ENGLISH">"Paralysing Nightmares"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 nights"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_POISONED_WHISPERS">
+<Description language="ENGLISH">"Poisoned Whispers"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1 or AoE (Willpower Bonus yards)"</Target>
+<Duration>"Fellowship Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_POWER_OF_DARKNESS">
+<Description language="ENGLISH">"Power of Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_SHROUD_OF_DESPAIR">
+<Description language="ENGLISH">"Shroud of Despair"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>66</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_SKIES_MADE_SUBSERVIENT">
+<Description language="ENGLISH">"Skies Made Subservient"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"Special"</Target>
+<Duration>"Willpower Bonus hours"</Duration>
+<Range>"Special"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"11"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_SOUL_STEALER">
+<Description language="ENGLISH">"Soul Stealer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower Bonus yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"12"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_STRICKEN_VOICES">
+<Description language="ENGLISH">"Stricken Voices"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1 + Willpower Bonus others"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"10"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_STOLEN_ASPECT">
+<Description language="ENGLISH">"Stolen Aspect"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_UNRAVELLING_WILL">
+<Description language="ENGLISH">"Unravelling Will"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 minutes"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"8"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_WITCH_FLIGHT">
+<Description language="ENGLISH">"Witch Flight"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"You"</Target>
+<Duration>"Instant"</Duration>
+<Range>"Willpower yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"9"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_WITHERING_PRESENCE">
+<Description language="ENGLISH">"Withering Presence"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"1"</Target>
+<Duration>"1d10 hours"</Duration>
+<Range>"Touch"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+<Sort id="TEMPLE-DARK_WORD_OF_PAIN">
+<Description language="ENGLISH">"Word of Pain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Target>"AoE (Willpower Bonus yards)"</Target>
+<Duration>"Willpower Bonus Rounds"</Duration>
+<Range>"Willpower Yards"</Range>
+<Talent>"RULES-T_ARCANE_MAGIC__DARK"</Talent>
+<Level>"7"</Level>
+<TypSpell>"Domain Magic"</TypSpell>
+<Page>67</Page>
+</Sort>
+</DATA_SPELL>
+</DATA_BOOK>

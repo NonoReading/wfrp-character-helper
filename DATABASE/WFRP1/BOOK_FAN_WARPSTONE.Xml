@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"WPS1"</CODE_BOOK>
+<BOOK>"BOOK FAN WARPSTONE"</BOOK>
+<BOOKNAME>"FAN WARPSTONE"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan careers for Warhammer Fantasy Roleplay 1st Edition from the Warpstone fanzine (issues 9, 11, 12, 15 and 18; authors named where the source gives them). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="WPS1-COMP_BOOK_REPAIR">
+<Description language="ENGLISH">"Book Repair"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="WPS1-COMP_LIBRARY_RESEARCH">
+<Description language="ENGLISH">"Library Research"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="WPS1-COMP_SENSE_MAGIC_ALARM">
+<Description language="ENGLISH">"Sense Magic Alarm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="WPS1-COMP_STUBBORN_DETERMINATION">
+<Description language="ENGLISH">"Stubborn Determination"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="WPS1-COMP_SPECIALIST_WEAPON__WHIP">
+<Description language="ENGLISH">"Whip"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="WPS1-WORK_CAT_BURGLAR">
+<Description language="ENGLISH">"Cat Burglar"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Bribery, Charm, Concealment Urban, Dance, Etiquette, Evaluate, Gamble, Heraldry, Numismatics, Palm Object, Pick Lock, Pick Pocket, Read/Write, Ride, Scale Sheer Surface, Seduction, Sense Magic Alarm, Silent Move-Urban, Specialist Weapon-Fencing, Spot Trap, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_PALM_OBJECT">"100"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"100"</Skill>
+<Skill name="RULES-COMP_PICK_POCKET">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="WPS1-COMP_SENSE_MAGIC_ALARM">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FENCING_SWORD">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Black-hooded tunic, Expensive clothes, Grappling hook, Hand Weapon, Lockpicking tools, Ordinary clothes, Rope - 10 yards, Townhouse, 6D6 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Black-hooded tunic">"1"</Item>
+<Item name="Expensive clothes">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Lockpicking tools">"1"</Item>
+<Item name="Ordinary clothes">"1"</Item>
+<Item name="Rope - 10 yards">"1"</Item>
+<Item name="Townhouse">"1"</Item>
+<Item name="6D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="WPS1-WORK_MASTER_THIEF">
+<Description language="ENGLISH">"Master Thief"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, Blather, Bribery, Concealment Urban, Contortionist, Cryptography, Dance, Disguise, Escapology, Etiquette, Evaluate, Haggle, Law, Numismatics, Palm Object, Pick Lock, Read/Write, Secret Language-Thieves' Tongue, Secret Signs-Thieves' Signs, Silent Move-Urban, Strike to Injure, Strike to Stun, Super Numerate, Ventriloquism, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_CONTORTIONIST">"100"</Skill>
+<Skill name="RULES-COMP_CRYPTOGRAPHY">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_ESCAPOLOGY">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_PALM_OBJECT">"100"</Skill>
+<Skill name="RULES-COMP_PICK_LOCK">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__THIEVES">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__THIEVES_SIGNS">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+<Skill name="RULES-COMP_VENTRILOQUISM">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Suit of good quality clothes, Disguise Kit, Appropriate tools"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Suit of good quality clothes">"1"</Item>
+<Item name="Disguise Kit">"1"</Item>
+<Item name="Appropriate tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="WPS1-WORK_HARPOONER">
+<Description language="ENGLISH">"Harpooner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Art, Marksmanship, Row, Specialist Weapon-Throwing Weapons, Specialist Weapon-Polearms, Swim, Sailing"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__THROWING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WPS1-WORK_PROTECTRESS">
+<Description language="ENGLISH">"Protectress"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, Charm, Consume Alcohol, Dance, Disarm, Disguise, Dodge Blow, Etiquette, Street Fighting, Strike to Stun, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Expensive clothes, Concealed dagger, Jewelry"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Expensive clothes">"1"</Item>
+<Item name="Concealed dagger">"1"</Item>
+<Item name="Jewelry">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="WPS1-WORK_TRAINER_HOUSE_CHAMPION">
+<Description language="ENGLISH">"Trainer/House Champion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Secret Language-Battle Tongue, Specialist Weapon-Net, Specialist Weapon-Parrying Weapons, Specialist Weapon-Polearm, Specialist Weapon-Whip, Strike to Injure, Strike to Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__NET">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__POLEARM">"100"</Skill>
+<Skill name="WPS1-COMP_SPECIALIST_WEAPON__WHIP">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WPS1-WORK_PIT_MASTER">
+<Description language="ENGLISH">"Pit Master"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"7"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette, Heal Wounds, Public Speaking, Street Fighter"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None listed in the source"</Trappings>
+</Career>
+<Career id="WPS1-WORK_CLERK">
+<Description language="ENGLISH">"Clerk (WPS1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Book Repair, Read/Write, Super Numerate, 25% Secret Language-Classical, 25% Linguistics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="WPS1-COMP_BOOK_REPAIR">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"25"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Eye glasses, Writing kit, 1d20 forms and petitions, Dagger, 2 Gold Crowns"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Eye glasses">"1"</Item>
+<Item name="Writing kit">"1"</Item>
+<Item name="1d20 forms and petitions">"1"</Item>
+<Item name="Dagger">"1"</Item>
+<Item name="2 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="WPS1-WORK_LIBRARIAN">
+<Description language="ENGLISH">"Librarian (WPS1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Book Repair, Evaluate, History, Library Research, Linguistics, Lip Reading, Read/Write, Secret Language-Classical"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="WPS1-COMP_BOOK_REPAIR">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="WPS1-COMP_LIBRARY_RESEARCH">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_LIP_READING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__CLASSICAL">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Reading glasses, Writing kit, 1d4 books on various topics, Book knife, Spool of bundling twine"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Reading glasses">"1"</Item>
+<Item name="Writing kit">"1"</Item>
+<Item name="1d4 books on various topics">"1"</Item>
+<Item name="Book knife">"1"</Item>
+<Item name="Spool of bundling twine">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="WPS1-WORK_FLAGELLANT">
+<Description language="ENGLISH">"Flagellant (WPS1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Public Speaking, Daemon Lore, Frenzied Attack, Immunity to Disease, Luck, Sixth Sense, Specialist Weapon-Flail Weapons, Specialist Weapon-Whip, Strike to Injure, Stubborn Determination, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_LUCK">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="WPS1-COMP_SPECIALIST_WEAPON__WHIP">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="WPS1-COMP_STUBBORN_DETERMINATION">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Very worn clothing of any standard and quality, Hair shirt, Flail or Whip, Cat o' nine tails"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Very worn clothing of any standard and quality">"1"</Item>
+<Item name="Hair shirt">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL/RULES-EQUIP_WEAPON_MELEE_WHIP">"1"</Item>
+<Item name="Cat o' nine tails">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_DUELLIST">"WPS1-WORK_CAT_BURGLAR"</Link>
+<Link name="RULES-WORK_CHARLATAN">"WPS1-WORK_CAT_BURGLAR"</Link>
+<Link name="RULES-WORK_NOBLE">"WPS1-WORK_CAT_BURGLAR"</Link>
+<Link name="WPS1-WORK_CAT_BURGLAR">"RULES-WORK_ASSASSIN"</Link>
+<Link name="WPS1-WORK_CAT_BURGLAR">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="WPS1-WORK_CAT_BURGLAR">"RULES-WORK_SPY"</Link>
+<Link name="WPS1-WORK_MASTER_THIEF">"WPS1-WORK_CAT_BURGLAR"</Link>
+<Link name="WPS1-WORK_MASTER_THIEF">"RULES-WORK_COUNTERFEITER"</Link>
+<Link name="WPS1-WORK_MASTER_THIEF">"RULES-WORK_FENCE"</Link>
+<Link name="WPS1-WORK_MASTER_THIEF">"RULES-WORK_MERCHANT"</Link>
+<Link name="WPS1-WORK_MASTER_THIEF">"RULES-WORK_LAWYER"</Link>
+<Link name="RULES-WORK_MARINE">"WPS1-WORK_HARPOONER"</Link>
+<Link name="RULES-WORK_PILOT">"WPS1-WORK_HARPOONER"</Link>
+<Link name="RULES-WORK_SEA_CAPTAIN">"WPS1-WORK_HARPOONER"</Link>
+<Link name="RULES-WORK_MATE">"WPS1-WORK_HARPOONER"</Link>
+<Link name="RULES-WORK_SEAMAN">"WPS1-WORK_HARPOONER"</Link>
+<Link name="RULES-WORK_SMUGGLER">"WPS1-WORK_HARPOONER"</Link>
+<Link name="WPS1-WORK_HARPOONER">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="WPS1-WORK_HARPOONER">"RULES-WORK_MATE"</Link>
+<Link name="WPS1-WORK_HARPOONER">"RULES-WORK_SLAVER"</Link>
+<Link name="RULES-WORK_ASSASSIN">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_BODYGUARD">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_DUELLIST">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_NOBLE">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_OUTLAW">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_SPY">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="RULES-WORK_THIEF">"WPS1-WORK_PROTECTRESS"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_ASSASSIN"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_BODYGUARD"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_DUELLIST"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_NOBLE"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_OUTLAW"</Link>
+<Link name="WPS1-WORK_PROTECTRESS">"RULES-WORK_SPY"</Link>
+<Link name="RULES-WORK_PIT_FIGHTER">"WPS1-WORK_TRAINER_HOUSE_CHAMPION"</Link>
+<Link name="RULES-WORK_BODYGUARD">"WPS1-WORK_TRAINER_HOUSE_CHAMPION"</Link>
+<Link name="WPS1-WORK_TRAINER_HOUSE_CHAMPION">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="WPS1-WORK_TRAINER_HOUSE_CHAMPION">"RULES-WORK_FREELANCE"</Link>
+<Link name="WPS1-WORK_TRAINER_HOUSE_CHAMPION">"RULES-WORK_BODYGUARD"</Link>
+<Link name="WPS1-WORK_TRAINER_HOUSE_CHAMPION">"WPS1-WORK_PIT_MASTER"</Link>
+<Link name="RULES-WORK_JUDICIAL_CHAMPION">"WPS1-WORK_PIT_MASTER"</Link>
+<Link name="WPS1-WORK_PIT_MASTER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="WPS1-WORK_PIT_MASTER">"RULES-WORK_DUELLIST"</Link>
+<Link name="WPS1-WORK_PIT_MASTER">"RULES-WORK_ASSASSIN"</Link>
+<Link name="RULES-WORK_INITIATE">"WPS1-WORK_CLERK"</Link>
+<Link name="RULES-WORK_SCRIBE">"WPS1-WORK_CLERK"</Link>
+<Link name="RULES-WORK_STUDENT">"WPS1-WORK_CLERK"</Link>
+<Link name="WPS1-WORK_CLERK">"RULES-WORK_CHARLATAN"</Link>
+<Link name="WPS1-WORK_CLERK">"RULES-WORK_INITIATE"</Link>
+<Link name="WPS1-WORK_CLERK">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="WPS1-WORK_CLERK">"RULES-WORK_SCRIBE"</Link>
+<Link name="WPS1-WORK_CLERK">"RULES-WORK_STUDENT"</Link>
+<Link name="WPS1-WORK_CLERK">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="RULES-WORK_CLERIC_1">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_EXPLORER">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_LAWYER">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_SCHOLAR">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_SCRIBE">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_STUDENT">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="RULES-WORK_WIZARD_1">"WPS1-WORK_LIBRARIAN"</Link>
+<Link name="WPS1-WORK_LIBRARIAN">"RULES-WORK_CHARLATAN"</Link>
+<Link name="WPS1-WORK_LIBRARIAN">"RULES-WORK_CLERIC_1"</Link>
+<Link name="WPS1-WORK_LIBRARIAN">"RULES-WORK_LAWYER"</Link>
+<Link name="WPS1-WORK_LIBRARIAN">"RULES-WORK_SCHOLAR"</Link>
+<Link name="WPS1-WORK_LIBRARIAN">"RULES-WORK_WIZARD_1"</Link>
+<Link name="RULES-WORK_AGITATOR">"WPS1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_INITIATE">"WPS1-WORK_FLAGELLANT"</Link>
+<Link name="RULES-WORK_BEGGAR">"WPS1-WORK_FLAGELLANT"</Link>
+<Link name="WPS1-WORK_FLAGELLANT">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="WPS1-WORK_FLAGELLANT">"RULES-WORK_INITIATE"</Link>
+<Link name="WPS1-WORK_FLAGELLANT">"RULES-WORK_CLERIC_1"</Link>
+<Link name="WPS1-WORK_FLAGELLANT">"RULES-WORK_TEMPLAR"</Link>
+<Link name="WPS1-WORK_FLAGELLANT">"RULES-WORK_WITCH_HUNTER"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

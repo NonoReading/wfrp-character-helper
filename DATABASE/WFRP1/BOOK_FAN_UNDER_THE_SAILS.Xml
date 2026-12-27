@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"UTS1"</CODE_BOOK>
+<BOOK>"BOOK FAN UNDER THE SAILS"</BOOK>
+<BOOKNAME>"FAN UNDER THE SAILS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made naval careers for Warhammer Fantasy Roleplay 1st Edition, from Under the Sails by Leif Ulrich Schrader (version 1.0, 2000). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="UTS1-COMP_OCEAN_LORE">
+<Description language="ENGLISH">"Ocean Lore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Skill>
+<Skill id="UTS1-COMP_PILOT_SHIP">
+<Description language="ENGLISH">"Pilot Ship"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"103"</Page>
+</Skill>
+<Skill id="UTS1-COMP_RIGGING">
+<Description language="ENGLISH">"Rigging"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"103"</Page>
+</Skill>
+<Skill id="UTS1-COMP_SHIP_BUILDING">
+<Description language="ENGLISH">"Ship Building"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Page>"104"</Page>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">
+<Description language="ENGLISH">"Seaman"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+<Page>"104"</Page>
+</Skill>
+<Skill id="UTS1-COMP_SPECIALIST_WEAPON__SHIP_ARTILLERY">
+<Description language="ENGLISH">"Ship Artillery"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+<Page>"96"</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="UTS1-WORK_BOATSWAIN">
+<Description language="ENGLISH">"Boatswain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Consume Alcohol, Ocean Lore, Pilot Ship, Rigging, Sailing, Scale Sheer Surface, Secret Language - Seaman, Ship Building, Specialist Weapon - Whip, Storytelling, Street Fighting, Swim (50 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_OCEAN_LORE">"100"</Skill>
+<Skill name="UTS1-COMP_PILOT_SHIP">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"100"</Skill>
+<Skill name="WPS1-COMP_SPECIALIST_WEAPON__WHIP">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"99"</Page>
+</Career>
+<Career id="UTS1-WORK_HELMSMAN">
+<Description language="ENGLISH">"Helmsman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Navigation, Sail, Secret Language - Seaman, Ocean Lore, Rigging, Row, Astronomy (50 %), Cartography (25 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_OCEAN_LORE">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_ASTRONOMY">"50"</Skill>
+<Skill name="RULES-COMP_CARTOGRAPHY">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jerkin, Hooded Coat"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Hooded Coat">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"99"</Page>
+</Career>
+<Career id="UTS1-WORK_CARPENTER">
+<Description language="ENGLISH">"Carpenter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Carpentry, Consume Alcohol, Rigging, Scroll Lore, Scale Sheer Surface, Secret Language - Seaman, Swim (75 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"75"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Carpentry Tools"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Carpentry Tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"99"</Page>
+</Career>
+<Career id="UTS1-WORK_OARSMAN">
+<Description language="ENGLISH">"Oarsman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge, Consume Alcohol, Row, Secret Language - Seaman, Street Fighting"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"100"</Page>
+</Career>
+<Career id="UTS1-WORK_OFFICER">
+<Description language="ENGLISH">"Officer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Consume Alcohol, Rigging, Sail, Secret Language - Seaman, Ship Building, Strike to Stun, Navigation (50 %), Pilot Ship (75 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"50"</Skill>
+<Skill name="UTS1-COMP_PILOT_SHIP">"75"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jerkin, Rapier"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"100"</Page>
+</Career>
+<Career id="UTS1-WORK_MIDSHIPMAN">
+<Description language="ENGLISH">"Midshipman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Rigging, Sail, Secret Language - Seaman, Ship Building (75 %), Navigation (25 %), Pilot Ship (25 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"75"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"25"</Skill>
+<Skill name="UTS1-COMP_PILOT_SHIP">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"100"</Page>
+</Career>
+<Career id="UTS1-WORK_OFFICER_OF_THE_TROOPS">
+<Description language="ENGLISH">"Officer of the Troops"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Disarm, Dodge Blow, Heraldry, Ride - Horse, Specialist Weapon - Two-handed Weapon, Specialist Weapon - Flail, Specialist Weapon - Parrying Weapon, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full Helmet, Mail Shirt, Shield, Grappling Hooks"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full Helmet">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"100"</Page>
+</Career>
+<Career id="UTS1-WORK_PIRATE">
+<Description language="ENGLISH">"Pirate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Dodge, Rigging, Row, Sail, Scale Sheer Surface, Secret Language - Seaman, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Sword, Leather Jerkin, Grappling Hooks"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"101"</Page>
+</Career>
+<Career id="UTS1-WORK_PIRATE_HUNTER">
+<Description language="ENGLISH">"Pirate Hunter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Consume Alcohol, Navigation, Pilot Ship, Rigging, Sail, Secret Language - Seaman, Ship Building, Speak Additional Language, Specialist Weapon - Fencing Sword, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"100"</Skill>
+<Skill name="UTS1-COMP_PILOT_SHIP">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FENCING_SWORD">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Weapon of choice, Mail Shirt, Grappling Hooks"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Weapon of choice">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"101"</Page>
+</Career>
+<Career id="UTS1-WORK_PIRATE_CAPTAIN">
+<Description language="ENGLISH">"Pirate Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Consume Alcohol, Navigation, Pilot Ship, Rigging, Sail, Secret Language - Seaman, Ship Building, Speak Additional Language, Specialist Weapon - Blunderbus, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="FIC1-COMP_NAVIGATION">"100"</Skill>
+<Skill name="UTS1-COMP_PILOT_SHIP">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="DSS-COMP_SPECIALIST_WEAPON__BLUNDERBUSS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jerkin, Jolly Roger, Blunderbus"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Jolly Roger">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_BLUNDERBUSS">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"101"</Page>
+</Career>
+<Career id="UTS1-WORK_PURSER">
+<Description language="ENGLISH">"Purser"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Evaluate, Haggle, Numismatic, Read/Write, Secret Language - Seaman, Super Numerate"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_SUPER_NUMERATE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Leather Jerkin, Prick and Cheque Book, Writing equipment"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="Prick and Cheque Book">"1"</Item>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"101"</Page>
+</Career>
+<Career id="UTS1-WORK_SAILOR">
+<Description language="ENGLISH">"Sailor"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge, Consume Alcohol, Rigging, Row, Sailing, Scale Sheer Surface, Secret Language - Seaman, Street Fighting, Strike Mighty Blow, Swim (25 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"101"</Page>
+</Career>
+<Career id="UTS1-WORK_SHIPS_GUNNER">
+<Description language="ENGLISH">"Ship's Gunner"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Secret Language - Seaman, Specialist Weapon - Bombard, Specialist Weapon - Firearms, Specialist Weapon - Ship's Artillery, Sailing, Scale Sheer Surface, Swim (50 %)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__ARTILLERY">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="UTS1-COMP_SPECIALIST_WEAPON__SHIP_ARTILLERY">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Pistol or Blunderbuss, Leather Jerkin"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_PISTOL/RULES-EQUIP_WEAPON_FIREARM_BLUNDERBUSS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"102"</Page>
+</Career>
+<Career id="UTS1-WORK_SHIPWRIGHT">
+<Description language="ENGLISH">"Shipwright"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Carpentry, Boat Building, Read/Write, Scroll Lore, Secret Language - Seaman, Ship Building"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCROLL_LORE">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+<Skill name="UTS1-COMP_SHIP_BUILDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Tools"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Tools">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"102"</Page>
+</Career>
+<Career id="UTS1-WORK_SURGEON">
+<Description language="ENGLISH">"Surgeon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Cure Disease, Heal Wounds, Manufacture Drugs, Prepare Poisons, Surgery"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+<Skill name="RULES-COMP_SURGERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Medical Instruments, Alcohol"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_MISC_TOOLS_MEDICAL_INSTRUMENTS">"1"</Item>
+<Item name="Alcohol">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"102"</Page>
+</Career>
+<Career id="UTS1-WORK_COOK">
+<Description language="ENGLISH">"Cook"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Cook, Rigging, Secret Language - Seaman"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="UTS1-COMP_RIGGING">"100"</Skill>
+<Skill name="UTS1-COMP_SECRET_LANGUAGE__SEAMAN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"assortment of knives, bottle of liquor"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="assortment of knives">"1"</Item>
+<Item name="bottle of liquor">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"99"</Page>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="UTS1-WORK_SAILOR">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="UTS1-WORK_PURSER">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="RULES-WORK_GUNNER">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="RULES-WORK_BOUNTY_HUNTER">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="UTS1-WORK_BOATSWAIN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="UTS1-WORK_BOATSWAIN">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_BOATSWAIN">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="UTS1-WORK_BOATSWAIN">"UTS1-WORK_PIRATE"</Link>
+<Link name="RULES-WORK_MERCENARY">"UTS1-WORK_HELMSMAN"</Link>
+<Link name="UTS1-WORK_SAILOR">"UTS1-WORK_HELMSMAN"</Link>
+<Link name="UTS1-WORK_HELMSMAN">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="UTS1-WORK_HELMSMAN">"UTS1-WORK_PIRATE"</Link>
+<Link name="UTS1-WORK_HELMSMAN">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"UTS1-WORK_CARPENTER"</Link>
+<Link name="RULES-WORK_ARTISAN">"UTS1-WORK_CARPENTER"</Link>
+<Link name="RULES-WORK_ENGINEER">"UTS1-WORK_CARPENTER"</Link>
+<Link name="UTS1-WORK_CARPENTER">"RULES-WORK_ARTISAN"</Link>
+<Link name="UTS1-WORK_CARPENTER">"UTS1-WORK_SHIPWRIGHT"</Link>
+<Link name="UTS1-WORK_CARPENTER">"RULES-WORK_ENGINEER"</Link>
+<Link name="UTS1-WORK_OARSMAN">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="UTS1-WORK_OARSMAN">"UTS1-WORK_COOK"</Link>
+<Link name="UTS1-WORK_OARSMAN">"RULES-WORK_MERCENARY"</Link>
+<Link name="UTS1-WORK_OARSMAN">"RULES-WORK_SOLDIER"</Link>
+<Link name="RULES-WORK_NOBLE">"UTS1-WORK_OFFICER"</Link>
+<Link name="UTS1-WORK_MIDSHIPMAN">"UTS1-WORK_OFFICER"</Link>
+<Link name="RULES-WORK_NAVIGATOR">"UTS1-WORK_OFFICER"</Link>
+<Link name="RULES-WORK_EXPLORER">"UTS1-WORK_OFFICER"</Link>
+<Link name="UTS1-WORK_OFFICER">"RULES-WORK_NOBLE"</Link>
+<Link name="UTS1-WORK_OFFICER">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="UTS1-WORK_OFFICER">"RULES-WORK_PILOT"</Link>
+<Link name="UTS1-WORK_OFFICER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UTS1-WORK_OFFICER">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_OFFICER">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="RULES-WORK_NOBLE">"UTS1-WORK_MIDSHIPMAN"</Link>
+<Link name="RULES-WORK_FREELANCE">"UTS1-WORK_MIDSHIPMAN"</Link>
+<Link name="RULES-WORK_MERCENARY">"UTS1-WORK_OFFICER_OF_THE_TROOPS"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"UTS1-WORK_OFFICER_OF_THE_TROOPS"</Link>
+<Link name="RULES-WORK_FREELANCE">"UTS1-WORK_OFFICER_OF_THE_TROOPS"</Link>
+<Link name="UTS1-WORK_OFFICER_OF_THE_TROOPS">"RULES-WORK_FREELANCE"</Link>
+<Link name="UTS1-WORK_OFFICER_OF_THE_TROOPS">"RULES-WORK_NOBLE"</Link>
+<Link name="UTS1-WORK_OFFICER_OF_THE_TROOPS">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="UTS1-WORK_COOK">"UTS1-WORK_PIRATE"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="UTS1-WORK_PIRATE">"RULES-WORK_FOOTPAD"</Link>
+<Link name="UTS1-WORK_PIRATE">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="UTS1-WORK_PIRATE">"RULES-WORK_OUTLAW"</Link>
+<Link name="UTS1-WORK_PIRATE">"RULES-WORK_RACONTEUR"</Link>
+<Link name="UTS1-WORK_PIRATE">"RULES-WORK_SMUGGLER"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_SAILOR"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_OARSMAN"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_HELMSMAN"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_COOK"</Link>
+<Link name="RULES-WORK_BOUNTY_HUNTER">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="RULES-WORK_MERCENARY">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_HELMSMAN">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_PIRATE">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"UTS1-WORK_PIRATE_HUNTER"</Link>
+<Link name="UTS1-WORK_PIRATE_HUNTER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="UTS1-WORK_PIRATE_HUNTER">"RULES-WORK_MARINE"</Link>
+<Link name="UTS1-WORK_PIRATE_HUNTER">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="UTS1-WORK_PIRATE_HUNTER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="RULES-WORK_SEA_CAPTAIN">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"UTS1-WORK_OFFICER"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_FOOTPAD"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_OUTLAW"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_RACONTEUR"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"RULES-WORK_SMUGGLER"</Link>
+<Link name="RULES-WORK_MERCHANT">"UTS1-WORK_PURSER"</Link>
+<Link name="UTS1-WORK_PURSER">"RULES-WORK_EXPLORER"</Link>
+<Link name="UTS1-WORK_PURSER">"RULES-WORK_MERCHANT"</Link>
+<Link name="UTS1-WORK_SAILOR">"RULES-WORK_MERCENARY"</Link>
+<Link name="UTS1-WORK_SAILOR">"RULES-WORK_SOLDIER"</Link>
+<Link name="UTS1-WORK_SAILOR">"UTS1-WORK_COOK"</Link>
+<Link name="RULES-WORK_MARINE">"UTS1-WORK_SHIPS_GUNNER"</Link>
+<Link name="UTS1-WORK_SAILOR">"UTS1-WORK_SHIPS_GUNNER"</Link>
+<Link name="UTS1-WORK_SHIPS_GUNNER">"RULES-WORK_GUNNER"</Link>
+<Link name="UTS1-WORK_SHIPS_GUNNER">"UTS1-WORK_BOATSWAIN"</Link>
+<Link name="UTS1-WORK_SHIPS_GUNNER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UTS1-WORK_SHIPS_GUNNER">"UTS1-WORK_PIRATE"</Link>
+<Link name="RULES-WORK_ARTISAN">"UTS1-WORK_SHIPWRIGHT"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"UTS1-WORK_SHIPWRIGHT"</Link>
+<Link name="RULES-WORK_ENGINEER">"UTS1-WORK_SHIPWRIGHT"</Link>
+<Link name="UTS1-WORK_SHIPWRIGHT">"RULES-WORK_MERCHANT"</Link>
+<Link name="UTS1-WORK_SHIPWRIGHT">"RULES-WORK_ARTISAN"</Link>
+<Link name="UTS1-WORK_SHIPWRIGHT">"RULES-WORK_ENGINEER"</Link>
+<Link name="RULES-WORK_PHYSICIAN">"UTS1-WORK_SURGEON"</Link>
+<Link name="RULES-WORK_PHYSICIANS_STUDENT">"UTS1-WORK_SURGEON"</Link>
+<Link name="UTS1-WORK_SURGEON">"RULES-WORK_PHYSICIAN"</Link>
+<Link name="RULES-WORK_HERBALIST">"UTS1-WORK_COOK"</Link>
+<Link name="RULES-WORK_PEDLAR">"UTS1-WORK_COOK"</Link>
+<Link name="UTS1-WORK_COOK">"RULES-WORK_SOLDIER"</Link>
+<Link name="UTS1-WORK_COOK">"UTS1-WORK_SAILOR"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

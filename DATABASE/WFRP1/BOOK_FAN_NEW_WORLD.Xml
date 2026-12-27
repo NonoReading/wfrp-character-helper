@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NWO1"</CODE_BOOK>
+<BOOK>"BOOK FAN NEW WORLD"</BOOK>
+<BOOKNAME>"FAN NEW WORLD"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made Ikadian careers and race for Warhammer Fantasy Roleplay 1st Edition, from New World by Alfred Nunez. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="NWO1-COMP_CANOE_BUILDING">
+<Description language="ENGLISH">"Canoe Building"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_FARMING">
+<Description language="ENGLISH">"Farming"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_FORAGE">
+<Description language="ENGLISH">"Forage (NWO1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_RITUAL_DANCE">
+<Description language="ENGLISH">"Ritual Dance"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_STONECRAFT">
+<Description language="ENGLISH">"Stonecraft"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_TANNING">
+<Description language="ENGLISH">"Tanning"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_TRIBAL_LORE">
+<Description language="ENGLISH">"Tribal Lore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_WEAVING">
+<Description language="ENGLISH">"Weaving"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NWO1-COMP_WOODCRAFT">
+<Description language="ENGLISH">"Woodcraft"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="NWO1-COMP_SECRET_SIGNS__TRIBAL">
+<Description language="ENGLISH">"Tribal"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="NWO1-COMP_SECRET_SIGNS__TRIBAL_SCOUT">
+<Description language="ENGLISH">"Tribal Scout"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="NWO1-COMP_SPECIALIST_WEAPON__COUP_STICK">
+<Description language="ENGLISH">"Coup Stick"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="NWO1-WORK_IKADIAN_BRAVE">
+<Description language="ENGLISH">"Brave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care-Dog, Animal Care-Horse (Buffalo Lands and Skyreach Ikadians), Canoe Building (except Buffalo Lands, Mojan Desert, and Southern Skyreach Ikadians), Concealment Rural, Disarm, Dodge Blow, Fish (except Buffalo Lands and Mojan Desert Ikadians), Follow Trail, Game Hunting, Marksmanship, Orientation, Ride-Horse (Buffalo Lands and Skyreach Ikadians), Ritual Dance, River Lore, Row (except Buffalo Lands, Mojan Desert, and Southern Skyreach Ikadians), Scale Sheer Surface, Secret Signs-Tribal, Set Trap, Silent Move Rural, Specialist Weapon-Throwing Axe, Stonecraft, Swim (except Buffalo Lands, Mojan Desert, and Southern Skyreach Ikadians), Woodcraft"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="NWO1-COMP_CANOE_BUILDING">"0"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FISH">"0"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"0"</Skill>
+<Skill name="NWO1-COMP_RITUAL_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_RIVER_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"0"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="NWO1-COMP_SECRET_SIGNS__TRIBAL">"100"</Skill>
+<Skill name="RULES-COMP_SET_TRAP">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__THROWING_WEAPONS">"100"</Skill>
+<Skill name="NWO1-COMP_STONECRAFT">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"0"</Skill>
+<Skill name="NWO1-COMP_WOODCRAFT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_HEALER">
+<Description language="ENGLISH">"Healer (Shaman's Apprentice)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cure Disease, Evaluate, Heal Wounds, Herb Lore, Identify Plant, Manufacture Drugs (Herbal), Ride-Horse (Buffalo Lands and Skyreach Ikadians), Swim (except Buffalo Lands, Mojan Desert, and Southern Skyreach Ikadians)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_DRUGS">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"0"</Skill>
+<Skill name="RULES-COMP_SWIM">"0"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_HEARTHTENDER">
+<Description language="ENGLISH">"Hearthtender"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Art, Carpentry, Charm, Cook, Etiquette, Evaluate, Farming, Forage, Gem Cutting (southern Skyreach Ikadians), Haggle, Heal Wounds, Herb Lore, Identify Plant, Ride-Horse (Buffalo Lands and Skyreach Ikadians), Ritual Dance, Story Telling, Tailor, Tanning, Swim (except Buffalo Lands, Mojan Desert, and Southern Skyreach Ikadians), Weaving"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="NWO1-COMP_FARMING">"100"</Skill>
+<Skill name="NWO1-COMP_FORAGE">"100"</Skill>
+<Skill name="RULES-COMP_GEM_CUTTING">"0"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"0"</Skill>
+<Skill name="NWO1-COMP_RITUAL_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_TAILOR">"100"</Skill>
+<Skill name="NWO1-COMP_TANNING">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"0"</Skill>
+<Skill name="NWO1-COMP_WEAVING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_COUNCIL_MEMBER">
+<Description language="ENGLISH">"Council Member (Chief)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Etiquette, History-Tribal, Law-Tribal, Public Speaking, Story Telling, Tribal Lore"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="NWO1-COMP_TRIBAL_LORE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_SCOUT">
+<Description language="ENGLISH">"Scout (NWO1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Mimic (Animal sounds only), Secret Signs-Tribal Scout, Shadowing, Spot Trap, Trick Riding (Buffalo Lands and Skyreach Ikadians)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MIMIC">"100"</Skill>
+<Skill name="NWO1-COMP_SECRET_SIGNS__TRIBAL_SCOUT">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"0"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_SHAMAN_1">
+<Description language="ENGLISH">"Ikadian Shaman, level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"1"</Level>
+<MagicSchool>"Ikadian Shaman"</MagicSchool>
+<EntryCost>"100"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells- Level 1, Dowsing (Buffalo Lands and Mojan Desert Ikadians), History-Tribal, Law-Tribal, Magical Sense, Meditation, Public Speaking, Ritual Dance, Story Telling, Tribal Lore"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_DOWSING">"0"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_MEDITATION">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="NWO1-COMP_RITUAL_DANCE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="NWO1-COMP_TRIBAL_LORE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_SHAMAN_2">
+<Description language="ENGLISH">"Ikadian Shaman, level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"2"</Level>
+<MagicSchool>"Ikadian Shaman"</MagicSchool>
+<EntryCost>"200"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells- Level 2, Charm Animal, Divination, Evaluate, Magical Awareness, Surgery (Treat Heavy Wounds, Stop Wound Loss, Set Broken/Dislocated Limbs, and Accelerate Recovery only)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_DIVINING">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_SURGERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_SHAMAN_3">
+<Description language="ENGLISH">"Ikadian Shaman, level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"3"</Level>
+<MagicSchool>"Ikadian Shaman"</MagicSchool>
+<EntryCost>"300"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells- Level 3, Daemon Lore, Identify Magical Artifact"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_SHAMAN_4">
+<Description language="ENGLISH">"Ikadian Shaman, level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"4"</Level>
+<MagicSchool>"Ikadian Shaman"</MagicSchool>
+<EntryCost>"400"</EntryCost>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells- Level 4, Manufacture Potions, Prepare Poison"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_POTIONS">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_WAR_CHIEF">
+<Description language="ENGLISH">"War Chief"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Story Telling, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="NWO1-WORK_IKADIAN_WARRIOR">
+<Description language="ENGLISH">"Warrior"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Specialist Weapon-Coup Stick (Buffalo Land Ikadians), Specialist Weapon-Firearms (Eastern Woodland and Buffalo Land Ikadians), Specialist Weapon-Lance (Buffalo Land Ikadians), Street Fighting, Strike Mighty Blow, Strike to Stun, Torture, Wrestling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="NWO1-COMP_SPECIALIST_WEAPON__COUP_STICK">"0"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"0"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"0"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_TORTURE">"100"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="NWO1-WORK_IKADIAN_BRAVE">"NWO1-WORK_IKADIAN_HEALER"</Link>
+<Link name="NWO1-WORK_IKADIAN_BRAVE">"NWO1-WORK_IKADIAN_SCOUT"</Link>
+<Link name="NWO1-WORK_IKADIAN_BRAVE">"NWO1-WORK_IKADIAN_WARRIOR"</Link>
+<Link name="NWO1-WORK_IKADIAN_HEALER">"NWO1-WORK_IKADIAN_SHAMAN_1"</Link>
+<Link name="NWO1-WORK_IKADIAN_HEARTHTENDER">"NWO1-WORK_IKADIAN_HEALER"</Link>
+<Link name="NWO1-WORK_IKADIAN_HEARTHTENDER">"NWO1-WORK_IKADIAN_BRAVE"</Link>
+<Link name="NWO1-WORK_IKADIAN_SCOUT">"NWO1-WORK_IKADIAN_WARRIOR"</Link>
+<Link name="NWO1-WORK_IKADIAN_SHAMAN_1">"NWO1-WORK_IKADIAN_SHAMAN_2"</Link>
+<Link name="NWO1-WORK_IKADIAN_SHAMAN_2">"NWO1-WORK_IKADIAN_SHAMAN_3"</Link>
+<Link name="NWO1-WORK_IKADIAN_SHAMAN_3">"NWO1-WORK_IKADIAN_SHAMAN_4"</Link>
+<Link name="NWO1-WORK_IKADIAN_WAR_CHIEF">"NWO1-WORK_IKADIAN_COUNCIL_MEMBER"</Link>
+<Link name="NWO1-WORK_IKADIAN_WARRIOR">"NWO1-WORK_IKADIAN_COUNCIL_MEMBER"</Link>
+<Link name="NWO1-WORK_IKADIAN_WARRIOR">"NWO1-WORK_IKADIAN_WAR_CHIEF"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_MAGIC_POINT_GAIN_V1>
+<Gain>
+<Race>"ALL"</Race>
+<Career>"NWO1-WORK_IKADIAN_SHAMAN"</Career>
+<Dice>"2D8"</Dice>
+</Gain>
+</DATA_MAGIC_POINT_GAIN_V1>
+<DATA_SPECIE>
+<Specie id="NWO1-RACE_IKADIAN">
+<Description language="ENGLISH">"Human (Ikadian)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+</Specie>
+</DATA_SPECIE>
+<DATA_CAREER_ROLL>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_BRAVE">"100"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_BRAVE">"50"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_HEARTHTENDER">"50"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_BRAVE">"50"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_HEARTHTENDER">"50"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_HEALER">"100"</Career>
+</Entry>
+</DATA_CAREER_ROLL>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_BRAVE">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_HEALER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_HEARTHTENDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_COUNCIL_MEMBER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_SCOUT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_SHAMAN_1">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_SHAMAN_2">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_SHAMAN_3">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_SHAMAN_4">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_WAR_CHIEF">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Career name="NWO1-WORK_IKADIAN_WARRIOR">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SKILL_ROLL_V1>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"10"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEET_FOOTED">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"9"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LINGUISTICS">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LUCK">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"10"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEET_FOOTED">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"9"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LINGUISTICS">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LUCK">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"10"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEET_FOOTED">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"9"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LINGUISTICS">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LUCK">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"10"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_FLEET_FOOTED">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"9"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LINGUISTICS">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_LUCK">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"6"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"7"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"8"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"NWO1-RACE_IKADIAN"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"7"</Skill>
+</Entry>
+</DATA_SKILL_ROLL_V1>
+</DATA_BOOK>

@@ -1,0 +1,1243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"STSW"</CODE_BOOK>
+<BOOK>"BOOK STS WEAPONS"</BOOK>
+<BOOKNAME>"WFRP WEAPONS AND ARMOUR - STRIKE-TO-STUN - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DATA_WEAPON>
+<Weapon id="STSW-COMB_V2_ARMING_SWORD">
+<Description language="ENGLISH">"Arming Sword (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"19CO 10PA"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_BARDICHE">
+<Description language="ENGLISH">"Bardiche (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"8CO"</Price>
+<Encumbrance>"170"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Fast or Impact), Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_BATTLE_AXE">
+<Description language="ENGLISH">"Battle Axe (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"7CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced, Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_BEC_DE_CORBIN">
+<Description language="ENGLISH">"Bec de Corbin (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"13CO"</Price>
+<Encumbrance>"140"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Fast or Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_BILL">
+<Description language="ENGLISH">"Bill (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"7CO 6PA"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Hook, (Fast or Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_FALCHION">
+<Description language="ENGLISH">"Falchion (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"14CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_BUCKLER">
+<Description language="ENGLISH">"Buckler (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Off-Hand"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_CESTUS">
+<Description language="ENGLISH">"Cestus (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_CLUB">
+<Description language="ENGLISH">"Club (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_CROWBILL">
+<Description language="ENGLISH">"Crowbill (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"8CO"</Price>
+<Encumbrance>"70"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_CUTLASS">
+<Description language="ENGLISH">"Cutlass (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"17CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_DAGGER">
+<Description language="ENGLISH">"Dagger (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_DEMILANCE">
+<Description language="ENGLISH">"Demilance (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"1CO 10PA"</Price>
+<Encumbrance>"160"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_CAVALRY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_JANBIYA">
+<Description language="ENGLISH">"Janbiya (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"6CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_FLAIL">
+<Description language="ENGLISH">"Flail (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_FOIL">
+<Description language="ENGLISH">"Foil (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_GLAIVE">
+<Description language="ENGLISH">"Glaive (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"8CO"</Price>
+<Encumbrance>"160"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: (Fast or Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_GREAT_AXE">
+<Description language="ENGLISH">"Great Axe (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"22CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Unbalanced, Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_GREAT_SWORD">
+<Description language="ENGLISH">"Great Sword (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"35CO"</Price>
+<Encumbrance>"180"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_HALBERD">
+<Description language="ENGLISH">"Halberd (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"13CO"</Price>
+<Encumbrance>"140"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Fast or Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_HAMMER_WHITE_WOLF">
+<Description language="ENGLISH">"Hammer, White Wolf (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"12CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_WHITE_WOLF"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_HATCHET_WOOD">
+<Description language="ENGLISH">"Hatchet, Wood (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"16PA"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced, Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_HORSEMAN_S_AXE">
+<Description language="ENGLISH">"Horseman's Axe (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"9CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_IMPROVISED">
+<Description language="ENGLISH">"Improvised (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"Varies"</Price>
+<Encumbrance>"Varies"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Varies"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_KHOPESH">
+<Description language="ENGLISH">"Khopesh (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"12CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_KNIFE">
+<Description language="ENGLISH">"Knife (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"15PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_KNUCKLE_DUSTER">
+<Description language="ENGLISH">"Knuckle Duster (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_LANCE">
+<Description language="ENGLISH">"Lance (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"2CO 10PA"</Price>
+<Encumbrance>"180"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_CAVALRY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_LONG_AXE">
+<Description language="ENGLISH">"Long Axe (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"9CO"</Price>
+<Encumbrance>"170"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_LONGSWORD">
+<Description language="ENGLISH">"Longsword (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"29CO 5PA"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_MACE">
+<Description language="ENGLISH">"Mace (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"9CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_MAIN_GAUCHE">
+<Description language="ENGLISH">"Main Gauche (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Off-Hand"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_MILITARY_HAMMER">
+<Description language="ENGLISH">"Military Hammer (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"7CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_MORNINGSTAR">
+<Description language="ENGLISH">"Morningstar (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"14CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_PARTIZAN">
+<Description language="ENGLISH">"Partizan (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"13CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Fast or Impact)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_PICK">
+<Description language="ENGLISH">"Pick (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"8CO 10PA"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_PIKE">
+<Description language="ENGLISH">"Pike (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"2CO 16PA"</Price>
+<Encumbrance>"240"</Encumbrance>
+<Quality>"RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_POLEAXE">
+<Description language="ENGLISH">"Poleaxe (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"12CO"</Price>
+<Encumbrance>"160"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: (Fast or Impact), Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_QUARTERSTAFF">
+<Description language="ENGLISH">"Quarterstaff (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"3PA"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_FAST,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_RAPIER">
+<Description language="ENGLISH">"Rapier (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SAP">
+<Description language="ENGLISH">"Sap (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"4PA"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SCIMITAR">
+<Description language="ENGLISH">"Scimitar (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"19CO 10PA"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_HEATER">
+<Description language="ENGLISH">"Shield, Heater (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"7CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Cover"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_KITE">
+<Description language="ENGLISH">"Shield, Kite (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"7CO 4PA"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Cover"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_LARGE_ROUND">
+<Description language="ENGLISH">"Shield, Large Round (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"9CO 12PA"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Cover"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_SPIKED">
+<Description language="ENGLISH">"Shield, Spiked (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"5CO 8PA"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_TARGET">
+<Description language="ENGLISH">"Shield, Target (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"4CO 4PA"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHIELD_TOWER_PAVISE">
+<Description language="ENGLISH">"Shield, Tower (Pavise) (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-5"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"9CO 12PA"</Price>
+<Encumbrance>"160"</Encumbrance>
+<Quality>"RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced, Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SHORTSWORD">
+<Description language="ENGLISH">"Shortsword (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"14CO 12PA 6SB"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SPEAR_ELVEN">
+<Description language="ENGLISH">"Spear, Elven (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_BALANCED,RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SPEAR_LONG">
+<Description language="ENGLISH">"Spear, Long (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"2CO 12PA 6SB"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SPEAR_SHORT">
+<Description language="ENGLISH">"Spear, Short (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"1CO 15PA"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unwieldy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SICKLE">
+<Description language="ENGLISH">"Sickle (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"2CO 5PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_STILETTO">
+<Description language="ENGLISH">"Stiletto (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"6CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Note>"Other qualities: Off-Hand"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_SWORD_BREAKER">
+<Description language="ENGLISH">"Sword-breaker (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"5CO 10PA"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Off-Hand"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_TRIDENT">
+<Description language="ENGLISH">"Trident (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-COMB_V2_WARHAMMER">
+<Description language="ENGLISH">"Warhammer (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_ARQUEBUS_FIREARM">
+<Description language="ENGLISH">"Arquebus (Firearm) (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"100CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BLUNDERBUSS">
+<Description language="ENGLISH">"Blunderbuss (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"16/-"</Reach>
+<Price>"40CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_SHRAPNEL,RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"3 Full"</Reload>
+<Note>"Other qualities: Gun | Damage: -1"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BOLA">
+<Description language="ENGLISH">"Bola (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"7PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Pummelling or Snare"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BOW_ELF">
+<Description language="ENGLISH">"Bow, Elf (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+5"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"48/96"</Reach>
+<Price>"60CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_BOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BOW_KISLEVITE">
+<Description language="ENGLISH">"Bow, Kislevite (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"34/68"</Reach>
+<Price>"15CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_BOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BOW_LONG">
+<Description language="ENGLISH">"Bow, Long (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"36/72"</Reach>
+<Price>"15CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_BOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_BOW_HUNTING">
+<Description language="ENGLISH">"Bow, Hunting (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"11CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_CROSSBOW_GOAT_S_FOOT">
+<Description language="ENGLISH">"Crossbow, Goat's Foot (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"30/60"</Reach>
+<Price>"16CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_CROSSBOW_CRANEQUIN">
+<Description language="ENGLISH">"Crossbow, Cranequin (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"38/76"</Reach>
+<Price>"32CO"</Price>
+<Encumbrance>"160"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"1½ Full"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_CROSSBOW_WINDLASS">
+<Description language="ENGLISH">"Crossbow, Windlass (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"40/80"</Reach>
+<Price>"64CO"</Price>
+<Encumbrance>"240"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_CROSSBOW"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_CROSSBOW_PISTOL">
+<Description language="ENGLISH">"Crossbow, Pistol (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"12CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_CROSSBOW"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_DART">
+<Description language="ENGLISH">"Dart (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"2CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_DUCKFOOT">
+<Description language="ENGLISH">"Duckfoot (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"16/-"</Reach>
+<Price>"120CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_EXPERIMENTAL,RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENGINEERING"</Type>
+<Reload>"4 Full"</Reload>
+<Note>"Other qualities: Gun | Damage: -1"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_DUELLING_PISTOL">
+<Description language="ENGLISH">"Duelling Pistol (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"12/24"</Reach>
+<Price>"150CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_FRANSICA_AXE">
+<Description language="ENGLISH">"Fransica (Axe) (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_HARPOON">
+<Description language="ENGLISH">"Harpoon (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"1CO 6PA"</Price>
+<Encumbrance>"70"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_HENRICUS_SALUS">
+<Description language="ENGLISH">"Henricus Salus (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"175CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_EXPERIMENTAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENGINEERING"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_HOCHLAND_LONG_RIFLE">
+<Description language="ENGLISH">"Hochland Long Rifle (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"48/96"</Reach>
+<Price>"200CO"</Price>
+<Encumbrance>"250"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENGINEERING"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_IMPROVISED">
+<Description language="ENGLISH">"Improvised (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_ABUNDANT"</Availability>
+<Reach>"6/-"</Reach>
+<Price>"Varies"</Price>
+<Encumbrance>"Varies"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_JAVELIN">
+<Description language="ENGLISH">"Javelin (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"1CO 5PA"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_JEZZAIL">
+<Description language="ENGLISH">"Jezzail (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"24/72"</Reach>
+<Price>"250CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_LASSO">
+<Description language="ENGLISH">"Lasso (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"1CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_NET_FIGHTING">
+<Description language="ENGLISH">"Net, Fighting (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"1CO 10PA"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_PIKE_GUN">
+<Description language="ENGLISH">"Pike Gun (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"80CO"</Price>
+<Encumbrance>"250"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun, Unbalanced"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_PISTOL">
+<Description language="ENGLISH">"Pistol (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"60CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_REPEATER_CROSSBOW">
+<Description language="ENGLISH">"Repeater Crossbow (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"120CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_CROSSBOW"</Type>
+<Reload>"1 Full"</Reload>
+<Note>"Other qualities: (Armour Piercing or Precise)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_REPEATER_HANDGUN">
+<Description language="ENGLISH">"Repeater Handgun (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"300CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_EXPERIMENTAL,RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_REPEATER_PISTOL">
+<Description language="ENGLISH">"Repeater Pistol (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"250CO"</Price>
+<Encumbrance>"70"</Encumbrance>
+<Quality>"RULES-WEAPQ_EXPERIMENTAL,RULES-WEAPQ_SPECIAL"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"2 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_SLING">
+<Description language="ENGLISH">"Sling (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"2PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SLING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_STAFF_SLING">
+<Description language="ENGLISH">"Staff Sling (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"6PA"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SLING"</Type>
+<Reload>"Full"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_SWIVEL_GUN">
+<Description language="ENGLISH">"Swivel Gun (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"24/72"</Reach>
+<Price>"200CO"</Price>
+<Encumbrance>"500"</Encumbrance>
+<Quality>"RULES-WEAPQ_EXPERIMENTAL"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_GUNPOWDER"</Type>
+<Reload>"4 Full"</Reload>
+<Note>"Other qualities: Gun"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_TABURI_THROWING_KNIFE">
+<Description language="ENGLISH">"Taburi (Throwing Knife) (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"12/-"</Reach>
+<Price>"4CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_THROWING_HAMMER">
+<Description language="ENGLISH">"Throwing Hammer (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"8CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_WHIP">
+<Description language="ENGLISH">"Whip (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"6/-"</Reach>
+<Price>"15PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="STSW-PROJ_V2_SPEAR_SHORT">
+<Description language="ENGLISH">"Spear, Short (STS)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"7/-"</Reach>
+<Price>"1CO 15PA"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Page>"1"</Page>
+</Weapon>
+</DATA_WEAPON>
+</DATA_BOOK>

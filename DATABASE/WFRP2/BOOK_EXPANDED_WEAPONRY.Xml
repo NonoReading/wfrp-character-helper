@@ -1,0 +1,1911 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"EXWP"</CODE_BOOK>
+<BOOK>"BOOK EXPANDED WEAPONRY"</BOOK>
+<BOOKNAME>"EXPANDED WFRP2 WEAPONRY - MELEE AND MISSILE - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"This document is completely unofficial and in no way endorsed by Games Workshop Limited. Warhammer Fantasy Roleplay, the Warhammer Fantasy Roleplay logo, WFRP, Chaos, the Chaos device, the Chaos logo, Citadel, Citadel Device, Darkblade, 'Eavy Metal, Forge World, Games Workshop, Games Workshop logo, Golden Demon, Great Unclean One, GW, the Hammer of Sigmar logo, Horned Rat logo, Keeper of Secrets, Khemri, Khorne, the Khorne logo, Lord of Change, Nurgle, the Nurgle logo, Skaven, the Skaven symbol device, Slaanesh, the Slaanesh logo, Tomb Kings, Tzeentch, the Tzeentch logo, Warhammer, Warhammer World logo, White Dwarf, the White Dwarf logo, and all associated marks, names, races, race insignia, characters, vehicles, locations, units, artefacts, illustrations and images from the Warhammer world are either ®, TM and/or © Copyright Games Workshop Ltd 2000-2015, variably registered in the UK and other countries around the world."</DISCLAIMER>
+<DATA_WEAPON>
+<Weapon id="EXWP-COMB_V2_HAND_BEARDED_THROWING_AXE">
+<Description language="ENGLISH">"Hand/Bearded/Throwing Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_HAND_BEARDED_THROWING_AXE_THROWN">
+<Description language="ENGLISH">"Hand/Bearded/Throwing Axe (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_BATTLE_AXE">
+<Description language="ENGLISH">"Battle Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"6CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GREAT_AXE">
+<Description language="ENGLISH">"Great Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"12CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_ELVEN_BATTLE_AXES">
+<Description language="ENGLISH">"Elven Battle-Axes (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L, Best, Elven, Notes: Elven"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_AXE">
+<Description language="ENGLISH">"Huge Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_AXE">
+<Description language="ENGLISH">"Giant Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+4"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"600"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_DAGGER_DIRK_KNIFE_STILETTO">
+<Description language="ENGLISH">"Dagger/Dirk/Knife/Stiletto (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_DAGGER_DIRK_KNIFE_STILETTO_THROWN">
+<Description language="ENGLISH">"Dagger/Dirk/Knife/Stiletto (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"6/12"</Reach>
+<Price>"1CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size T/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MAIN_GAUCHE">
+<Description language="ENGLISH">"Main Gauche (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"4CO"</Price>
+<Encumbrance>"15"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Size S/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SWORD_BREAKER">
+<Description language="ENGLISH">"Sword-breaker (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Size S/Sh, Special (Break)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_FOIL">
+<Description language="ENGLISH">"Foil (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"18CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Note>"Other qualities: Size S"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHORT_SWORD_MACHETE">
+<Description language="ENGLISH">"Short Sword/Machete (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"11CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SCIMITAR_IND_TULWAR">
+<Description language="ENGLISH">"Scimitar/Ind Tulwar (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Special (Quick), Notes: Araby/Ind"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_RAPIER">
+<Description language="ENGLISH">"Rapier (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"18CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SABRE">
+<Description language="ENGLISH">"Sabre (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"16CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FENCING"</Type>
+<Note>"Other qualities: Size M, Special (Cavalry)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_LONG_SWORD_BROADSWORD_CUTLASS">
+<Description language="ENGLISH">"Long Sword/Broadsword/Cutlass (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"14CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_FALCHION">
+<Description language="ENGLISH">"Falchion (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"14CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CLAYMORE_BASTARD_SWORD">
+<Description language="ENGLISH">"Claymore/Bastard Sword (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"30CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L, 1h: Slow, Special (1-h), 2h: Impact, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GREAT_SWORD_GREAT_SCIMITAR">
+<Description language="ENGLISH">"Great Sword/Great Scimitar (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"35CO"</Price>
+<Encumbrance>"280"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PRECISE,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PUNCH_DAGGER">
+<Description language="ENGLISH">"Punch Dagger (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Encumbrance>"15"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Notes: Oriental / (Skaven)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_KUKRI">
+<Description language="ENGLISH">"Kukri (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Notes: Oriental"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CATHAYAN_NIPPON_BLADE_JITTE_SAI">
+<Description language="ENGLISH">"Cathayan/Nippon Blade (Jitte/Sai) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_BALANCED,RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_PARRYING"</Type>
+<Note>"Other qualities: Size S/Sh, Good, Notes: Oriental"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CATHAYAN_NIPPON_SHORT_SWORD_WAKIZASHI">
+<Description language="ENGLISH">"Cathayan/Nippon Short Sword (Wakizashi) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"25"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S, Good, Notes: Oriental"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_WOOD_ELF_HUNTING_KNIVES">
+<Description language="ENGLISH">"Wood Elf Hunting Knives (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Sh, Best, Elven, Notes: Elven"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_WOOD_ELF_SAEARATH_SWORDS">
+<Description language="ENGLISH">"Wood Elf Saearath (Swords) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Best, Elven, Special (Saearath), Notes: Elven"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_KHOPESH">
+<Description language="ENGLISH">"Khopesh (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Special (Khopesh), Notes: Khemri"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CATHAYAN_NIPPON_SWORD_KATANA">
+<Description language="ENGLISH">"Cathayan/Nippon Sword (Katana) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"45"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size M, Good, Special (Oriental), Notes: Oriental | Damage: SB(+1)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_ORC_CHOPPA">
+<Description language="ENGLISH">"Orc Choppa (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Encumbrance>"150"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORC_CHOPPA"</Type>
+<Note>"Other qualities: Size L, Special (Choppa), Notes: Orc | Damage: SB(+1)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_BIG_ORC_CHOPPA">
+<Description language="ENGLISH">"Big Orc Choppa (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Encumbrance>"300"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORC_CHOPPA"</Type>
+<Note>"Other qualities: Size L, Special (Big choppa), Notes: Orc | Damage: SB+1(+2)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_SWORD">
+<Description language="ENGLISH">"Huge Sword (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"560"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PRECISE,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_SWORD">
+<Description language="ENGLISH">"Giant Sword (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"840"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PRECISE,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GAUNTLET_KNUCKLE_DUSTER">
+<Description language="ENGLISH">"Gauntlet/Knuckle-duster (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CLUB_CUDGEL_BILLY_CLUB">
+<Description language="ENGLISH">"Club/Cudgel/Billy Club (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_LIGHT_THROWING_HAMMER">
+<Description language="ENGLISH">"Light/Throwing Hammer (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_LIGHT_THROWING_HAMMER_THROWN">
+<Description language="ENGLISH">"Light/Throwing Hammer (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"5CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MACE_HAMMER_WARHAMMER">
+<Description language="ENGLISH">"Mace/Hammer/Warhammer (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"7CO"</Price>
+<Encumbrance>"70"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GREAT_MACE_GREAT_HAMMER_GREAT_WARHAMMER_MAUL">
+<Description language="ENGLISH">"Great Mace/Great Hammer/Great Warhammer/Maul (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"300"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_WHITE_WOLF_HAMMER">
+<Description language="ENGLISH">"White Wolf Hammer (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"40CO"</Price>
+<Encumbrance>"300"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_WHITE_WOLF"</Type>
+<Note>"Other qualities: Size L, Best, Special (Wolf) | Damage: SB+1(+2)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_MACE_HUGE_HAMMER_HUGE_MAUL">
+<Description language="ENGLISH">"Huge Mace/Huge Hammer/Huge Maul (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"600"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_MACE_GIANT_HAMMER_GIANT_MAUL">
+<Description language="ENGLISH">"Giant Mace/Giant Hammer/Giant Maul (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"900"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_LIGHT_FLAIL_MORNINGSTAR">
+<Description language="ENGLISH">"Light Flail/Morningstar (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SPIKED_CHAIN">
+<Description language="ENGLISH">"Spiked Chain (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size L/Lo, Knock"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HEAVY_FLAIL">
+<Description language="ENGLISH">"Heavy Flail (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"95"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size L"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CATHAYAN_NIPPON_CHAIN_NUNCHAKU">
+<Description language="ENGLISH">"Cathayan/Nippon Chain (Nunchaku) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size M, Special (2-h), Notes: Oriental"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PLAGUE_CENSER">
+<Description language="ENGLISH">"Plague Censer (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"85"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size L, Special (Skaven), Notes: Skaven"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_COMET_FLAIL">
+<Description language="ENGLISH">"Comet Flail (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"95"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size L, Special (Comet) | Damage: SB+2(+4)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_FLAIL">
+<Description language="ENGLISH">"Huge Flail (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"190"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size H/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_FLAIL">
+<Description language="ENGLISH">"Giant Flail (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+5"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"380"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_FLAIL"</Type>
+<Note>"Other qualities: Size G/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CLIMBING_PICK">
+<Description language="ENGLISH">"Climbing Pick (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PICK_MINER_S">
+<Description language="ENGLISH">"Pick (Miner's) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MILITARY_PICK_CROWBILL">
+<Description language="ENGLISH">"Military Pick/Crowbill (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"9CO"</Price>
+<Encumbrance>"65"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GREAT_PICK">
+<Description language="ENGLISH">"Great Pick (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_PICK">
+<Description language="ENGLISH">"Huge Pick (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_PICK">
+<Description language="ENGLISH">"Giant Pick (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"600"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_QUARTERSTAFF_MEDIUM_FOR_SMALL">
+<Description language="ENGLISH">"Quarterstaff, Medium (for Small) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"1PA"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_QUARTERSTAFF_LARGE_FOR_MEDIUM">
+<Description language="ENGLISH">"Quarterstaff, Large (for Medium) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"3PA"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size L, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_BRAYSTAFF_FOR_MEDIUM">
+<Description language="ENGLISH">"Braystaff (for Medium) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L, Special (2-h), Notes: Beastmen"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_QUARTERSTAFF_HUGE_FOR_LARGE">
+<Description language="ENGLISH">"Quarterstaff, Huge (for Large) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Ve, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_QUARTERSTAFF_GIANT_FOR_HUGE">
+<Description language="ENGLISH">"Quarterstaff, Giant (for Huge) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"180"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE,RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_TINY_BUCKLER">
+<Description language="ENGLISH">"Shield, Tiny (Buckler) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"2CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size T/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_SMALL">
+<Description language="ENGLISH">"Shield, Small (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"25"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size S/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_MEDIUM">
+<Description language="ENGLISH">"Shield, Medium (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size M/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_LARGE_PAVISE">
+<Description language="ENGLISH">"Shield, Large (Pavise) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"50CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size L/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_OF_MYRMIDIA">
+<Description language="ENGLISH">"Shield of Myrmidia (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size M/Sh, Armour, Shield, Special (1-h), Special (Polished)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_HUGE">
+<Description language="ENGLISH">"Shield, Huge (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"100CO"</Price>
+<Encumbrance>"240"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size H/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SHIELD_GIGANTIC">
+<Description language="ENGLISH">"Shield, Gigantic (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Price>"200CO"</Price>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_PUMMELLING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SPECIAL"</Type>
+<Note>"Other qualities: Size G/Sh, Armour, Shield, Special (1-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_JAVELIN">
+<Description language="ENGLISH">"Javelin (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"25PA"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Lo, 1h: Shaft, 2h: Shaft, SB-2 | Damage: SB-3(-2)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_JAVELIN_THROWN">
+<Description language="ENGLISH">"Javelin (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"25PA"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SPEAR">
+<Description language="ENGLISH">"Spear (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Lo, 1h: Shaft, 2h: Shaft, SB+1 | Damage: SB(+1)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_SPEAR_THROWN">
+<Description language="ENGLISH">"Spear (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"10CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HARPOON">
+<Description language="ENGLISH">"Harpoon (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Lo"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_HARPOON_THROWN">
+<Description language="ENGLISH">"Harpoon (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"10CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M/Lo, Rope"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PIKE_LONG_SPEAR">
+<Description language="ENGLISH">"Pike/Long Spear (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Shaft, 2h: Shaft, SB+1, Notes: Tilean | Damage: SB(+1)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_FAUCHARD_GLAIVE_HALBERD_TYPICAL_POLEARM">
+<Description language="ENGLISH">"Polearm:Fauchard/Glaive/Halberd (typical polearm) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Shaft, 2h: Impact, Shaft, Slow"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_BEC_DE_CORBIN">
+<Description language="ENGLISH">"Polearm: Bec de Corbin (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Shaft, Special (Bec), 2h: Shaft, Special (Bec)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_BERDYSH_BARDICHE">
+<Description language="ENGLISH">"Polearm: Berdysh/Bardiche (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>""</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_BILL_GUISARME">
+<Description language="ENGLISH">"Polearm: Bill/Guisarme (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Precise, Shaft, 2h: Precise, Shaft"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_LOCHABER_AXE_POLE_AXE">
+<Description language="ENGLISH">"Polearm: Lochaber Axe/Pole Axe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Shaft, 2h: Shaft"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_PARTISAN_TRIDENT_FORK">
+<Description language="ENGLISH">"Polearm: Partisan/Trident/Fork (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"180"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Armour Piercing, Shaft, 2h: Armour Piercing, Shaft"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_POLEARM_VOULGE">
+<Description language="ENGLISH">"Polearm: Voulge (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"15CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_TIRING,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, 1h: Impact, Shaft, 2h: Impact, Shaft, Tiring"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_DEMILANCE">
+<Description language="ENGLISH">"Demilance (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"20CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_CAVALRY"</Type>
+<Note>"Other qualities: Size L/Lo, Lance"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_LANCE">
+<Description language="ENGLISH">"Lance (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"40CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_FAST,RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_CAVALRY"</Type>
+<Note>"Other qualities: Size L/Lo, Lance"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_WOOD_ELF_SAEARATH_SPEAR">
+<Description language="ENGLISH">"Wood Elf Saearath (Spear) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_DEFENSIVE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>""</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_WOOD_ELF_HUNTING_SPEAR">
+<Description language="ENGLISH">"Wood Elf Hunting Spear (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>""</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_HUGE_SPEAR_HARPOON_POLEARM">
+<Description language="ENGLISH">"Huge Spear/Harpoon/Polearm (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size H/Ve, 1h: Impact, Shaft, 2h: Impact, Shaft, SB+3 | Damage: SB+2(+3)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_HUGE_SPEAR_HARPOON_POLEARM_THROWN">
+<Description language="ENGLISH">"Huge Spear/Harpoon/Polearm (thrown) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"10/20"</Reach>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size H/Ve, Rope"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GIANT_PIKE_HARPOON_POLEARM">
+<Description language="ENGLISH">"Giant Pike/Harpoon/Polearm (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+4"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"600"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size G/Ve, Shaft"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_BOLA">
+<Description language="ENGLISH">"Bola (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"7PA"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S, Knock, Special (Bola)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CAT_O_NINE_TAILS_WHIP">
+<Description language="ENGLISH">"Cat 'o Nine Tails (Whip) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Note>"Other qualities: Size S, Armour"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_GRAPPLING_HOOK_WITH_ROPE">
+<Description language="ENGLISH">"Grappling Hook with Rope (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"4CO"</Price>
+<Encumbrance>"20"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M/Lo, Clumsy, Knock, Rope, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_LASSO">
+<Description language="ENGLISH">"Lasso (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Reach>"8/-"</Reach>
+<Price>"1CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M/Lo, Knock | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_WHIP">
+<Description language="ENGLISH">"Whip (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"6/-"</Reach>
+<Price>"1CO"</Price>
+<Encumbrance>"15"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M/Lo, Armour, Knock, Special (Disarm)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_NET_SMALL">
+<Description language="ENGLISH">"Net, Small (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"Per size"</Reach>
+<Price>"1CO"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S, Special (Snare) | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_NET_NORMAL">
+<Description language="ENGLISH">"Net, Normal (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Reach>"Per size"</Reach>
+<Price>"3CO"</Price>
+<Encumbrance>"60"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M, Special (Snare) | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CATHAYAN_NIPPON_BLADE_CHAIN_KUSARIGAMA">
+<Description language="ENGLISH">"Cathayan/Nippon Blade &amp; Chain (Kusarigama) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Encumbrance>"55"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Note>"Other qualities: Size M/Lo, Good, Knock, Special (2-h), Special (Disarm), Notes: Oriental"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_NET_LARGE">
+<Description language="ENGLISH">"Net, Large (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"Per size"</Reach>
+<Price>"6CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, Special (Snare) | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_NET_HUGE">
+<Description language="ENGLISH">"Net, Huge (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"Per size"</Reach>
+<Price>"12CO"</Price>
+<Encumbrance>"240"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ENTANGLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size H, Special (Snare) | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_BELAYING_PIN">
+<Description language="ENGLISH">"Belaying Pin (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5SB"</Price>
+<Encumbrance>"30"</Encumbrance>
+<Quality>"RULES-WEAPQ_PUMMELLING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Notes: Sailor tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CLIMBING_CLAWS_RAT_CLAWS">
+<Description language="ENGLISH">"Climbing Claws/Rat Claws (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh, Special (Climb), Notes: (Skaven) tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_CLIMBING_SPIKE">
+<Description language="ENGLISH">"Climbing Spike (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5PA"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_GARROTTE_STRANGLING_CORD">
+<Description language="ENGLISH">"Garrotte (strangling cord) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"1PA"</Price>
+<Encumbrance>"1"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh, Special (2-h), Special (Garrotte) | Damage: n/a"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MEAT_CLEAVER_SMALL">
+<Description language="ENGLISH">"Meat Cleaver, Small (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"3CO"</Price>
+<Encumbrance>"40"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Clumsy, Notes: Halfling tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MEAT_CLEAVER_MEDIUM">
+<Description language="ENGLISH">"Meat Cleaver, Medium (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Sh, Clumsy, Notes: Human tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_MEAT_CLEAVER_LARGE">
+<Description language="ENGLISH">"Meat Cleaver, Large (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_TIRING"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size H/Sh, Clumsy, Notes: Ogre tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PITCHFORK">
+<Description language="ENGLISH">"Pitchfork (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_PLENTIFUL"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Lo, Clumsy, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PROSTHETIC_WEAPON_FOR_TINY_SMALL_AND_MEDIUM_SIZED">
+<Description language="ENGLISH">"Prosthetic-weapon (for Tiny-, Small- and Medium-sized) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"-"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh, Notes: Blade, hook"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PROSTHETIC_WEAPON_FOR_MEDIUM_AND_LARGE_SIZED">
+<Description language="ENGLISH">"Prosthetic-weapon (for Medium- and Large-sized) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Price>"10CO"</Price>
+<Encumbrance>"-"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M/Sh, Notes: Blade, hook"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_PROSTHETIC_WEAPON_FOR_HUGE_SIZED">
+<Description language="ENGLISH">"Prosthetic-weapon (for Huge- sized) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Encumbrance>"-"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size H/Sh, Notes: Blade, hook"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SCYTHE">
+<Description language="ENGLISH">"Scythe (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"5CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, Clumsy, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_SICKLE">
+<Description language="ENGLISH">"Sickle (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"1CO"</Price>
+<Encumbrance>"25"</Encumbrance>
+<Quality>"RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S/Sh, Clumsy, Notes: Tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_STAKE">
+<Description language="ENGLISH">"Stake (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Price>"1SB"</Price>
+<Encumbrance>"5"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size T/Sh"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_THINGS_CATCHER">
+<Description language="ENGLISH">"Things-Catcher (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Encumbrance>"170"</Encumbrance>
+<Quality>"RULES-WEAPQ_SNARE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_TWO_HANDED"</Type>
+<Note>"Other qualities: Size L/Lo, Notes: (Skaven) tool"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_IMPROVISED_SMALL">
+<Description language="ENGLISH">"Improvised, Small (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Encumbrance>"12"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size S, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_IMPROVISED_MEDIUM">
+<Description language="ENGLISH">"Improvised, Medium (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Encumbrance>"35"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size M, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_IMPROVISED_LARGE">
+<Description language="ENGLISH">"Improvised, Large (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Encumbrance>"105"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size L, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_IMPROVISED_HUGE">
+<Description language="ENGLISH">"Improvised, Huge (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Encumbrance>"315"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size H/Lo, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-COMB_V2_IMPROVISED_GIANT">
+<Description language="ENGLISH">"Improvised, Giant (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Encumbrance>"999"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Note>"Other qualities: Size G/Lo, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_SHORTBOW">
+<Description language="ENGLISH">"Shortbow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"7CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_BOW">
+<Description language="ENGLISH">"Bow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"10CO"</Price>
+<Encumbrance>"80"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_LONGBOW">
+<Description language="ENGLISH">"Longbow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Reach>"30/60"</Reach>
+<Price>"15CO"</Price>
+<Encumbrance>"90"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_LONGBOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_KISLEVITE_SHORT_BOW">
+<Description language="ENGLISH">"Kislevite Short Bow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"10CO"</Price>
+<Encumbrance>"65"</Encumbrance>
+<Quality>"RULES-WEAPQ_PRECISE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_KISLEVITE_HORSE_BOW">
+<Description language="ENGLISH">"Kislevite Horse Bow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Reach>"34/68"</Reach>
+<Price>"20CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_ELFBOW">
+<Description language="ENGLISH">"Elfbow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"36/72"</Reach>
+<Price>"70CO"</Price>
+<Encumbrance>"75"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_LONGBOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, 2-h, Elfbow, Elven"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_HUGE_BOW">
+<Description language="ENGLISH">"Huge Bow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"40/80"</Reach>
+<Encumbrance>"180"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING,RULES-WEAPQ_IMPACT"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_LONGBOW"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size H, 2-h"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_CROSSBOW_PISTOL">
+<Description language="ENGLISH">"Crossbow Pistol (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+2"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/15"</Reach>
+<Price>"35CO"</Price>
+<Encumbrance>"25"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_CROSSBOW"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: Size S, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_CROSSBOW">
+<Description language="ENGLISH">"Crossbow (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"25CO"</Price>
+<Encumbrance>"120"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: Size L, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_REPEATER_CROSSBOW_10_BOLTS">
+<Description language="ENGLISH">"Repeater Crossbow (10 bolts) (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+2"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"100CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_CROSSBOW"</Type>
+<Reload>"special"</Reload>
+<Note>"Other qualities: Size M, Special (Magazine), Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_OGRE_HARPOON_LAUNCHER">
+<Description language="ENGLISH">"Ogre Harpoon Launcher (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+5"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"25/50"</Reach>
+<Encumbrance>"240"</Encumbrance>
+<Quality>"RULES-WEAPQ_ARMOUR_PIERCING"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: Size H, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_BLOWGUN">
+<Description language="ENGLISH">"Blowgun (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+0"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"2PA"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_BLOWGUN"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size T, Special (Blowgun), Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_DART">
+<Description language="ENGLISH">"Dart (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"8/16"</Reach>
+<Price>"4CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size T"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_SLING">
+<Description language="ENGLISH">"Sling (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"16/32"</Reach>
+<Price>"4CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SLING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size T"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_STAFF_SLING">
+<Description language="ENGLISH">"Staff Sling (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+4"</Damage>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Reach>"24/48"</Reach>
+<Price>"6CO"</Price>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_SLING"</Type>
+<Reload>"Full"</Reload>
+<Note>"Other qualities: Size M, Special (2-h)"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_THROWING_STAR">
+<Description language="ENGLISH">"Throwing Star (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Reach>"6/12"</Reach>
+<Price>"3CO"</Price>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size T"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_IMPROVISED_SMALL">
+<Description language="ENGLISH">"Improvised, Small (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-4"</Damage>
+<Reach>"Per size"</Reach>
+<Encumbrance>"2"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size S, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_IMPROVISED_MEDIUM">
+<Description language="ENGLISH">"Improvised, Medium (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-3"</Damage>
+<Reach>"Per size"</Reach>
+<Encumbrance>"10"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size M, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_IMPROVISED_LARGE">
+<Description language="ENGLISH">"Improvised, Large (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-2"</Damage>
+<Reach>"Per size"</Reach>
+<Encumbrance>"50"</Encumbrance>
+<Quality>""</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size L, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_IMPROVISED_HUGE">
+<Description language="ENGLISH">"Improvised, Huge (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)-1"</Damage>
+<Reach>"Per size"</Reach>
+<Encumbrance>"250"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size H, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="EXWP-PROJ_V2_IMPROVISED_GIANT">
+<Description language="ENGLISH">"Improvised, Giant (EW)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+(BATTR_S)+1"</Damage>
+<Reach>"Per size"</Reach>
+<Encumbrance>"999"</Encumbrance>
+<Quality>"RULES-WEAPQ_IMPACT,RULES-WEAPQ_SLOW"</Quality>
+<Hand>"1"</Hand>
+<Type>"RULES-WTYPE2_THROWING"</Type>
+<Reload>"Half"</Reload>
+<Note>"Other qualities: Size G, Clumsy"</Note>
+<Page>"1"</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_EQUIPMENT_V2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_ARROW_NORMAL_5">
+<Description language="ENGLISH">"Arrow: Normal (5) (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"1s"</Cost>
+<Encumbrance>"10"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>""</Qualities>
+<Availability>"RULES-DISPO2_COMMON"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_ARROW_ARMOUR_PIERCING">
+<Description language="ENGLISH">"Arrow: Armour Piercing (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"5d"</Cost>
+<Encumbrance>"2"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>"Piercing"</Qualities>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_ARROW_INCENDIARY">
+<Description language="ENGLISH">"Arrow: Incendiary (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"4d"</Cost>
+<Encumbrance>"2"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Damage>"-1"</Damage>
+<Qualities>"Notes: Fire"</Qualities>
+<Availability>"RULES-DISPO2_SCARCE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_ARROW_SCREAMER">
+<Description language="ENGLISH">"Arrow: Screamer (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"6d"</Cost>
+<Encumbrance>"2"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Damage>"-2"</Damage>
+<Qualities>"Notes: Sound"</Qualities>
+<Availability>"RULES-DISPO2_RARE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_ARROW_HUGE">
+<Description language="ENGLISH">"Arrow: Huge (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"-"</Cost>
+<Encumbrance>"5"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>""</Qualities>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_BOLTS_5">
+<Description language="ENGLISH">"Bolts (5) (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"2s"</Cost>
+<Encumbrance>"10"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>""</Qualities>
+<Availability>"RULES-DISPO2_AVERAGE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="EXWP-EQUI_MISCELLANEA_OGRE_HARPOON_LAUNCHER_BOLT">
+<Description language="ENGLISH">"Ogre Harpoon Launcher Bolt (EW)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"2s"</Cost>
+<Encumbrance>"25"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>"Rope"</Qualities>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Page>"1"</Page>
+</EquipmentV2>
+</DATA_EQUIPMENT_V2>
+</DATA_BOOK>

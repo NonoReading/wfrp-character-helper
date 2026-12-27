@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"GDK1"</CODE_BOOK>
+<BOOK>"BOOK FAN GATHERING DARKNESS"</BOOK>
+<BOOKNAME>"FAN GATHERING DARKNESS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"The Gathering Darkness, fan-made Warhammer Fantasy Roleplay 1st Edition campaign by Alfred Nunez Jr. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="GDK1-SPELL_SUMMON_ELDRITCH_GUARDIAN">
+<Description language="ENGLISH">"Summon Eldritch Guardian"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Battle"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"22"</MagicPoints>
+<Range>"100 yards"</Range>
+<Duration>"Until dispelled or destroyed by magic"</Duration>
+<Ingredients>"6 drops of blood from the caster and a bloody dagger"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_REINVIGORATE_WINE">
+<Description language="ENGLISH">"Reinvigorate Wine"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Two grapes or raisins"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_TURN_WATER_INTO_WINE">
+<Description language="ENGLISH">"Turn Water into Wine"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A drop of vinegar"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_MAKE_MERRY">
+<Description language="ENGLISH">"Make Merry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"2D6 hours"</Duration>
+<Ingredients>"A cup of wine"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_BINDING_VINE">
+<Description language="ENGLISH">"Binding Vine"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"4D6+6 turns"</Duration>
+<Ingredients>"A piece of grapevine"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_WINDSONG">
+<Description language="ENGLISH">"Windsong"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"3D10 rounds"</Duration>
+<Ingredients>"A dandelion"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_HEALING_SONG">
+<Description language="ENGLISH">"Healing Song"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A feather of a songbird"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_SOOTHE_THE_SAVAGE_BEAST">
+<Description language="ENGLISH">"Soothe the Savage Beast"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"25 yards"</Range>
+<Duration>"5D6 minutes"</Duration>
+<Ingredients>"A silver flute"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_MERRIMENT">
+<Description language="ENGLISH">"Merriment"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"1D6 hours"</Duration>
+<Ingredients>"Bottle of fine wine"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_REPAIR_METAL">
+<Description language="ENGLISH">"Repair Metal"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1D6 hours"</Duration>
+<Ingredients>"A piece of iron"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_CONSTRUCT_SHELTER">
+<Description language="ENGLISH">"Construct Shelter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"Until the following sunrise"</Duration>
+<Ingredients>"A wooden plank"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_REINFORCE_CONSTRUCT">
+<Description language="ENGLISH">"Reinforce Construct"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until the following sunrise"</Duration>
+<Ingredients>"A stone or brick"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_BUILD_STONE_TOWER">
+<Description language="ENGLISH">"Build Stone Tower"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"20 yards"</Range>
+<Duration>"Until the following sunrise"</Duration>
+<Ingredients>"Two stones"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_HEIGHTEN_SENSES">
+<Description language="ENGLISH">"Heighten Senses"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"None"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_INVISIBILITY">
+<Description language="ENGLISH">"Invisibility (GDK1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"14"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"A small, clear quartz gemstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_BIND_WIZARD">
+<Description language="ENGLISH">"Bind Wizard"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until sunrise of the next day"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_DETECT_UNMARKED_GRAVE">
+<Description language="ENGLISH">"Detect Unmarked Grave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"50 yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A pinch of graveroot"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_SUMMON_MESSENGER_OF_KHAINE">
+<Description language="ENGLISH">"Summon Messenger of Khaine"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"D6+2 rounds"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_CONSECRATE_GROUND">
+<Description language="ENGLISH">"Consecrate Ground"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Clerical"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Up to 20 yards x 20 yards"</Range>
+<Duration>"Up to one year (see below)"</Duration>
+<Ingredients>"Symbol of cult, censer blessed by Priest (both re-usable)"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_PENETRATE_THE_VEIL_OF_DARKNESS">
+<Description language="ENGLISH">"Penetrate the Veil of Darkness"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"3D10 minutes"</Duration>
+<Ingredients>"The eyes of an owl or rat"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_POWER_OF_THE_WHITE_MOON">
+<Description language="ENGLISH">"Power of the White Moon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>"Two moonstones (value 10GC each)"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_WITHERING_HAND_OF_KHAINE">
+<Description language="ENGLISH">"Withering Hand of Khaine"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Divine"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Skeletal hand"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_BLADE_HAND">
+<Description language="ENGLISH">"Blade Hand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1D6+2 rounds"</Duration>
+<Ingredients>"Dagger"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_CUT_EM_OFF">
+<Description language="ENGLISH">"Cut 'Em Off"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"1D6+2 rounds"</Duration>
+<Ingredients>"Dried hand, foot, or paw of any creature"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_EAD_ATTACKS">
+<Description language="ENGLISH">"'Ead Attacks"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Orc"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"1D6+3 rounds"</Duration>
+<Ingredients>"Skull of any creature"</Ingredients>
+</SpellV1>
+<SpellV1 id="GDK1-SPELL_CONSUME_LIFE_FORCE">
+<Description language="ENGLISH">"Consume Life Force"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Immediate upon end of ritual"</Duration>
+<Ingredients>"Silver knife and fork"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

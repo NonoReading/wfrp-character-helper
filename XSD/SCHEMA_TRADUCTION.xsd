@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SCHEMA_TRADUCTION.xsd
+  Schema of a TRANSLATION BOOK: a book that carries only translated labels, never any
+  game data. A book is a translation if it carries the header tag TRANSLATION_OF
+  (CODE_BOOK of the source book); that tag is what selects this schema rather than
+  SCHEMA_WFRP4/WFRP5.
+
+  Rules:
+  - each translated element keeps only its key (id, or name for Affliction, Corruption,
+    Disease) and text tags carrying language=;
+  - no game-data chapter (modifiers, prices, rolls...) is accepted;
+  - the order of chapters and elements is free (a translation book may be
+    partial); codes must stay unique within a chapter.
+  The text itself stays between straight quotation marks, as in normal books.
+
+  What is translated, chapter by chapter (key = id, or name where stated):
+  - DATA_SPELL (Sort), DATA_WEAPON, DATA_ARMOR, DATA_ARMOR_SIMP: Description (the name); Sort and
+    the bonuses also carry Explanation. The values (Target, Duration, Range, Damage, prices...)
+    are not translated: they stay in the source book.
+  - DATA_WEAPON_BONUS / DATA_ARMOR_BONUS (BonusMalus): Description, Explanation, Short.
+  - DATA_CRAFTMANSHIP: Description, Explanation, Short.
+  - DATA_STARSIGN: Description, Title, Appearance, Personality (Range, Classical, Ascendant, Dates,
+    God stay in the source book).
+  - DATA_DISEASE (key name): Description, Contraction, Incubation, Duration, Symptoms.
+  - DATA_AFFLICTION (key name): Description, Explanation.
+  - DATA_CORRUPTION_TABLE_* (Corruption, key name): Description, Explanation. The chapters
+    DATA_CORRUPTION_PHYSICAL / MENTAL and their *_CHANCE (d100 ranges) are not translated.
+  - DATA_OPTION_RULE and DATA_RULE: Description, Explanation. Code (OptionRule) is not translated
+    and therefore does not appear in a translation book.
+  No Page in a translation book: the page stays that of the source book.
+-->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           elementFormDefault="qualified"
+           attributeFormDefault="unqualified">
+
+  <!-- Translated text: mandatory language attribute (language of the translation book) -->
+  <xs:complexType name="TexteTraduit">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="language" type="xs:string" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <!-- Translatable text tags (union of the whole corpus) -->
+  <xs:group name="TextesTraduisibles">
+    <xs:choice>
+      <xs:element name="Description" type="TexteTraduit"/>
+      <xs:element name="DescriptionFeminine" type="TexteTraduit"/>
+      <xs:element name="Explanation" type="TexteTraduit"/>
+      <xs:element name="Short" type="TexteTraduit"/>
+      <xs:element name="Test" type="TexteTraduit"/>
+      <xs:element name="Contraction" type="TexteTraduit"/>
+      <xs:element name="Incubation" type="TexteTraduit"/>
+      <xs:element name="Duration" type="TexteTraduit"/>
+      <xs:element name="Symptoms" type="TexteTraduit"/>
+      <xs:element name="Title" type="TexteTraduit"/>
+      <xs:element name="Appearance" type="TexteTraduit"/>
+      <xs:element name="Personality" type="TexteTraduit"/>
+    </xs:choice>
+  </xs:group>
+
+  <!-- Translated element, key id -->
+  <xs:complexType name="ElementParId">
+    <xs:group ref="TextesTraduisibles" minOccurs="1" maxOccurs="unbounded"/>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Translated element, key name (Affliction, Corruption, Disease) -->
+  <xs:complexType name="ElementParNom">
+    <xs:group ref="TextesTraduisibles" minOccurs="1" maxOccurs="unbounded"/>
+    <xs:attribute name="name" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Levels of a career -->
+  <xs:complexType name="NiveauxType">
+    <xs:sequence>
+      <xs:element name="Level" type="ElementParId" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Career: texts + levels -->
+  <xs:complexType name="MetierTraduit">
+    <xs:choice minOccurs="1" maxOccurs="unbounded">
+      <xs:group ref="TextesTraduisibles"/>
+      <xs:element name="SUBCHAPTER_LEVEL" type="NiveauxType"/>
+    </xs:choice>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Species trait: texts + options -->
+  <xs:complexType name="TraitEspeceTraduit">
+    <xs:choice minOccurs="1" maxOccurs="unbounded">
+      <xs:group ref="TextesTraduisibles"/>
+      <xs:element name="Option" type="ElementParId"/>
+    </xs:choice>
+    <xs:attribute name="id" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Labels: DATA_LABEL/Label language=/Text name= -->
+  <xs:complexType name="TexteLibelle">
+    <xs:simpleContent>
+      <xs:extension base="xs:string">
+        <xs:attribute name="name" type="xs:string" use="required"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+
+  <xs:complexType name="LabelTraduit">
+    <xs:sequence>
+      <xs:element name="Text" type="TexteLibelle" minOccurs="1" maxOccurs="unbounded"/>
+    </xs:sequence>
+    <xs:attribute name="language" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <xs:complexType name="DataLabelTraduit">
+    <xs:sequence>
+      <xs:element name="Label" type="LabelTraduit"/>
+    </xs:sequence>
+  </xs:complexType>
+
+  <!-- Chapter factory: one chapter = a list of elements with the same tag -->
+  <xs:complexType name="ChapitreAttribut"><xs:sequence><xs:element name="Attribut" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreArmor"><xs:sequence><xs:element name="Armor" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreArmorSimp"><xs:sequence><xs:element name="ArmorSimp" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreBonusMalus"><xs:sequence><xs:element name="BonusMalus" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreAffliction"><xs:sequence><xs:element name="Affliction" type="ElementParNom" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreAdaptation"><xs:sequence><xs:element name="Adaptation" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreCareerBonus"><xs:sequence><xs:element name="CareerBonus" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreCareer"><xs:sequence><xs:element name="Career" type="MetierTraduit" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreCorruption"><xs:sequence><xs:element name="Corruption" type="ElementParNom" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreCraftsmanship"><xs:sequence><xs:element name="Craftsmanship" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreDisease"><xs:sequence><xs:element name="Disease" type="ElementParNom" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreNation"><xs:sequence><xs:element name="Nation" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreOptionRule"><xs:sequence><xs:element name="OptionRule" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreRace"><xs:sequence><xs:element name="Race" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreRule"><xs:sequence><xs:element name="Rule" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreSkill"><xs:sequence><xs:element name="Skill" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreSpecie"><xs:sequence><xs:element name="Specie" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreSpecieTrait"><xs:sequence><xs:element name="SpecieTrait" type="TraitEspeceTraduit" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreSort"><xs:sequence><xs:element name="Sort" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreStarSign"><xs:sequence><xs:element name="StarSign" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreTalent"><xs:sequence><xs:element name="Talent" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreTrapping"><xs:sequence><xs:element name="Trapping" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  <xs:complexType name="ChapitreWeapon"><xs:sequence><xs:element name="Weapon" type="ElementParId" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+
+  <!-- Translation book -->
+  <xs:element name="DATA_BOOK">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="CODE_BOOK" type="xs:string"/>
+        <xs:element name="BOOK" type="xs:string"/>
+        <xs:element name="BOOKNAME" type="xs:string" minOccurs="0"/>
+        <xs:element name="language" type="xs:string"/>
+        <xs:element name="TRANSLATION_OF" type="xs:string"/>
+        <xs:element name="VERSION" type="xs:string"/>
+        <xs:element name="OFFICIAL" type="xs:string"/>
+        <xs:element name="COMPLETE" type="xs:string"/>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DATA_LABEL" type="DataLabelTraduit"/>
+          <xs:element name="DATA_AFFLICTION" type="ChapitreAffliction"/>
+          <xs:element name="DATA_ARMOR" type="ChapitreArmor"/>
+          <xs:element name="DATA_ARMOR_BONUS" type="ChapitreBonusMalus"/>
+          <xs:element name="DATA_ARMOR_SIMP" type="ChapitreArmorSimp"/>
+          <xs:element name="DATA_ATTRIBUT" type="ChapitreAttribut"/>
+          <xs:element name="DATA_CAREER" type="ChapitreCareer"/>
+          <xs:element name="DATA_CAREER_ADAPTATION" type="ChapitreAdaptation"/>
+          <xs:element name="DATA_CAREER_BONUS" type="ChapitreCareerBonus"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_MENTAL" type="ChapitreCorruption"/>
+          <xs:element name="DATA_CORRUPTION_TABLE_PHYSICAL" type="ChapitreCorruption"/>
+          <xs:element name="DATA_CRAFTMANSHIP" type="ChapitreCraftsmanship"/>
+          <xs:element name="DATA_DISEASE" type="ChapitreDisease"/>
+          <xs:element name="DATA_NATION" type="ChapitreNation"/>
+          <xs:element name="DATA_OPTION_RULE" type="ChapitreOptionRule"/>
+          <xs:element name="DATA_RACE" type="ChapitreRace"/>
+          <xs:element name="DATA_RULE" type="ChapitreRule"/>
+          <xs:element name="DATA_SKILL" type="ChapitreSkill"/>
+          <xs:element name="DATA_SKILL_SPECIALIZATION" type="ChapitreSkill"/>
+          <xs:element name="DATA_SPECIE" type="ChapitreSpecie"/>
+          <xs:element name="DATA_SPECIE_TRAIT" type="ChapitreSpecieTrait"/>
+          <xs:element name="DATA_SPELL" type="ChapitreSort"/>
+          <xs:element name="DATA_STARSIGN" type="ChapitreStarSign"/>
+          <xs:element name="DATA_TALENT" type="ChapitreTalent"/>
+          <xs:element name="DATA_TALENT_SPECIALIZATION" type="ChapitreTalent"/>
+          <xs:element name="DATA_TRAPPING" type="ChapitreTrapping"/>
+          <xs:element name="DATA_WEAPON" type="ChapitreWeapon"/>
+          <xs:element name="DATA_WEAPON_BONUS" type="ChapitreBonusMalus"/>
+        </xs:choice>
+      </xs:sequence>
+    </xs:complexType>
+
+    <!-- A code is translated only once per chapter (Level, Option: uniqueness within their parent) -->
+    <xs:unique name="LabelTexteUnique">
+      <xs:selector xpath="DATA_LABEL/Label/Text"/>
+      <xs:field xpath="@name"/>
+    </xs:unique>
+  </xs:element>
+</xs:schema>

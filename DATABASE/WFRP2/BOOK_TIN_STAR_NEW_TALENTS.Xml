@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"TSNT"</CODE_BOOK>
+<BOOK>"BOOK TIN STAR NEW TALENTS"</BOOK>
+<BOOKNAME>"NEW TALENTS - TIN STAR GAMES - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DATA_TALENT>
+<Talent id="TSNT-T_ANIMAL_HANDLER">
+<Description language="ENGLISH">"Animal Handler"</Description>
+<Short language="ENGLISH">"+10% to Animal Care, Animal Training and Drive; replaces Hardy, Rover."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_BAWD">
+<Description language="ENGLISH">"Bawd"</Description>
+<Short language="ENGLISH">"+10% to Streetwise and Consume Alcohol; stacks with Alley Cat."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_COMMON_AS_MUCK">
+<Description language="ENGLISH">"Common as Muck"</Description>
+<Short language="ENGLISH">"+10% Charm and Gossip with poor rural folk; excludes other birthplace talents and Noble."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_CONNECTED">
+<Description language="ENGLISH">"Connected"</Description>
+<Short language="ENGLISH">"Fellowship test, modified by town size, to find a helpful acquaintance in a settlement."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_DEADEYE">
+<Description language="ENGLISH">"Deadeye"</Description>
+<Short language="ENGLISH">"After hitting with a missile weapon, shift the hit location roll by up to 20."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_FAMILIAR">
+<Description language="ENGLISH">"Familiar"</Description>
+<Short language="ENGLISH">"Fellowship test when meeting a new NPC: they may recall you and your reputation."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_FINGERSMITH">
+<Description language="ENGLISH">"Fingersmith"</Description>
+<Short language="ENGLISH">"+10% to Pick Locks and Sleight of Hand tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_GREASY_PALM">
+<Description language="ENGLISH">"Greasy Palm"</Description>
+<Short language="ENGLISH">"+10% to Charm and Gossip tests when you pay coin to loosen tongues."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_HERBALIST">
+<Description language="ENGLISH">"Herbalist"</Description>
+<Short language="ENGLISH">"+10% to Academic Knowledge (Herbalism), Outdoor Survival and Heal tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_HUNTING_BEAST">
+<Description language="ENGLISH">"Hunting Beast"</Description>
+<Short language="ENGLISH">"Trained animal gives +10% to Outdoor Survival and Follow Trail; needs Animal Training."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_LIGHTNING_STRIKE">
+<Description language="ENGLISH">"Lightning Strike"</Description>
+<Short language="ENGLISH">"+10% Agility for Initiative rolls only; stacks with Lightning Reflexes."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_MOUNTAIN_BORN">
+<Description language="ENGLISH">"Mountain-Born"</Description>
+<Short language="ENGLISH">"+10% to Common Knowledge (The Mountains) and Scale Sheer Surface; no other birthplace."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_OCEAN_BORN">
+<Description language="ENGLISH">"Ocean-Born"</Description>
+<Short language="ENGLISH">"+10% to Common Knowledge (Ocean Lore) and Sail tests; no other birthplace talent."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_ONCE_BLOODED">
+<Description language="ENGLISH">"Once-Blooded"</Description>
+<Short language="ENGLISH">"+10% to Gossip and Charm tests with anyone in the military."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_PHARMACIST">
+<Description language="ENGLISH">"Pharmacist"</Description>
+<Short language="ENGLISH">"+20% Heal against disease and +10% Surgery; needs Herbalist and an Advanced Career."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_RIVER_BORN">
+<Description language="ENGLISH">"River-Born"</Description>
+<Short language="ENGLISH">"+10% to Common Knowledge (River Lore) and Row tests; no other birthplace talent."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_RACONTEUR">
+<Description language="ENGLISH">"Raconteur"</Description>
+<Short language="ENGLISH">"+10% to Blather, Charm and fitting Perform tests (Storyteller, Comedian)."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_STRIKE_TO_MAIM">
+<Description language="ENGLISH">"Strike to Maim"</Description>
+<Short language="ENGLISH">"After hitting in melee, shift the hit location roll by up to 20."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_TOWNIE">
+<Description language="ENGLISH">"Townie"</Description>
+<Short language="ENGLISH">"+10% Gossip and Charm with townsfolk; excludes Common as Muck and other birthplaces."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_TRADER">
+<Description language="ENGLISH">"Trader"</Description>
+<Short language="ENGLISH">"+10% to Evaluate and Haggle tests."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_WANDERING_WIZARD">
+<Description language="ENGLISH">"Wandering Wizard"</Description>
+<Short language="ENGLISH">"Allows taking Petty Magic (Hedge) without starting as a Hedge Mage."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+<Talent id="TSNT-T_WAYWARD_APPRENTICE">
+<Description language="ENGLISH">"Wayward Apprentice"</Description>
+<Short language="ENGLISH">"Gain one Academic Knowledge or Trade skill outside your career."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"1"</Page>
+</Talent>
+</DATA_TALENT>
+</DATA_BOOK>

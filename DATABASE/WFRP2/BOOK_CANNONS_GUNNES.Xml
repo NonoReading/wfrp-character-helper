@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"CGUN"</CODE_BOOK>
+<BOOK>"BOOK CANNONS AND GUNNES"</BOOK>
+<BOOKNAME>"CANNONS AND GUNNES - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Copyright © Games Workshop Limited 2006. Games Workshop, the Games Workshop logo, Black Industries and their respective logos, Warhammer and all associated marks, logos, places, names, creatures, races and race insignia / devices / logos / symbols, locations, weapons, units, characters, products, illustrations and images from Warhammer are either ®, TM and/or © Games Workshop Ltd 2000-2006, variably registered in the UK and other countries around the world. All Rights Reserved."</DISCLAIMER>
+<DATA_WEAPON>
+<Weapon id="CGUN-PROJ_V2_SWIVEL_GUN">
+<Description language="ENGLISH">"Swivel Gun (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"3/1000"</Reach>
+<Price>"200CO"</Price>
+<Encumbrance>"150"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"4-6"</Reload>
+<Note>"Other qualities: Crew 2, Ball 1/2 lb or 6 musket balls lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_VOLLEY_GUN">
+<Description language="ENGLISH">"Volley Gun (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"3/50"</Reach>
+<Price>"300 gc + 25% per barrel over 6"</Price>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"2 per barrel"</Reload>
+<Note>"Other qualities: Crew 2, one BS test per barrel"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_ESMERELDA">
+<Description language="ENGLISH">"Esmerelda (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+3"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"200/750"</Reach>
+<Price>"100CO"</Price>
+<Encumbrance>"100"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"6"</Reload>
+<Note>"Other qualities: Crew 2, Ball 1/2 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_FALCONETTE">
+<Description language="ENGLISH">"Falconette (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+5"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"300/1000"</Reach>
+<Price>"500CO"</Price>
+<Encumbrance>"200"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"6"</Reload>
+<Note>"Other qualities: Crew 2, Ball 1 to 2 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_FALCON">
+<Description language="ENGLISH">"Falcon (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+5"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"400/2500"</Reach>
+<Price>"600CO"</Price>
+<Encumbrance>"400"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"6"</Reload>
+<Note>"Other qualities: Crew 2, Ball 3 to 4 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_SAKER">
+<Description language="ENGLISH">"Saker (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+10"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"400/3750"</Reach>
+<Price>"750CO"</Price>
+<Encumbrance>"600"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"18"</Reload>
+<Note>"Other qualities: Crew 4, Ball 5 to 7 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_GROSSE_SAKER">
+<Description language="ENGLISH">"Grosse Saker (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+15"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"600/4500"</Reach>
+<Price>"900CO"</Price>
+<Encumbrance>"900"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"30"</Reload>
+<Note>"Other qualities: Crew 4, Ball 7 to 10 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_CULVERIN">
+<Description language="ENGLISH">"Culverin (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+20"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"800/5000"</Reach>
+<Price>"1500CO"</Price>
+<Encumbrance>"1200"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"150"</Reload>
+<Note>"Other qualities: Crew 6, Ball 10 to 18 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_GROSSE_CULVERIN">
+<Description language="ENGLISH">"Grosse Culverin (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+25"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"1700/6600"</Reach>
+<Price>"2000CO"</Price>
+<Encumbrance>"2000"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"150"</Reload>
+<Note>"Other qualities: Crew 6, Ball 24 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_KONIG_CULVERIN">
+<Description language="ENGLISH">"Konig Culverin (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+30"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"650/3700"</Reach>
+<Price>"2500CO"</Price>
+<Encumbrance>"2500"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"200"</Reload>
+<Note>"Other qualities: Crew 6, Ball 24 to 40 lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+<Weapon id="CGUN-PROJ_V2_IMPERIAL_CULVERIN">
+<Description language="ENGLISH">"Imperial Culverin (CG)"</Description>
+<Skill>"-"</Skill>
+<Damage>"+35"</Damage>
+<Availability>"RULES-DISPO2_VERY_RARE"</Availability>
+<Reach>"800/2500"</Reach>
+<Price>"3500 gc +"</Price>
+<Encumbrance>"3000"</Encumbrance>
+<Quality>"RULES-WEAPQ_UNRELIABLE"</Quality>
+<Hand>"2"</Hand>
+<Type>"RULES-WTYPE2_ORDINARY"</Type>
+<Reload>"300"</Reload>
+<Note>"Other qualities: Crew 8, Ball 40 and up lb"</Note>
+<Page>"1"</Page>
+</Weapon>
+</DATA_WEAPON>
+<DATA_EQUIPMENT_V2>
+<EquipmentV2 id="CGUN-EQUI_MISCELLANEA_STONE_SHOT">
+<Description language="ENGLISH">"Stone Shot (CG)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"1 gc/lb"</Cost>
+<Encumbrance>"-"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>"Shatters on impact: 50% not reusable"</Qualities>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_MISCELLANEA_SOLID_SHOT">
+<Description language="ENGLISH">"Solid Shot (CG)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"3 gc/lb"</Cost>
+<Encumbrance>"-"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>"Metal, can be recovered and reused; can be heated to start fires"</Qualities>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_MISCELLANEA_SHELL">
+<Description language="ENGLISH">"Shell (CG)"</Description>
+<Category>"RULES-EQCAT2_MISCELLANEA"</Category>
+<Cost>"4 gc/lb"</Cost>
+<Encumbrance>"-"</Encumbrance>
+<Group>"RULES-WTYPE2_AMMUNITION"</Group>
+<Qualities>"Unreliable, cannot be reused; fused separately, explodes as Fireball x1 per 5 damage"</Qualities>
+<Page>"1"</Page>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_ACCURACY">
+<Description language="ENGLISH">"Rune of Accuracy"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_FORGING">
+<Description language="ENGLISH">"Rune of Forging"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_BURNING">
+<Description language="ENGLISH">"Rune of Burning"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_PENETRATING">
+<Description language="ENGLISH">"Rune of Penetrating"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_FORTUNE_CANNON">
+<Description language="ENGLISH">"Rune of Fortune (Cannon)"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_STALWART">
+<Description language="ENGLISH">"Rune of Stalwart"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_VALIANT">
+<Description language="ENGLISH">"Rune of Valiant"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_DISGUISE">
+<Description language="ENGLISH">"Rune of Disguise"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_IMMOLATION">
+<Description language="ENGLISH">"Rune of Immolation"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_RELOADING">
+<Description language="ENGLISH">"Rune of Reloading"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+<EquipmentV2 id="CGUN-EQUI_RUNES_RUNE_OF_SEEKING">
+<Description language="ENGLISH">"Rune of Seeking"</Description>
+<Category>"RULES-EQCAT2_RUNES"</Category>
+<SubCategory>"RULES-EQCAT2_ENGINEERING_RUNES"</SubCategory>
+<Page>"1"</Page>
+<RuneType>"RULES-V2RUNE_ENGINEERING"</RuneType>
+<InscriptionNumber>"-"</InscriptionNumber>
+<Empowerment>"-"</Empowerment>
+<PermanentEffect>""</PermanentEffect>
+<TemporaryEffect>"-"</TemporaryEffect>
+</EquipmentV2>
+</DATA_EQUIPMENT_V2>
+</DATA_BOOK>

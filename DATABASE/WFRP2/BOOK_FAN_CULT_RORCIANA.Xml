@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"RORC"</CODE_BOOK>
+<BOOK>"BOOK FAN CULT OF RORCIANA"</BOOK>
+<BOOKNAME>"FAN CULT OF RORCIANA"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"The Cult of Rorciana, a fan supplement to Warhammer Fantasy Roleplay 2nd Edition by Frederik Schroder Koefoed (The Five Page Fiction Contest 2018). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_TALENT>
+<Talent id="RORC-T_MAGICAL_MUSIC__*">
+<SpellMode>"AUTO"</SpellMode>
+<Description language="ENGLISH">"Magical Music"</Description>
+<Short language="ENGLISH">"Cast the miracles of Rorciana tied to one instrument; you must be able to play it."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="RORC-T_AETHYRIC_TUNES">
+<Description language="ENGLISH">"Aethyric Tunes"</Description>
+<Short language="ENGLISH">"+10% on Performer tests used with Prayer Player."</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+<Talent id="RORC-T_PRAYER_PLAYER">
+<Description language="ENGLISH">"Prayer Player"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"3"</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="RORC-T_MAGICAL_MUSIC__FLUTE">
+<Description language="ENGLISH">"Magical Music (Flute)"</Description>
+<Generique>"RORC-T_MAGICAL_MUSIC__*"</Generique>
+<Page>"3"</Page>
+</Talent>
+<Talent id="RORC-T_MAGICAL_MUSIC__LUTE">
+<Description language="ENGLISH">"Magical Music (Lute)"</Description>
+<Generique>"RORC-T_MAGICAL_MUSIC__*"</Generique>
+<Page>"3"</Page>
+</Talent>
+<Talent id="RORC-T_MAGICAL_MUSIC__WARDRUM">
+<Description language="ENGLISH">"Magical Music (Wardrum)"</Description>
+<Generique>"RORC-T_MAGICAL_MUSIC__*"</Generique>
+<Page>"3"</Page>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_CAREER>
+<Career id="RORC-CARE_INITIATE">
+<Description language="ENGLISH">"Initiate of Rorciana"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, T +5%, Ag +5%, Int +10%, WP +5%, Fel +15%"</MainProfile>
+<SecondaryProfile>"W +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_T">"5"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"5"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (History and Theology), Charm, Common Knowledge (Tilea), Heal, Performer (Musician and Singer), Read/Write, Speak Language (Reikspiel)"</Skills>
+<Talents>"Flee!, Linguistics, Public Speaking, Suave, Very Resilient or Very Strong"</Talents>
+<Trappings>"Entertainer's clothes, instrument of choice, religious symbol"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Entertainer's clothes">"1"</Item>
+<Item name="Instrument of choice">"1"</Item>
+<Item name="RULES-EQUI_MISCELLANEA_RELIGIOUS_SYMBOL">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_HISTORY">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_TILEA">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_MUSICIAN">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_SINGER">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_REIKSPIEL">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_FLEE">"1"</Talent>
+<Talent name="RULES-T_LINGUISTICS">"1"</Talent>
+<Talent name="RULES-T_PUBLIC_SPEAKING">"1"</Talent>
+<Talent name="RULES-T_SUAVE">"1"</Talent>
+<Talent name="RULES-T_VERY_RESILIENT/RULES-T_VERY_STRONG">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"RORC p.2"</Source>
+</Career>
+<Career id="RORC-CARE_PRIEST">
+<Description language="ENGLISH">"Priest of Rorciana"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, BS +5%, S +5%, T +10%, Ag +5%, Int +10%, WP +15%, Fel +25%"</MainProfile>
+<SecondaryProfile>"W +4, Mag +1"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"5"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"25"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_Mag">"1"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (any one), Academic Knowledge (Theology), Channelling, Charm, Common Knowledge (any two), Magical Sense, Gossip, Performer (Singer and Musician), Perception, Read/Write, Ride or Swim, Speak Arcane Language (Magick)"</Skills>
+<Talents>"Master Orator, Magical Music (any one), Petty Magic (Divine), Prayer Player, Strike to Stun"</Talents>
+<Trappings>"Prayer book, any one of flute, lute or wardrum, writing kit"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Prayer book">"1"</Item>
+<Item name="Flute/Lute/Wardrum">"1"</Item>
+<Item name="RULES-EQUI_TOOLS_WRITING_KIT">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_CHANNELLING">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_MUSICIAN">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_SINGER">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE/RULES-COMP_SWIM">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_MAGICK">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_MASTER_ORATOR">"1"</Talent>
+<Talent name="RORC-T_MAGICAL_MUSIC__*">"1"</Talent>
+<Talent name="RULES-T_PETTY_MAGIC__DIVINE">"1"</Talent>
+<Talent name="RORC-T_PRAYER_PLAYER">"1"</Talent>
+<Talent name="RULES-T_STRIKE_TO_STUN">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"RORC p.2"</Source>
+</Career>
+<Career id="RORC-CARE_ANOINTED_PRIEST">
+<Description language="ENGLISH">"Anointed Priest of Rorciana"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +15%, BS +10%, S +10%, T +10%, Ag +10%, Int +15%, WP +20%, Fel +30%"</MainProfile>
+<SecondaryProfile>"A +1, W +5, Mag +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"15"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_Mag">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Theology), Blather, Charm, Common Knowledge (any two), Magical Sense, Gossip, Heal, Performer (Singer, Storyteller and Musician), Perception, Read/Write, Ride or Swim, Speak Arcane Language (Magick)"</Skills>
+<Talents>"Aethyric Tunes or Meditation, Lesser Magic (any two), Magical Music (all three), Quick Draw, Seasoned Traveller"</Talents>
+<Trappings>"Flute, lute, wardrum"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Flute">"1"</Item>
+<Item name="Lute">"1"</Item>
+<Item name="Wardrum">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_BLATHER">"1"</Skill>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_SINGER">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_STORYTELLER">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_MUSICIAN">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_RIDE/RULES-COMP_SWIM">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_MAGICK">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RORC-T_AETHYRIC_TUNES/RULES-T_MEDITATION">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RORC-T_MAGICAL_MUSIC__FLUTE">"1"</Talent>
+<Talent name="RORC-T_MAGICAL_MUSIC__LUTE">"1"</Talent>
+<Talent name="RORC-T_MAGICAL_MUSIC__WARDRUM">"1"</Talent>
+<Talent name="RULES-T_QUICK_DRAW">"1"</Talent>
+<Talent name="RULES-T_SEASONED_TRAVELLER">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"RORC p.2"</Source>
+</Career>
+<Career id="RORC-CARE_HIGH_PRIEST">
+<Description language="ENGLISH">"High Priest of Rorciana"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +20%, BS +15%, S +15%, T +15%, Ag +15%, Int +20%, WP +25%, Fel +35%"</MainProfile>
+<SecondaryProfile>"A +1, W +6, Mag +3"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"15"</Advance>
+<Advance name="RULES-ATTR_S">"15"</Advance>
+<Advance name="RULES-ATTR_T">"15"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"25"</Advance>
+<Advance name="RULES-ATTR_Fel">"35"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_Mag">"3"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (any two), Academic Knowledge (Theology), Blather, Common Knowledge (any two), Gossip, Heal, Magical Sense, Performer (Singer and Musician), Perception, Ride or Swim, Speak Arcane Language (Magick), Speak Language (any two)"</Skills>
+<Talents>"Aethyric Tunes or Meditation, Lesser Magic (any two), Strong-minded"</Talents>
+<Trappings>"Religious relic"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUI_SPECIAL_EQUIPMENT_ODDITIES_RELIGIOUS_RELIC">"1"</Item>
+</SUBCHAPTER_ITEM>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_THEOLOGY">"1"</Skill>
+<Skill name="RULES-COMP_BLATHER">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_MUSICIAN">"1"</Skill>
+<Skill name="RULES-COMP_PERFORMER_SINGER">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_RIDE/RULES-COMP_SWIM">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_MAGICK">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_*">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RORC-T_AETHYRIC_TUNES/RULES-T_MEDITATION">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_STRONG_MINDED">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"RORC p.2"</Source>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_LINK_V2>
+<Link name="RORC-CARE_INITIATE">"RULES-CARE_ENTERTAINER"</Link>
+<Link name="RORC-CARE_INITIATE">"RULES-CARE_FRIAR"</Link>
+<Link name="RORC-CARE_INITIATE">"RULES-CARE_MINSTREL"</Link>
+<Link name="RORC-CARE_INITIATE">"RORC-CARE_PRIEST"</Link>
+<Link name="RORC-CARE_INITIATE">"RULES-CARE_STUDENT"</Link>
+<Link name="RULES-CARE_ENTERTAINER">"RORC-CARE_INITIATE"</Link>
+<Link name="RULES-CARE_HEDGE_WIZARD">"RORC-CARE_INITIATE"</Link>
+<Link name="RULES-CARE_MINSTREL">"RORC-CARE_INITIATE"</Link>
+<Link name="RORC-CARE_PRIEST">"RORC-CARE_INITIATE"</Link>
+<Link name="RORC-CARE_PRIEST">"RORC-CARE_ANOINTED_PRIEST"</Link>
+<Link name="RORC-CARE_PRIEST">"CCOMP-CARE_LAY_PRIEST"</Link>
+<Link name="RORC-CARE_PRIEST">"CCOMP-CARE_PRELATE"</Link>
+<Link name="RORC-CARE_PRIEST">"RULES-CARE_SCHOLAR"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"RORC-CARE_PRIEST"</Link>
+<Link name="RULES-CARE_FRIAR">"RORC-CARE_PRIEST"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"RULES-CARE_DEMAGOGUE"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"RORC-CARE_HIGH_PRIEST"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"CCOMP-CARE_LAY_PRIEST"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"CCOMP-CARE_PRELATE"</Link>
+<Link name="RORC-CARE_ANOINTED_PRIEST">"RULES-CARE_SCHOLAR"</Link>
+<Link name="RULES-CARE_MINSTREL">"RORC-CARE_ANOINTED_PRIEST"</Link>
+<Link name="RORC-CARE_HIGH_PRIEST">"RULES-CARE_DEMAGOGUE"</Link>
+<Link name="RORC-CARE_HIGH_PRIEST">"RULES-CARE_MINSTREL"</Link>
+<Link name="RORC-CARE_HIGH_PRIEST">"RULES-CARE_POLITICIAN"</Link>
+</DATA_CAREER_LINK_V2>
+<DATA_SPELL_V2>
+<SpellV2 id="RORC-SPEL_PLAY_OF_HASTE">
+<Description language="ENGLISH">"Play of Haste"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Flute"</Lore>
+<CastingNumber>"5"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A rabbit's foot (+1)"</Ingredient>
+<Page>"3"</Page>
+<Duration>"1D10/2 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_TAUNTING_TUNES">
+<Description language="ENGLISH">"Taunting Tunes"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Flute"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A fool's hat (+1)"</Ingredient>
+<Page>"3"</Page>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_SCREECHING_FLUTE">
+<Description language="ENGLISH">"Screeching Flute"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Flute"</Lore>
+<CastingNumber>"11"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A tail cut from a squealing pig (+2)"</Ingredient>
+<Page>"3"</Page>
+<Duration>"3 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_FESTIVITY">
+<Description language="ENGLISH">"Festivity"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Flute"</Lore>
+<CastingNumber>"19"</CastingNumber>
+<CastingTime>"1 Full Action and 1 Half Action (+ up to 3 Full Actions to continue the spell)"</CastingTime>
+<Ingredient>"Music notes written through Rorciana (+2)"</Ingredient>
+<Page>"3"</Page>
+<Duration>"1 to 4 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_FRIENDS_TALE">
+<Description language="ENGLISH">"Friends' Tale"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Lute"</Lore>
+<CastingNumber>"4"</CastingNumber>
+<CastingTime>"4 Full Actions"</CastingTime>
+<Ingredient>"A dandelion (+1)"</Ingredient>
+<Page>"3"</Page>
+<Duration>"10 minutes"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_BRAWL_STIR">
+<Description language="ENGLISH">"Brawl-Stir"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Lute"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"Drinking a swig of mead (+1)"</Ingredient>
+<Page>"4"</Page>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_FOOLISH_INSPIRATION">
+<Description language="ENGLISH">"Foolish Inspiration"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Lute"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"1 Full Action (+ up to 3 Full Actions to continue the spell)"</CastingTime>
+<Ingredient>"A nugget of fool's gold (+2)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"1 to 4 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_SWEET_LULLABY">
+<Description language="ENGLISH">"Sweet Lullaby"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Lute"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"3 Full Actions"</CastingTime>
+<Ingredient>"A Good or Best Craftsmanship sleeping draught (+2)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"1D10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_FIRST_STRIKE">
+<Description language="ENGLISH">"First Strike"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Wardrum"</Lore>
+<CastingNumber>"5"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>"A horseshoe (+1)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"6 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_WAR_SOLO">
+<Description language="ENGLISH">"War Solo"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Wardrum"</Lore>
+<CastingNumber>"7"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>"A religious symbol of Rorciana (+1)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"6 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_RHYTHMIC_DRIVE">
+<Description language="ENGLISH">"Rhythmic Drive"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Wardrum"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"1 Full Action and 1 Half Action"</CastingTime>
+<Ingredient>"A wooden wheel (+1)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"The combat"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_ENCHANTING_RHYTHM">
+<Description language="ENGLISH">"Enchanting Rhythm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Miracles of the Wardrum"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"1 Full Action (+ up to 3 Full Actions to continue the spell)"</CastingTime>
+<Ingredient>"A pair of metal drumsticks reforged from a great sword (+2)"</Ingredient>
+<Page>"4"</Page>
+<Duration>"While you keep playing"</Duration>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_CRITICAL_RECOVERY">
+<Description language="ENGLISH">"The Critical Recovery"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"2 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"5"</Page>
+<RitualType>"RULES-V2RITUAL_DIVINE"</RitualType>
+<ArcaneLanguage>"Magick"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"50"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="RORC-SPEL_SOUL_JOURNEY">
+<Description language="ENGLISH">"The Soul Journey"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"21 (7 for the assisting priests)"</CastingNumber>
+<CastingTime>"2 hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"5"</Page>
+<RitualType>"RULES-V2RITUAL_DIVINE"</RitualType>
+<ArcaneLanguage>"Magick"</ArcaneLanguage>
+<MagicMin>"3"</MagicMin>
+<XPCost>"300"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="RORC-SPEL_PLAY_OF_HASTE">
+<Talent>"RORC-T_MAGICAL_MUSIC__FLUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_TAUNTING_TUNES">
+<Talent>"RORC-T_MAGICAL_MUSIC__FLUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_SCREECHING_FLUTE">
+<Talent>"RORC-T_MAGICAL_MUSIC__FLUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_FESTIVITY">
+<Talent>"RORC-T_MAGICAL_MUSIC__FLUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_FRIENDS_TALE">
+<Talent>"RORC-T_MAGICAL_MUSIC__LUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_BRAWL_STIR">
+<Talent>"RORC-T_MAGICAL_MUSIC__LUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_FOOLISH_INSPIRATION">
+<Talent>"RORC-T_MAGICAL_MUSIC__LUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_SWEET_LULLABY">
+<Talent>"RORC-T_MAGICAL_MUSIC__LUTE"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_FIRST_STRIKE">
+<Talent>"RORC-T_MAGICAL_MUSIC__WARDRUM"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_WAR_SOLO">
+<Talent>"RORC-T_MAGICAL_MUSIC__WARDRUM"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_RHYTHMIC_DRIVE">
+<Talent>"RORC-T_MAGICAL_MUSIC__WARDRUM"</Talent>
+</Sort>
+<Sort id="RORC-SPEL_ENCHANTING_RHYTHM">
+<Talent>"RORC-T_MAGICAL_MUSIC__WARDRUM"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+</DATA_BOOK>

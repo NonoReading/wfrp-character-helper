@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ELC1"</CODE_BOOK>
+<BOOK>"BOOK FAN ELEMENTALIST CASTINGS"</BOOK>
+<BOOKNAME>"FAN ELEMENTALIST CASTINGS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use. Author not named in the source file."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="ELC1-SPELL_ASSAULT_OF_STONE">
+<Description language="ENGLISH">"Assault of Stone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth sublimates*"</Ingredients>
+<AreaOfEffect>"2 yard radius circle"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_BLINDING_LIGHT">
+<Description language="ENGLISH">"Blinding Light"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Air sublimates*"</Ingredients>
+<AreaOfEffect>"2 yard radius circle"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_BURROW">
+<Description language="ENGLISH">"Burrow"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Earth sublimates*"</Ingredients>
+<AreaOfEffect>"1 square foot per round"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_MAGICK_LIGHT">
+<Description language="ENGLISH">"Magick Light"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Air sublimates*"</Ingredients>
+<AreaOfEffect>"Hand or handheld object"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_MUFFLE_SOUND">
+<Description language="ENGLISH">"Muffle Sound"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Air sublimates*"</Ingredients>
+<AreaOfEffect>"6 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_PURIFY_WATER">
+<Description language="ENGLISH">"Purify Water"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1/quart"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Water sublimates*"</Ingredients>
+<AreaOfEffect>"One quart per MP spent"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SUMMON_LEAST_ELEMENTAL">
+<Description language="ENGLISH">"Summon Least Elemental"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards (to control)"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>"Elemental Sublimates* (as per domain)"</Ingredients>
+<AreaOfEffect>"One least elemental"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_WATERWALK">
+<Description language="ENGLISH">"WaterWalk"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Water sublimates*"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_DISTRACT_ELEMENTAL">
+<Description language="ENGLISH">"Distract Elemental"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Elemental sublimate* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"One elemental being per level"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_EMBANKMENT">
+<Description language="ENGLISH">"Embankment"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Earth Sublimates*"</Ingredients>
+<AreaOfEffect>"10 cubic yards per round"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_FAVORABLE_WINDS">
+<Description language="ENGLISH">"Favorable Winds"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Air sublimates*"</Ingredients>
+<AreaOfEffect>"4 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_FIREFLARE">
+<Description language="ENGLISH">"FireFlare"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Fire sublimates"</Ingredients>
+<AreaOfEffect>"1 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_REPRODUCE_SOUND">
+<Description language="ENGLISH">"Reproduce Sound"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>"Air sublimates"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_RESIST_COLD">
+<Description language="ENGLISH">"Resist Cold"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>"Fire sublimates"</Ingredients>
+<AreaOfEffect>"One subject"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SMOTHER">
+<Description language="ENGLISH">"Smother"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air and water sublimates*"</Ingredients>
+<AreaOfEffect>"One victim"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SNOWPLOW">
+<Description language="ENGLISH">"Snowplow"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Air and water sublimates*"</Ingredients>
+<AreaOfEffect>"12 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SUMMON_LESSER_ELEMENTAL">
+<Description language="ENGLISH">"Summon Lesser Elemental"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"BMP yards (to control)"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>"Elemental Sublimates*"</Ingredients>
+<AreaOfEffect>"One lesser elemental"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_WATERWARD">
+<Description language="ENGLISH">"WaterWard"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air and water sublimates*"</Ingredients>
+<AreaOfEffect>"4 yard diameter sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_BANISH_LESSER_ELEMENTAL">
+<Description language="ENGLISH">"Banish Lesser Elemental"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Elemental sublimates*"</Ingredients>
+<AreaOfEffect>"One lesser elemental"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_ELEMENTAL_MANIFESTATION">
+<Description language="ENGLISH">"Elemental Manifestation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>"Air, earth, water, fire sublimates*"</Ingredients>
+<AreaOfEffect>"Caster"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_FIREBREATH">
+<Description language="ENGLISH">"FireBreath"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"Preserved dragon saliva compound* (or fugacious fire*)"</Ingredients>
+<AreaOfEffect>"Cone 24 yards long, 4 yard base"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_FLAMEWALL">
+<Description language="ENGLISH">"FlameWall"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"Special"</Duration>
+<Ingredients>"Preserved firedrake saliva compound* (or fugacious fire*)"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_FLOATSTONE">
+<Description language="ENGLISH">"Floatstone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Touch with focus"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Fire, earth, water, and air sublimates*"</Ingredients>
+<AreaOfEffect>"1 cubic foot per round"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_MAINTAIN_ENVIRONMENT">
+<Description language="ENGLISH">"Maintain Environment"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"4/hour"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1 hour/4 MP"</Duration>
+<Ingredients>"Air, Earth, Fire, and Water Sublimates*"</Ingredients>
+<AreaOfEffect>"20 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_QUICKSAND">
+<Description language="ENGLISH">"Quicksand"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"9"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"Water and earth sublimates"</Ingredients>
+<AreaOfEffect>"6 yard radius area"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SUMMON_GREATER_ELEMENTAL">
+<Description language="ENGLISH">"Summon Greater Elemental"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards (to control)"</Range>
+<Duration>"2d6+6 minutes"</Duration>
+<Ingredients>"Elemental Essences* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"One Greater Elemental"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_BANISH_ELEMENTAL_POWERS">
+<Description language="ENGLISH">"Banish Elemental Powers"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Elemental essences and spirits* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"6 yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_WP"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_BIND_ELEMENTAL_SERVANT">
+<Description language="ENGLISH">"Bind Elemental Servant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"1 day"</Duration>
+<Ingredients>"Elemental essences and spirits* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"1 Least Elemental"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_COMMAND_LESSER_ELEMENTALS">
+<Description language="ENGLISH">"Command Lesser Elementals"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Elemental essences and spirits* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"1d3+1 lesser elementals"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_EARTHQUAKE">
+<Description language="ENGLISH">"Earthquake"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"Earth sublimates*"</Ingredients>
+<AreaOfEffect>"24 by 24 yard area"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_HELLSTORM">
+<Description language="ENGLISH">"Hellstorm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"BMP yards"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Earth, air, fire, water elemental sublimates*"</Ingredients>
+<AreaOfEffect>"10 yards radius cylinder 3 yd. tall"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_QUENCH_FIRES">
+<Description language="ENGLISH">"Quench Fires"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"Caster"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Air, water and aethyr sublimates*"</Ingredients>
+<AreaOfEffect>"BMP yard radius sphere"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SUMMON_GREAT_WAVE">
+<Description language="ENGLISH">"Summon Great Wave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"16"</MagicPoints>
+<Range>"Special"</Range>
+<Duration>"1d6+3 rounds"</Duration>
+<Ingredients>"Water essences*"</Ingredients>
+<AreaOfEffect>"Special"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+<SpellV1 id="ELC1-SPELL_SUMMON_WISENTLICH">
+<Description language="ENGLISH">"Summon Wisentlich"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Elemental"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"BMP yards (to control)"</Range>
+<Duration>"2d6+6 rounds"</Duration>
+<Ingredients>"Elemental Essences* (as per elemental domain)"</Ingredients>
+<AreaOfEffect>"One Wisentlich"</AreaOfEffect>
+<Resistance>"RULES-V1RESIST_NONE"</Resistance>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

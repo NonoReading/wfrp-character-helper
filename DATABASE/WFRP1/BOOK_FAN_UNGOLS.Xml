@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"UNG1"</CODE_BOOK>
+<BOOK>"BOOK FAN UNGOLS"</BOOK>
+<BOOKNAME>"FAN UNGOLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made Ungol careers and race for Warhammer Fantasy Roleplay 1st Edition, from The Ungols (Warhammer Gazetteer - Eastern Lands) by Garett George Lepper and N H Merrill. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="UNG1-COMP_SPEAK_LANGUAGE__UNGOL">
+<Description language="ENGLISH">"Ungol"</Description>
+<Generique>"RULES-COMP_SPEAK_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SECRET_LANGUAGE__UNGOL_BATTLE">
+<Description language="ENGLISH">"Ungol Battle"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SECRET_LANGUAGE__UNGOL_RANGER">
+<Description language="ENGLISH">"Ungol Ranger"</Description>
+<Generique>"RULES-COMP_SECRET_LANGUAGE__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SECRET_SIGNS__UNGOL_SCOUT">
+<Description language="ENGLISH">"Ungol Scout"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SECRET_SIGNS__UNGOL_SIGNALS">
+<Description language="ENGLISH">"Ungol Signals"</Description>
+<Generique>"RULES-COMP_SECRET_SIGNS__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SPECIALIST_WEAPON__COMPOSITE_BOW">
+<Description language="ENGLISH">"Composite Bow"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+<Skill id="UNG1-COMP_SPECIALIST_WEAPON__HORSE_NOOSE">
+<Description language="ENGLISH">"Horse Noose"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="UNG1-WORK_ADVISOR">
+<Description language="ENGLISH">"Advisor (UNG1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Dynastic Knowledge, History, Read/Write, Theology"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_THEOLOGY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"A ger"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="A ger">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_CARAVANEER">
+<Description language="ENGLISH">"Caravaneer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Drive Cart, Haggle, Specialist Weapon Scourge"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+</Career>
+<Career id="UNG1-WORK_KHAN">
+<Description language="ENGLISH">"Khan"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"40"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"40"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Dynastic Knowledge-Ungol Clans, Heraldry-Ungol, Influence, Intimidate, Law-Ungol (Yasa), Public Speaking, Tactics, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="BOTR-COMP_TACTICS">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Large Ger, Wives, concubines, slaves, 10d10 guards-Anda, Nokut, d10 Herds of Cattle, Sheep, 5d10 additional horses, Loyalty of d10 Noyans, Command of d10 Mingans"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Large Ger">"1"</Item>
+<Item name="Wives, concubines, slaves">"1"</Item>
+<Item name="10d10 guards-Anda, Nokut">"1"</Item>
+<Item name="d10 Herds of Cattle, Sheep">"1"</Item>
+<Item name="5d10 additional horses">"1"</Item>
+<Item name="Loyalty of d10 Noyans">"1"</Item>
+<Item name="Command of d10 Mingans">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_KESHIK">
+<Description language="ENGLISH">"Keshik"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Intimidate, Secret Language Ungol Battle, Strike Mighty Blow, Strike to Injure, Strike to Stun, Specialist Weapon Two Handed, Tactics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_LANGUAGE__UNGOL_BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="BOTR-COMP_TACTICS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d6 additional Horses, Two-handed Sword, Sword, Mail Shirt"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d6 additional Horses">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_NOYAN">
+<Description language="ENGLISH">"Noyan"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Gamble, Influence, Intimidate, Tactics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="APOCN-COMP_INTIMIDATE">"100"</Skill>
+<Skill name="BOTR-COMP_TACTICS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"2d10 additional horses, d5 herds of cattle, horses, or sheep, Large ger, d10 guards (Anda, Nokut), A few wives, concubines"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="2d10 additional horses">"1"</Item>
+<Item name="d5 herds of cattle, horses, or sheep">"1"</Item>
+<Item name="Large ger">"1"</Item>
+<Item name="d10 guards (Anda, Nokut)">"1"</Item>
+<Item name="A few wives, concubines">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_BOWMASTER">
+<Description language="ENGLISH">"Ungol Bowmaster"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Excellent Vision, Marksmanship, Specialist Weapon Compound Bow, Trick Riding"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="UNG1-COMP_SPECIALIST_WEAPON__COMPOSITE_BOW">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Two additional quivers of arrows, Extra Compound Bow"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Two additional quivers of arrows">"1"</Item>
+<Item name="Extra Compound Bow">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_DOMESTIC_SERVANT">
+<Description language="ENGLISH">"Ungol Domestic Servant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Brewing, Cooking, Drive Cart, Tailor"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BREWING">"100"</Skill>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_TAILOR">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Small ger"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Small ger">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_HORSE_ARCHER">
+<Description language="ENGLISH">"Ungol Horse Archer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Consume Alcohol, Gamble, Specialist Weapon: Compound Bow, Riding, Secret Language Ungol Battle, Trick Riding"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="UNG1-COMP_SPECIALIST_WEAPON__COMPOSITE_BOW">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_LANGUAGE__UNGOL_BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"additional horse, d3 horses, Saddle, Compound bow for use on foot, Compound bow for use on a horse, Two quivers, 30 arrows each, Light long range arrows, Heavy short range arrows, Sword, Light sabre, Conical steel cap lined with fur, Jerkin of lacquered leather, Unrimmed shield, Hatchet, File for arrows, Awl, Fish hooks and a line, Tow rope, Iron cooking pot, Leather bottle of water, Leather bottle of kumiss, Fur cap, Sheepskin coat, A week's rations of dried meat and cheese, 1d6 gold pieces"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="additional horse">"1"</Item>
+<Item name="d3 horses">"1"</Item>
+<Item name="Saddle">"1"</Item>
+<Item name="Compound bow for use on foot">"1"</Item>
+<Item name="Compound bow for use on a horse">"1"</Item>
+<Item name="Two quivers, 30 arrows each">"1"</Item>
+<Item name="Light long range arrows">"1"</Item>
+<Item name="Heavy short range arrows">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+<Item name="Light sabre">"1"</Item>
+<Item name="Conical steel cap lined with fur">"1"</Item>
+<Item name="Jerkin of lacquered leather">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_UNRIMMED_SHIELD">"1"</Item>
+<Item name="Hatchet">"1"</Item>
+<Item name="File for arrows">"1"</Item>
+<Item name="Awl">"1"</Item>
+<Item name="Fish hooks and a line">"1"</Item>
+<Item name="Tow rope">"1"</Item>
+<Item name="Iron cooking pot">"1"</Item>
+<Item name="Leather bottle of water">"1"</Item>
+<Item name="Leather bottle of kumiss">"1"</Item>
+<Item name="Fur cap">"1"</Item>
+<Item name="Sheepskin coat">"1"</Item>
+<Item name="A week's rations of dried meat and cheese">"1"</Item>
+<Item name="1d6 gold pieces">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_HORSELORD">
+<Description language="ENGLISH">"Ungol Horselord"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acrobatics, Animal Care, Animal Training, Charm Animal-Horse, Evaluate, Haggle, Ride, Specialist Weapon Horse Noose, Trick Riding"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACROBATICS">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="UNG1-COMP_SPECIALIST_WEAPON__HORSE_NOOSE">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Horse Noose, 2d10 horses"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Horse Noose">"1"</Item>
+<Item name="2d10 horses">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_LANCER">
+<Description language="ENGLISH">"Ungol Lancer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Dodge Blow, Secret Language Ungol Battle, Specialist Weapon Lance, Strike Mighty Blow, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_LANGUAGE__UNGOL_BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d3 additional horses, Lance, Mail Shirt, Rimmed Shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d3 additional horses">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_LANCE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Rimmed Shield">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_MESSENGER">
+<Description language="ENGLISH">"Ungol Messenger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Follow Trail, Heraldry Ungol, Orientation, Secret Signs Ungol Scout"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_SIGNS__UNGOL_SCOUT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d3 horses, Paitze, Water bottle"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d3 horses">"1"</Item>
+<Item name="Paitze">"1"</Item>
+<Item name="Water bottle">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_OFFICER">
+<Description language="ENGLISH">"Ungol Officer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Heraldry-Ungol, Orientation, Secret Language Ungol Battle, Secret Signs Ungol Signals, Tactics"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_LANGUAGE__UNGOL_BATTLE">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_SIGNS__UNGOL_SIGNALS">"100"</Skill>
+<Skill name="BOTR-COMP_TACTICS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d6 additional horses, Mail shirt, Rimmed shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d6 additional horses">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Rimmed shield">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_SCOUT">
+<Description language="ENGLISH">"Ungol Scout"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Concealment Rural, Follow Trail, Orientation, Secret Language Ungol Ranger, Secret Signs Ungol Scout, Silent Move Rural, Spot Traps"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_LANGUAGE__UNGOL_RANGER">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_SIGNS__UNGOL_SCOUT">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d3 additional horses"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d3 additional horses">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+<Career id="UNG1-WORK_SIGNAL_RIDER">
+<Description language="ENGLISH">"Ungol Signal Rider"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Excellent Vision, Heraldry-Ungol, Musicianship-Kettle Drum, Secret Signs Ungol Signals"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP__PERCUSSION_INSTRUMENTS">"100"</Skill>
+<Skill name="UNG1-COMP_SECRET_SIGNS__UNGOL_SIGNALS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"d3 Horses, Signal Flags, Torches, Flint, Kettle Drum"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="d3 Horses">"1"</Item>
+<Item name="Signal Flags">"1"</Item>
+<Item name="Torches">"1"</Item>
+<Item name="Flint">"1"</Item>
+<Item name="Kettle Drum">"1"</Item>
+</SUBCHAPTER_ITEM>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="UNG1-WORK_KESHIK">"UNG1-WORK_ADVISOR"</Link>
+<Link name="UNG1-WORK_NOYAN">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_EXCISEMAN">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_HERBALIST">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_PHYSICIAN">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_SCRIBE">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_SEER">"UNG1-WORK_ADVISOR"</Link>
+<Link name="RULES-WORK_TRADER">"UNG1-WORK_ADVISOR"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_HORSELORD">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_LANCER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_MESSENGER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_OFFICER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_SCOUT">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="RULES-WORK_HUNTER">"UNG1-WORK_CARAVANEER"</Link>
+<Link name="UNG1-WORK_CARAVANEER">"RULES-WORK_PEDLAR"</Link>
+<Link name="UNG1-WORK_ADVISOR">"UNG1-WORK_KHAN"</Link>
+<Link name="UNG1-WORK_KESHIK">"UNG1-WORK_KHAN"</Link>
+<Link name="UNG1-WORK_NOYAN">"UNG1-WORK_KHAN"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_HORSELORD">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_LANCER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_MESSENGER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_OFFICER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_SCOUT">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"UNG1-WORK_KESHIK"</Link>
+<Link name="RULES-WORK_HUNTER">"UNG1-WORK_KESHIK"</Link>
+<Link name="UNG1-WORK_KESHIK">"UNG1-WORK_NOYAN"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"UNG1-WORK_NOYAN"</Link>
+<Link name="UNG1-WORK_HORSELORD">"UNG1-WORK_NOYAN"</Link>
+<Link name="UNG1-WORK_LANCER">"UNG1-WORK_NOYAN"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_BOWMASTER"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"UNG1-WORK_HORSELORD"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"UNG1-WORK_LANCER"</Link>
+<Link name="UNG1-WORK_DOMESTIC_SERVANT">"RULES-WORK_ARTISAN"</Link>
+<Link name="UNG1-WORK_DOMESTIC_SERVANT">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_HORSELORD"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_LANCER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_MESSENGER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_OFFICER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_SCOUT"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"UNG1-WORK_SIGNAL_RIDER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_HUNTER"</Link>
+<Link name="UNG1-WORK_LANCER">"UNG1-WORK_HORSELORD"</Link>
+<Link name="UNG1-WORK_MESSENGER">"UNG1-WORK_HORSELORD"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_TRADER"</Link>
+<Link name="UNG1-WORK_HORSELORD">"UNG1-WORK_LANCER"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"UNG1-WORK_MESSENGER"</Link>
+<Link name="RULES-WORK_HUNTER">"UNG1-WORK_MESSENGER"</Link>
+<Link name="UNG1-WORK_MESSENGER">"UNG1-WORK_SCOUT"</Link>
+<Link name="UNG1-WORK_MESSENGER">"UNG1-WORK_SIGNAL_RIDER"</Link>
+<Link name="UNG1-WORK_LANCER">"UNG1-WORK_OFFICER"</Link>
+<Link name="UNG1-WORK_OFFICER">"UNG1-WORK_LANCER"</Link>
+<Link name="UNG1-WORK_HORSELORD">"UNG1-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_HUNTER">"UNG1-WORK_SCOUT"</Link>
+<Link name="UNG1-WORK_SCOUT">"UNG1-WORK_HORSELORD"</Link>
+<Link name="UNG1-WORK_SCOUT">"UNG1-WORK_SIGNAL_RIDER"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"UNG1-WORK_OFFICER"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_BOWMASTER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_HORSELORD">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_LANCER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_LANCER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_LANCER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_LANCER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_LANCER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_MESSENGER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_MESSENGER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_MESSENGER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_MESSENGER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_MESSENGER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_OFFICER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_OFFICER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_OFFICER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_OFFICER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_OFFICER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_SCOUT">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_SCOUT">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_SCOUT">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_SCOUT">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_SCOUT">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"RULES-WORK_HERBALIST"</Link>
+<Link name="UNG1-WORK_SIGNAL_RIDER">"RULES-WORK_MERCENARY"</Link>
+<Link name="UNG1-WORK_HORSE_ARCHER">"RULES-WORK_SAPPER"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_SPECIE>
+<Specie id="UNG1-RACE_UNGOL">
+<Description language="ENGLISH">"Human (Ungol)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d2+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"UNG1-COMP_SPEAK_LANGUAGE__UNGOL"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_NAMES>
+<NamePattern>"Forename"</NamePattern>
+<Name part="Forename" name="Arik-Boge">"1"</Name>
+<Name part="Forename" name="Asikapa">"2"</Name>
+<Name part="Forename" name="Baiju">"3"</Name>
+<Name part="Forename" name="Batu">"4"</Name>
+<Name part="Forename" name="Bayan">"5"</Name>
+<Name part="Forename" name="Bortei">"6"</Name>
+<Name part="Forename" name="Boru">"7"</Name>
+<Name part="Forename" name="Buyantu">"8"</Name>
+<Name part="Forename" name="Chiluku">"9"</Name>
+<Name part="Forename" name="Chingis">"10"</Name>
+<Name part="Forename" name="Chormagen">"11"</Name>
+<Name part="Forename" name="Gaimesh">"12"</Name>
+<Name part="Forename" name="Guchluk">"13"</Name>
+<Name part="Forename" name="Guyuk">"14"</Name>
+<Name part="Forename" name="Hulegu">"15"</Name>
+<Name part="Forename" name="Inalchik">"16"</Name>
+<Name part="Forename" name="Jaghatai">"17"</Name>
+<Name part="Forename" name="Jaghatal">"18"</Name>
+<Name part="Forename" name="Jamuka">"19"</Name>
+<Name part="Forename" name="Jebe">"20"</Name>
+<Name part="Forename" name="Jelme">"21"</Name>
+<Name part="Forename" name="Jochi">"22"</Name>
+<Name part="Forename" name="Kadan">"23"</Name>
+<Name part="Forename" name="Kaida">"24"</Name>
+<Name part="Forename" name="Kamala">"25"</Name>
+<Name part="Forename" name="Ketboge">"26"</Name>
+<Name part="Forename" name="Khaishan">"27"</Name>
+<Name part="Forename" name="Khasan">"28"</Name>
+<Name part="Forename" name="Khengis">"29"</Name>
+<Name part="Forename" name="Kubilai">"30"</Name>
+<Name part="Forename" name="Kushela">"31"</Name>
+<Name part="Forename" name="Kutuku">"32"</Name>
+<Name part="Forename" name="Mukali">"33"</Name>
+<Name part="Forename" name="Nogal">"34"</Name>
+<Name part="Forename" name="Ogodei">"35"</Name>
+<Name part="Forename" name="Ogul">"36"</Name>
+<Name part="Forename" name="Sengum">"37"</Name>
+<Name part="Forename" name="Shigi">"38"</Name>
+<Name part="Forename" name="Shiramun">"39"</Name>
+<Name part="Forename" name="Subudei">"40"</Name>
+<Name part="Forename" name="Sudhapala">"41"</Name>
+<Name part="Forename" name="Sugeta">"42"</Name>
+<Name part="Forename" name="Tayang">"43"</Name>
+<Name part="Forename" name="Temuge">"44"</Name>
+<Name part="Forename" name="Temujin">"45"</Name>
+<Name part="Forename" name="Temur">"46"</Name>
+<Name part="Forename" name="Togh">"47"</Name>
+<Name part="Forename" name="Toghrul">"48"</Name>
+<Name part="Forename" name="Uriagkhadai">"49"</Name>
+<Name part="Forename" name="Yesugai">"50"</Name>
+<Name part="Forename" name="Yesun">"51"</Name>
+<Name part="Forename" name="Yusegai">"52"</Name>
+</SUBCHAPTER_NAMES>
+</Specie>
+</DATA_SPECIE>
+<DATA_RACE>
+<Race id="UNG1-RACE_UNGOL">
+<Description language="ENGLISH">"Human (Ungol)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"56+1d10"</HeightFemale>
+<HeightMale>"60+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+</Race>
+</DATA_RACE>
+<DATA_CAREER_ROLL>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_HORSE_ARCHER">"100"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_HORSE_ARCHER">"100"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_HORSE_ARCHER">"100"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="RULES-WORK_HERBALIST">"25"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="RULES-WORK_PHYSICIANS_STUDENT">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="RULES-WORK_SCRIBE">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="RULES-WORK_SEER">"20"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="RULES-WORK_INITIATE">"35"</Career>
+</Entry>
+</DATA_CAREER_ROLL>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_ADVISOR">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_CARAVANEER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_KHAN">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_KESHIK">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_NOYAN">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_BOWMASTER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_DOMESTIC_SERVANT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_HORSE_ARCHER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_HORSELORD">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_LANCER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_MESSENGER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_OFFICER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_SCOUT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Career name="UNG1-WORK_SIGNAL_RIDER">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+<DATA_SKILL_ROLL_V1>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ANIMAL_CARE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ASTRONOMY">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_BREWING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_COOK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DANCE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DODGE_BLOW">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DRIVE_CART">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_GAME_HUNTING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LUCK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ORIENTATION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_READ_WRITE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ANIMAL_CARE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ASTRONOMY">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_BREWING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_COOK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DANCE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DODGE_BLOW">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DRIVE_CART">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_GAME_HUNTING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LUCK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ORIENTATION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_READ_WRITE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ANIMAL_CARE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ASTRONOMY">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_BREWING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_COOK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DANCE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DODGE_BLOW">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DRIVE_CART">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_GAME_HUNTING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LUCK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ORIENTATION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_READ_WRITE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ACUTE_HEARING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ANIMAL_CARE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ASTRONOMY">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_BREWING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_COOK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DANCE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DODGE_BLOW">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_DRIVE_CART">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_GAME_HUNTING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_LUCK">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_NIGHT_VISION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_ORIENTATION">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_READ_WRITE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SING">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_SIXTH_SENSE">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_RESILIENT">"5"</Skill>
+</Entry>
+<Entry>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Specie>"UNG1-RACE_UNGOL"</Specie>
+<Skill name="RULES-COMP_VERY_STRONG">"5"</Skill>
+</Entry>
+</DATA_SKILL_ROLL_V1>
+</DATA_BOOK>

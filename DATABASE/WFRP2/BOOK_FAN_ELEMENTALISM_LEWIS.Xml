@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"ELLW"</CODE_BOOK>
+<BOOK>"BOOK FAN ELEMENTALISM LEWIS"</BOOK>
+<BOOKNAME>"ELEMENTALISM (STEVEN LEWIS) - WFRP2"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP2"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Elementalism, a fan article for Warhammer Fantasy Roleplay 2nd Edition by Steven Lewis. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_TALENT>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__*">
+<SpellMode>"AUTO"</SpellMode>
+<Description language="ENGLISH">"Elemental Magic (ELLW)"</Description>
+<Short language="ENGLISH">""</Short>
+<Explanation language="ENGLISH">""</Explanation>
+<Example language="ENGLISH">""</Example>
+<Page>"17-20"</Page>
+</Talent>
+</DATA_TALENT>
+<DATA_TALENT_SPECIALIZATION>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__FOUL_AIR">
+<Description language="ENGLISH">"Elemental Magic (Foul Air)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CUSHION_OF_AIR">
+<Description language="ENGLISH">"Elemental Magic (Cushion of Air)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_AIR">
+<Description language="ENGLISH">"Elemental Magic (Walk on Air)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__THIN_AIR">
+<Description language="ENGLISH">"Elemental Magic (Thin Air)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__GALE_WIND">
+<Description language="ENGLISH">"Elemental Magic (Gale Wind)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__TWISTERS">
+<Description language="ENGLISH">"Elemental Magic (Twisters)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CLEAN_WATER">
+<Description language="ENGLISH">"Elemental Magic (Clean Water)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_WATER">
+<Description language="ENGLISH">"Elemental Magic (Walk on Water)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__DEHYDRATION">
+<Description language="ENGLISH">"Elemental Magic (Dehydration)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__PART_WATER">
+<Description language="ENGLISH">"Elemental Magic (Part Water)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_WHIRLPOOL">
+<Description language="ENGLISH">"Elemental Magic (Create Whirlpool)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_WATER">
+<Description language="ENGLISH">"Elemental Magic (Animate Water)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__HANDS_OF_THE_EARTH">
+<Description language="ENGLISH">"Elemental Magic (Hands of the Earth)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALL_OF_EARTH_AND_STONE">
+<Description language="ENGLISH">"Elemental Magic (Wall of Earth and Stone)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__ASSAULT_OF_STONES">
+<Description language="ENGLISH">"Elemental Magic (Assault of Stones)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_CHASM">
+<Description language="ENGLISH">"Elemental Magic (Create Chasm)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__TUNNEL_INTO_STONE">
+<Description language="ENGLISH">"Elemental Magic (Tunnel into Stone)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__TREMOR_OF_THE_GROUND">
+<Description language="ENGLISH">"Elemental Magic (Tremor of the Ground)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_FLAME">
+<Description language="ENGLISH">"Elemental Magic (Create Flame)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_FIRE">
+<Description language="ENGLISH">"Elemental Magic (Walk on Fire)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__PART_FLAMES">
+<Description language="ENGLISH">"Elemental Magic (Part Flames)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__HURL_FIRE">
+<Description language="ENGLISH">"Elemental Magic (Hurl Fire)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__IMMUNITY_TO_FIRE">
+<Description language="ENGLISH">"Elemental Magic (Immunity to Fire)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__HEAT_OF_THE_SUN">
+<Description language="ENGLISH">"Elemental Magic (Heat of the Sun)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WARD_OF_ARROWS">
+<Description language="ENGLISH">"Elemental Magic (Ward of Arrows)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_VEGETATION">
+<Description language="ENGLISH">"Elemental Magic (Animate Vegetation)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__OPEN_TRAIL">
+<Description language="ENGLISH">"Elemental Magic (Open Trail)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__VITAL_GROWTH">
+<Description language="ENGLISH">"Elemental Magic (Vital Growth)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__DECOMPOSE">
+<Description language="ENGLISH">"Elemental Magic (Decompose)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_TREES">
+<Description language="ENGLISH">"Elemental Magic (Animate Trees)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__FOOLS_GOLD">
+<Description language="ENGLISH">"Elemental Magic (Fool's Gold)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIND_MINERAL_ORE">
+<Description language="ENGLISH">"Elemental Magic (Find Mineral Ore)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__SHARPEN_BLADE">
+<Description language="ENGLISH">"Elemental Magic (Sharpen Blade)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CAUSE_RUST">
+<Description language="ENGLISH">"Elemental Magic (Cause Rust)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__INCREASE_DENSITY">
+<Description language="ENGLISH">"Elemental Magic (Increase Density)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__MAGNETIZE">
+<Description language="ENGLISH">"Elemental Magic (Magnetize)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__SPIRIT_WEAPON">
+<Description language="ENGLISH">"Elemental Magic (Spirit Weapon)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__SANCTUARY_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Elemental Magic (Sanctuary of the Spirit)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WEAKENING_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Elemental Magic (Weakening of the Spirit)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__INNER_PEACE">
+<Description language="ENGLISH">"Elemental Magic (Inner Peace)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__STRENGTH_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Elemental Magic (Strength of the Spirit)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__PURE_OF_HEART">
+<Description language="ENGLISH">"Elemental Magic (Pure of Heart)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__REGENERATION">
+<Description language="ENGLISH">"Elemental Magic (Regeneration)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__BREATHE_UNDERWATER">
+<Description language="ENGLISH">"Elemental Magic (Breathe Underwater)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_MIST">
+<Description language="ENGLISH">"Elemental Magic (Create Mist)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CAUSE_RAIN">
+<Description language="ENGLISH">"Elemental Magic (Cause Rain)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__SLIPPERY_GROUND">
+<Description language="ENGLISH">"Elemental Magic (Slippery Ground)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_BOG">
+<Description language="ENGLISH">"Elemental Magic (Create Bog)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__EXTINGUISH_FIRE">
+<Description language="ENGLISH">"Elemental Magic (Extinguish Fire)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIRE_STORM">
+<Description language="ENGLISH">"Elemental Magic (Fire-Storm)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__CLOUD_OF_SMOKE">
+<Description language="ENGLISH">"Elemental Magic (Cloud of Smoke)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__DUST_SAND_STORM">
+<Description language="ENGLISH">"Elemental Magic (Dust/Sand Storm)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIELD_OF_LAVA">
+<Description language="ENGLISH">"Elemental Magic (Field of Lava)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+<Talent id="ELLW-T_ELEMENTAL_MAGIC_LEWIS__WITHER_VEGETATION">
+<Description language="ENGLISH">"Elemental Magic (Wither Vegetation)"</Description>
+<Generique>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__*"</Generique>
+</Talent>
+</DATA_TALENT_SPECIALIZATION>
+<DATA_SPELL_V2>
+<SpellV2 id="ELLW-SPEL_FOUL_AIR">
+<Description language="ENGLISH">"Foul Air (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"21"</Page>
+<SpellLists>"Air"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CUSHION_OF_AIR">
+<Description language="ENGLISH">"Cushion of Air"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"21"</Page>
+<SpellLists>"Air"</SpellLists>
+<Range>"12 yards (6 squares) or 24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WALK_ON_AIR">
+<Description language="ENGLISH">"Walk on Air"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"21"</Page>
+<SpellLists>"Air"</SpellLists>
+<Duration>"1 minute/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_THIN_AIR">
+<Description language="ENGLISH">"Thin Air"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"22"</Page>
+<SpellLists>"Air"</SpellLists>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_GALE_WIND">
+<Description language="ENGLISH">"Gale Wind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"22"</Page>
+<SpellLists>"Air"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"Cone template"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_TWISTERS">
+<Description language="ENGLISH">"Twisters"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"22"</Page>
+<SpellLists>"Air"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CLEAN_WATER">
+<Description language="ENGLISH">"Clean Water"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"23"</Page>
+<SpellLists>"Water"</SpellLists>
+<Duration>"24 hours"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WALK_ON_WATER">
+<Description language="ENGLISH">"Walk on Water (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"12"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"23"</Page>
+<SpellLists>"Water"</SpellLists>
+<Duration>"1 minute/Magic"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_DEHYDRATION">
+<Description language="ENGLISH">"Dehydration (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"23"</Page>
+<SpellLists>"Water"</SpellLists>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_PART_WATER">
+<Description language="ENGLISH">"Part Water (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"24"</Page>
+<SpellLists>"Water"</SpellLists>
+<Duration>"Until dispelled or you move out of range"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CREATE_WHIRLPOOL">
+<Description language="ENGLISH">"Create Whirlpool"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"24"</Page>
+<SpellLists>"Water"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_ANIMATE_WATER">
+<Description language="ENGLISH">"Animate Water (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"24"</Page>
+<SpellLists>"Water"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_HANDS_OF_THE_EARTH">
+<Description language="ENGLISH">"Hands of the Earth"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"25"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WALL_OF_EARTH_AND_STONE">
+<Description language="ENGLISH">"Wall of Earth and Stone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"25"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Duration>"1d10 minutes"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_ASSAULT_OF_STONES">
+<Description language="ENGLISH">"Assault of Stones (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"25"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Duration>"1 round/Magic"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CREATE_CHASM">
+<Description language="ENGLISH">"Create Chasm (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"25"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Range>"Cone template"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_TUNNEL_INTO_STONE">
+<Description language="ENGLISH">"Tunnel into Stone"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Two Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"26"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Duration>"Until you leave the tunnel"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_TREMOR_OF_THE_GROUND">
+<Description language="ENGLISH">"Tremor of the Ground"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"Two Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"26"</Page>
+<SpellLists>"Earth"</SpellLists>
+<Range>"48 yards"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CREATE_FLAME">
+<Description language="ENGLISH">"Create Flame"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"27"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WALK_ON_FIRE">
+<Description language="ENGLISH">"Walk on Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"27"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Duration>"1 minute/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_PART_FLAMES">
+<Description language="ENGLISH">"Part Flames"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"27"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Duration>"1 minute/Magic"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_HURL_FIRE">
+<Description language="ENGLISH">"Hurl Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"28"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Range>"48 yards (24 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_IMMUNITY_TO_FIRE">
+<Description language="ENGLISH">"Immunity to Fire (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"28"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_HEAT_OF_THE_SUN">
+<Description language="ENGLISH">"Heat of the Sun"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"23"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"28"</Page>
+<SpellLists>"Fire"</SpellLists>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WARD_OF_ARROWS">
+<Description language="ENGLISH">"Ward of Arrows"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"29"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"Small template around you"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_ANIMATE_VEGETATION">
+<Description language="ENGLISH">"Animate Vegetation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"29"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_OPEN_TRAIL">
+<Description language="ENGLISH">"Open Trail"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"29"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_VITAL_GROWTH">
+<Description language="ENGLISH">"Vital Growth (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"30"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Duration>"1 hour"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_DECOMPOSE">
+<Description language="ENGLISH">"Decompose (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"30"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_ANIMATE_TREES">
+<Description language="ENGLISH">"Animate Trees"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"30"</Page>
+<SpellLists>"Wood"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_FOOLS_GOLD">
+<Description language="ENGLISH">"Fool's Gold (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"8"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"31"</Page>
+<SpellLists>"Metal"</SpellLists>
+<Duration>"1d10 minutes"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_FIND_MINERAL_ORE">
+<Description language="ENGLISH">"Find Mineral Ore"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"31"</Page>
+<SpellLists>"Metal"</SpellLists>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SHARPEN_BLADE">
+<Description language="ENGLISH">"Sharpen Blade"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"31"</Page>
+<SpellLists>"Metal"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CAUSE_RUST">
+<Description language="ENGLISH">"Cause Rust"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"32"</Page>
+<SpellLists>"Metal"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_INCREASE_DENSITY">
+<Description language="ENGLISH">"Increase Density"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"32"</Page>
+<SpellLists>"Metal"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_MAGNETIZE">
+<Description language="ENGLISH">"Magnetize"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"21"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"32"</Page>
+<SpellLists>"Metal"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SPIRIT_WEAPON">
+<Description language="ENGLISH">"Spirit Weapon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"10"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"33"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"1 minute (6 rounds)"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SANCTUARY_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Sanctuary of the Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"33"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"While you concentrate"</Duration>
+<Range>"Small or large template around you"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WEAKENING_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Weakening of the Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"16"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"33"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_INNER_PEACE">
+<Description language="ENGLISH">"Inner Peace"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"34"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_STRENGTH_OF_THE_SPIRIT">
+<Description language="ENGLISH">"Strength of the Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Half Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"34"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"2d10 rounds"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_PURE_OF_HEART">
+<Description language="ENGLISH">"Pure of Heart"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"Full Action"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"34"</Page>
+<SpellLists>"Void"</SpellLists>
+<Duration>"2d10 minutes"</Duration>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_REGENERATION">
+<Description language="ENGLISH">"Regeneration (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"D10 Hours"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"34"</Page>
+<SpellLists>"Void"</SpellLists>
+<Range>"You"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_BREATHE_UNDERWATER">
+<Description language="ENGLISH">"Breathe Underwater (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"35"</Page>
+<SpellLists>"Air, Water"</SpellLists>
+<Duration>"1 hour/Magic"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CREATE_MIST">
+<Description language="ENGLISH">"Create Mist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"35"</Page>
+<SpellLists>"Air, Water"</SpellLists>
+<Duration>"2d10 rounds"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CAUSE_RAIN">
+<Description language="ENGLISH">"Cause Rain (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"35"</Page>
+<SpellLists>"Air, Water"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SLIPPERY_GROUND">
+<Description language="ENGLISH">"Slippery Ground (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"36"</Page>
+<SpellLists>"Water, Earth"</SpellLists>
+<Duration>"1d10 minutes"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CREATE_BOG">
+<Description language="ENGLISH">"Create Bog (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"36"</Page>
+<SpellLists>"Water, Earth"</SpellLists>
+<Duration>"1d10 minutes"</Duration>
+<Range>"36 yards (18 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_EXTINGUISH_FIRE">
+<Description language="ENGLISH">"Extinguish Fire (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"15"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"37"</Page>
+<SpellLists>"Air, Fire"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_FIRE_STORM">
+<Description language="ENGLISH">"Fire-Storm (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"37"</Page>
+<SpellLists>"Air, Fire"</SpellLists>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CLOUD_OF_SMOKE">
+<Description language="ENGLISH">"Cloud of Smoke (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"37"</Page>
+<SpellLists>"Air, Fire"</SpellLists>
+<Duration>"1d10 minutes"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_DUST_SAND_STORM">
+<Description language="ENGLISH">"Dust/Sand Storm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"20"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"38"</Page>
+<SpellLists>"Air, Earth"</SpellLists>
+<Duration>"1d10 hours"</Duration>
+<Range>"24 yards (12 squares)"</Range>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_FIELD_OF_LAVA">
+<Description language="ENGLISH">"Field of Lava (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"38"</Page>
+<SpellLists>"Fire, Earth"</SpellLists>
+<Duration>"1d10 rounds"</Duration>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_WITHER_VEGETATION">
+<Description language="ENGLISH">"Wither Vegetation"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Elemental Magic"</Lore>
+<CastingNumber>"14"</CastingNumber>
+<CastingTime>"2 Full Actions"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"38"</Page>
+<SpellLists>"Fire, Wood"</SpellLists>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_EARTHQUAKE">
+<Description language="ENGLISH">"Earthquake (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"17"</CastingNumber>
+<CastingTime>"2 Hours"</CastingTime>
+<Ingredient>"A bone from a Giant's foot, a piece Obsidian worth at least 50GCs"</Ingredient>
+<Page>"39"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Arcane Elf"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"400"</XPCost>
+<Conditions>"You must be in a location which is strong in 'Earthbound' magic."</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SWELL_RIVER">
+<Description language="ENGLISH">"Swell River (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"22"</CastingNumber>
+<CastingTime>"1 hour"</CastingTime>
+<Ingredient>"The gills from a fresh Stirpike (WFRP Companion page 125)."</Ingredient>
+<Page>"39"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Arcane Elf"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"400"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_TORNADO">
+<Description language="ENGLISH">"Tornado (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"3 Hours"</CastingTime>
+<Ingredient>"A feather given willingly by a Great Eagle (see OWB page 98)."</Ingredient>
+<Page>"40"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Arcane Elf"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"400"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_SUMMON_NATURE_SPIRIT">
+<Description language="ENGLISH">"Summon Nature Spirit"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"18"</CastingNumber>
+<CastingTime>"1 hour"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"42"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Arcane Elf"</ArcaneLanguage>
+<MagicMin>"2"</MagicMin>
+<XPCost>"150"</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+<SpellV2 id="ELLW-SPEL_CONSTRUCT_ELEMENTAL_CREATURE">
+<Description language="ENGLISH">"Construct Elemental Creature"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Lore>"Rituals"</Lore>
+<CastingNumber>"18, 20, 22 or 24. (Depending on size of creature constructed)."</CastingNumber>
+<CastingTime>"Not stated"</CastingTime>
+<Ingredient>""</Ingredient>
+<Page>"43"</Page>
+<RitualType>"RULES-V2RITUAL_ARCANE"</RitualType>
+<ArcaneLanguage>"Arcane Elf"</ArcaneLanguage>
+<MagicMin>"1, 2, 3 or 4. (Depending on size of creature constructed)."</MagicMin>
+<XPCost>"200, 400, 600 or 800. (Depending on size of creature constructed)."</XPCost>
+<Conditions>""</Conditions>
+<Consequences>""</Consequences>
+</SpellV2>
+</DATA_SPELL_V2>
+<DATA_SPELL_TALENT>
+<Sort id="ELLW-SPEL_FOUL_AIR">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__FOUL_AIR"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CUSHION_OF_AIR">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CUSHION_OF_AIR"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WALK_ON_AIR">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_AIR"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_THIN_AIR">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__THIN_AIR"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_GALE_WIND">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__GALE_WIND"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_TWISTERS">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__TWISTERS"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CLEAN_WATER">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CLEAN_WATER"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WALK_ON_WATER">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_WATER"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_DEHYDRATION">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__DEHYDRATION"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_PART_WATER">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__PART_WATER"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CREATE_WHIRLPOOL">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_WHIRLPOOL"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_ANIMATE_WATER">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_WATER"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_HANDS_OF_THE_EARTH">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__HANDS_OF_THE_EARTH"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WALL_OF_EARTH_AND_STONE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALL_OF_EARTH_AND_STONE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_ASSAULT_OF_STONES">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__ASSAULT_OF_STONES"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CREATE_CHASM">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_CHASM"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_TUNNEL_INTO_STONE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__TUNNEL_INTO_STONE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_TREMOR_OF_THE_GROUND">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__TREMOR_OF_THE_GROUND"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CREATE_FLAME">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_FLAME"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WALK_ON_FIRE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WALK_ON_FIRE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_PART_FLAMES">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__PART_FLAMES"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_HURL_FIRE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__HURL_FIRE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_IMMUNITY_TO_FIRE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__IMMUNITY_TO_FIRE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_HEAT_OF_THE_SUN">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__HEAT_OF_THE_SUN"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WARD_OF_ARROWS">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WARD_OF_ARROWS"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_ANIMATE_VEGETATION">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_VEGETATION"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_OPEN_TRAIL">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__OPEN_TRAIL"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_VITAL_GROWTH">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__VITAL_GROWTH"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_DECOMPOSE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__DECOMPOSE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_ANIMATE_TREES">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__ANIMATE_TREES"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_FOOLS_GOLD">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__FOOLS_GOLD"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_FIND_MINERAL_ORE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIND_MINERAL_ORE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_SHARPEN_BLADE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__SHARPEN_BLADE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CAUSE_RUST">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CAUSE_RUST"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_INCREASE_DENSITY">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__INCREASE_DENSITY"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_MAGNETIZE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__MAGNETIZE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_SPIRIT_WEAPON">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__SPIRIT_WEAPON"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_SANCTUARY_OF_THE_SPIRIT">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__SANCTUARY_OF_THE_SPIRIT"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WEAKENING_OF_THE_SPIRIT">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WEAKENING_OF_THE_SPIRIT"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_INNER_PEACE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__INNER_PEACE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_STRENGTH_OF_THE_SPIRIT">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__STRENGTH_OF_THE_SPIRIT"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_PURE_OF_HEART">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__PURE_OF_HEART"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_REGENERATION">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__REGENERATION"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_BREATHE_UNDERWATER">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__BREATHE_UNDERWATER"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CREATE_MIST">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_MIST"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CAUSE_RAIN">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CAUSE_RAIN"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_SLIPPERY_GROUND">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__SLIPPERY_GROUND"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CREATE_BOG">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CREATE_BOG"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_EXTINGUISH_FIRE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__EXTINGUISH_FIRE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_FIRE_STORM">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIRE_STORM"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_CLOUD_OF_SMOKE">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__CLOUD_OF_SMOKE"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_DUST_SAND_STORM">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__DUST_SAND_STORM"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_FIELD_OF_LAVA">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__FIELD_OF_LAVA"</Talent>
+</Sort>
+<Sort id="ELLW-SPEL_WITHER_VEGETATION">
+<Talent>"ELLW-T_ELEMENTAL_MAGIC_LEWIS__WITHER_VEGETATION"</Talent>
+</Sort>
+</DATA_SPELL_TALENT>
+<DATA_CAREER>
+<Career id="ELLW-CARE_ELEMENTALIST">
+<Description language="ENGLISH">"Elementalist (ELLW)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +5%, BS +5%, S +5%, T +10%, Ag +10%, Int +15%, WP +15%, Fel +15%"</MainProfile>
+<SecondaryProfile>"W +4, Mag +2"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"5"</Advance>
+<Advance name="RULES-ATTR_BS">"5"</Advance>
+<Advance name="RULES-ATTR_S">"5"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"15"</Advance>
+<Advance name="RULES-ATTR_WP">"15"</Advance>
+<Advance name="RULES-ATTR_Fel">"15"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_Mag">"2"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Elemental), Channelling, Common Knowledge (any two), Concealment, Gossip, Magical Sense, Outdoor Survival, Perception, Read/Write, Search, Speak Arcane Language (Arcane Elf), Speak Language (Eltharin)"</Skills>
+<Talents>"Elemental Magic, Fast Hands or Very Resilient, Lesser Magic (any two), Orientation"</Talents>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_ELEMENTAL">"1"</Skill>
+<Skill name="RULES-COMP_CHANNELLING">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ELTHARIN">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_ARCANE_ELF">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_FAST_HANDS/RULES-T_VERY_RESILIENT">"1"</Talent>
+<Talent name="RULES-T_ORIENTATION">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="ELLW-T_ELEMENTAL_MAGIC_LEWIS__*">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Basic>"1"</Basic>
+<Source>"ELLW 15"</Source>
+</Career>
+<Career id="ELLW-CARE_LORD_OF_THE_ELEMENTS">
+<Description language="ENGLISH">"Lord of the Elements"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<MainProfile>"WS +10%, BS +10%, S +10%, T +10%, Ag +15%, Int +20%, WP +20%, Fel +20%"</MainProfile>
+<SecondaryProfile>"W +6, Mag +3"</SecondaryProfile>
+<Advances>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"10"</Advance>
+<Advance name="RULES-ATTR_T">"10"</Advance>
+<Advance name="RULES-ATTR_Ag">"15"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_Mag">"3"</Advance>
+</Advances>
+<Skills>"Academic Knowledge (Elemental), Channelling, Charm, Common Knowledge (any two), Concealment, Gossip, Haggle, Heal, Hypnotism, Magical Sense, Outdoor Survival, Perception, Search, Speak Arcane Language (Arcane Elf), Speak Language (Eltharin), Trade (Herbalist)"</Skills>
+<Talents>"Aethyric Attunement, Fast Hands or Very Resilient, Lesser Magic (any two), Meditation, Rover"</Talents>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_COMMON_KNOWLEDGE_*">"1"</Skill>
+<Skill name="RULES-COMP_GOSSIP">"1"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"1"</Skill>
+<Skill name="RULES-COMP_HEAL">"1"</Skill>
+<Skill name="RULES-COMP_HYPNOTISM">"1"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"1"</Skill>
+<Skill name="RULES-COMP_PERCEPTION">"1"</Skill>
+<Skill name="RULES-COMP_SEARCH">"1"</Skill>
+<Skill name="RULES-COMP_TRADE_HERBALIST">"1"</Skill>
+<Skill name="RULES-COMP_ACADEMIC_KNOWLEDGE_ELEMENTAL">"1"</Skill>
+<Skill name="RULES-COMP_CHANNELLING">"1"</Skill>
+<Skill name="RULES-COMP_OUTDOOR_SURVIVAL">"1"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_LANGUAGE_ELTHARIN">"1"</Skill>
+<Skill name="RULES-COMP_SPEAK_ARCANE_LANGUAGE_ARCANE_ELF">"1"</Skill>
+</SUBCHAPTER_SKILL>
+<SUBCHAPTER_TALENT>
+<Talent name="RULES-T_AETHYRIC_ATTUNEMENT">"1"</Talent>
+<Talent name="RULES-T_FAST_HANDS/RULES-T_VERY_RESILIENT">"1"</Talent>
+<Talent name="RULES-T_ROVER">"1"</Talent>
+<Talent name="RULES-T_MEDITATION">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+<Talent name="RULES-T_LESSER_MAGIC__*">"1"</Talent>
+</SUBCHAPTER_TALENT>
+<Source>"ELLW 16"</Source>
+</Career>
+</DATA_CAREER>
+<DATA_CAREER_LINK_V2>
+<Link name="ELLW-CARE_ELEMENTALIST">"CCOMP-CARE_WITCH"</Link>
+<Link name="ELLW-CARE_ELEMENTALIST">"RULES-CARE_CHARLATAN"</Link>
+<Link name="ELLW-CARE_ELEMENTALIST">"ELLW-CARE_LORD_OF_THE_ELEMENTS"</Link>
+<Link name="RULES-CARE_HEDGE_WIZARD">"ELLW-CARE_ELEMENTALIST"</Link>
+<Link name="CCOMP-CARE_WITCH">"ELLW-CARE_ELEMENTALIST"</Link>
+<Link name="RULES-CARE_APPRENTICE_WIZARD">"ELLW-CARE_ELEMENTALIST"</Link>
+<Link name="RULES-CARE_VAGABOND">"ELLW-CARE_ELEMENTALIST"</Link>
+<Link name="RULES-CARE_STUDENT">"ELLW-CARE_ELEMENTALIST"</Link>
+<Link name="ELLW-CARE_LORD_OF_THE_ELEMENTS">"RULES-CARE_APPRENTICE_WIZARD"</Link>
+<Link name="ELLW-CARE_LORD_OF_THE_ELEMENTS">"RULES-CARE_SCHOLAR"</Link>
+<Link name="ELLW-CARE_LORD_OF_THE_ELEMENTS">"RULES-CARE_CHARLATAN"</Link>
+</DATA_CAREER_LINK_V2>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="RULES-COMP_ACADEMIC_KNOWLEDGE_ELEMENTAL">
+<Description language="ENGLISH">"Academic Knowledge (Elemental)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Generique>"RULES-COMP_ACADEMIC_KNOWLEDGE_*"</Generique>
+<Page>"17"</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+</DATA_BOOK>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"PTM1"</CODE_BOOK>
+<BOOK>"BOOK FAN PETTY MAGIC"</BOOK>
+<BOOKNAME>"FAN PETTY MAGIC"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Petty Magic, fan-made Warhammer Fantasy Roleplay 1st Edition spells (several from the Averheim Grimoire of Arcane Magicks). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="PTM1-SPELL_CONSERVATE">
+<Description language="ENGLISH">"Conservate"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"48 hours"</Duration>
+<Ingredients>"Salt"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_COPY">
+<Description language="ENGLISH">"Copy"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"A piece of parchment and some ink"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_EYE_OF_CAT">
+<Description language="ENGLISH">"Eye of Cat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"1 minute"</Duration>
+<Ingredients>"Two small glass balls"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_KNOW_DIRECTION">
+<Description language="ENGLISH">"Know Direction"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>"none"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_LITTLE_BIRD">
+<Description language="ENGLISH">"Little Bird"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"1 turn"</Duration>
+<Ingredients>"none"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_MARCH">
+<Description language="ENGLISH">"March"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A pinch of pepper"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_PATTERNWEAVE">
+<Description language="ENGLISH">"Patternweave"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"1 round"</Duration>
+<Ingredients>"A small lens"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_SHADOW_CLOAK">
+<Description language="ENGLISH">"Shadow Cloak"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>"A piece of tinted glass"</Ingredients>
+</SpellV1>
+<SpellV1 id="PTM1-SPELL_WIZARD_MARK">
+<Description language="ENGLISH">"Wizard Mark"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Petty"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Permanent or 1 hour"</Duration>
+<Ingredients>"A signet ring bearing the mark to be used - value minimum 50 GC"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

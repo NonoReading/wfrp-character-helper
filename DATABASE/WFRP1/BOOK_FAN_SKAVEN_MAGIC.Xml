@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"SKM1"</CODE_BOOK>
+<BOOK>"BOOK FAN SKAVEN MAGIC"</BOOK>
+<BOOKNAME>"FAN SKAVEN MAGIC"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Skaven Magic, Warhammer Fantasy Roleplay spells by Oliver Rosenkranz (WFRP mailing list, 1994). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="SKM1-SPELL_WARP_BALL">
+<Description language="ENGLISH">"Warp Ball"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2 per Warp Ball"</MagicPoints>
+<Range>"48 yards"</Range>
+<Duration>"instantaneous"</Duration>
+<Ingredients>"one dose of warpstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_CALL_RATS">
+<Description language="ENGLISH">"Call Rats"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"1 mile per level of the caster"</Range>
+<Duration>"D6 turns"</Duration>
+<Ingredients>"a small silver statue of the Horned Rat"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_DOOM_OF_INFECTION">
+<Description language="ENGLISH">"Doom of Infection"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"special"</MagicPoints>
+<Range>"special"</Range>
+<Duration>"instantaneous"</Duration>
+<Ingredients>"a scorpion tail"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_AWARENESS_OF_DANGER">
+<Description language="ENGLISH">"Awareness of Danger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"1 per hour"</MagicPoints>
+<Range>"personal"</Range>
+<Duration>"1 + hours"</Duration>
+<Ingredients>"the nose of a snotling"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_WARP_POWER">
+<Description language="ENGLISH">"Warp Power"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"instantaneous"</Duration>
+<Ingredients>"10 doses of raw warpstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_CLOAK_OF_SHADOWS">
+<Description language="ENGLISH">"Cloak of Shadows"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"12 yards in all directions"</Range>
+<Duration>"one minute per level of caster"</Duration>
+<Ingredients>"a black cotton swab"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_THICK_FUR">
+<Description language="ENGLISH">"Thick Fur"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"1 per AP and location"</MagicPoints>
+<Range>"personal"</Range>
+<Duration>"one battle"</Duration>
+<Ingredients>"a jawbone of a troll"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_WARPSTORM">
+<Description language="ENGLISH">"Warpstorm"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"8 per turn"</MagicPoints>
+<Range>"64 yards"</Range>
+<Duration>"1 + turns"</Duration>
+<Ingredients>"a staff with an air elemental bound to it, 3 doses of refined warpstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_HIDE_PATH">
+<Description language="ENGLISH">"Hide Path"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"2 per hour"</MagicPoints>
+<Range>"no limitations"</Range>
+<Duration>"1 + hours"</Duration>
+<Ingredients>"a twig from an elm grown on warp infected ground"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_POISON_WIND">
+<Description language="ENGLISH">"Poison Wind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"6"</MagicPoints>
+<Range>"32 yards"</Range>
+<Duration>"instantaneous"</Duration>
+<Ingredients>"a rotten cheese"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_WEAKMIND">
+<Description language="ENGLISH">"WeakMind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"D6 rounds"</Duration>
+<Ingredients>"a bony spoon"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_INFILTRATE_MIND">
+<Description language="ENGLISH">"Infiltrate Mind"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"6 + enemy's WP/10"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"one week"</Duration>
+<Ingredients>"a small golden crown with the sign of the Horned Rat on it"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_RESIST_DISEASE">
+<Description language="ENGLISH">"Resist Disease"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"P"</SpellLevel>
+<MagicPoints>"2"</MagicPoints>
+<Range>"personal"</Range>
+<Duration>"one day"</Duration>
+<Ingredients>"one dose of refined warpstone"</Ingredients>
+</SpellV1>
+<SpellV1 id="SKM1-SPELL_PANIC_FOE">
+<Description language="ENGLISH">"Panic Foe"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"one game turn"</Duration>
+<Ingredients>"a face mask showing the face of a vermin lord"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

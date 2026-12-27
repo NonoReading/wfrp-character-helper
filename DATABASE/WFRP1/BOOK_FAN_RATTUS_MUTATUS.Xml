@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"RMU1"</CODE_BOOK>
+<BOOK>"BOOK FAN RATTUS MUTATUS"</BOOK>
+<BOOKNAME>"FAN RATTUS MUTATUS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Rattus Mutatus, fan-made Warhammer Fantasy Roleplay 1st Edition material by Alfred Nunez Jr. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="RMU1-SPELL_SUMMON_CHILDREN_OF_THE_HORNED_RAT">
+<Description language="ENGLISH">"Summon Children of the Horned Rat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"4"</MagicPoints>
+<Range>"Nearby"</Range>
+<Duration>"1 hour"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="RMU1-SPELL_SUMMON_SERVANT_OF_THE_HORNED_RAT">
+<Description language="ENGLISH">"Summon Servant of the Horned Rat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"1"</SpellLevel>
+<MagicPoints>"3"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"2 hours per level"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="RMU1-SPELL_SUMMON_DAEMON_RAT">
+<Description language="ENGLISH">"Summon Daemon Rat"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="RMU1-SPELL_SPREAD_PLAGUE">
+<Description language="ENGLISH">"Spread Plague"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"12"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Instantaneous"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+<SpellV1 id="RMU1-SPELL_SUMMON_DAEMON_RAT_HORDE">
+<Description language="ENGLISH">"Summon Daemon Rat Horde"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Skaven"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"9"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"1 hour per level"</Duration>
+<Ingredients>""</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

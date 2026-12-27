@@ -1,0 +1,1445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"CLR1"</CODE_BOOK>
+<BOOK>"BOOK FAN CAREERS LIST REVISED"</BOOK>
+<BOOKNAME>"FAN CAREERS LIST REVISED"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made careers for Warhammer Fantasy Roleplay 1st Edition, from the Careers List - Revised (Basic and Advanced), an unsigned compilation; part of its careers come from other fan sites. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="CLR1-COMP_DETECT_POISON">
+<Description language="ENGLISH">"Detect Poison"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CLR1-COMP_FLETCHING">
+<Description language="ENGLISH">"Fletching"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CLR1-COMP_MANUFACTURE_BOMBS">
+<Description language="ENGLISH">"Manufacture Bombs"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CLR1-COMP_POETRY">
+<Description language="ENGLISH">"Poetry"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CLR1-COMP_RAPID_FIRE">
+<Description language="ENGLISH">"Rapid Fire"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="CLR1-COMP_SURE_SHOT">
+<Description language="ENGLISH">"Sure Shot"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="CLR1-COMP_RAPID_FIRE__BOWS">
+<Description language="ENGLISH">"Bows"</Description>
+<Generique>"CLR1-COMP_RAPID_FIRE__*"</Generique>
+</Skill>
+<Skill id="CLR1-COMP_RAPID_FIRE__CROSSBOWS">
+<Description language="ENGLISH">"Crossbows"</Description>
+<Generique>"CLR1-COMP_RAPID_FIRE__*"</Generique>
+</Skill>
+<Skill id="CLR1-COMP_RAPID_FIRE__THROWN">
+<Description language="ENGLISH">"Thrown"</Description>
+<Generique>"CLR1-COMP_RAPID_FIRE__*"</Generique>
+</Skill>
+<Skill id="CLR1-COMP_SPECIALIST_WEAPON__HOCHLAND_LONG_RIFLE">
+<Description language="ENGLISH">"Hochland Long Rifle"</Description>
+<Generique>"RULES-COMP_SPECIALIST_WEAPON__*"</Generique>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="CLR1-WORK_ARBITER">
+<Description language="ENGLISH">"Arbiter"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Charm, Etiquette, Law, Public Speaking, Read/Write, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Wooden Gavel, Fine Clothes, Writing Equipment"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Wooden Gavel">"1"</Item>
+<Item name="Fine Clothes">"1"</Item>
+<Item name="RULES-EQUIP_MISC_READING_WRITING_EQUIPMENT">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"2"</Page>
+</Career>
+<Career id="CLR1-WORK_BARBARIAN_BERSERKER">
+<Description language="ENGLISH">"Barbarian / Berserker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Dodge Blow, Specialist Weapon - Fist Weapons, Specialist Weapon - Flail Weapons, Specialist Weapon - Two Handed Weapons, Street Fighter, Strike Mighty Blow, 50% Ride - Horse, 50% Very Resilient, 50% Very Strong, 50% Wrestling, 30% Frenzied Attack (if skill is gained, considered Berserker instead of Barbarian)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"50"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"50"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"50"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"50"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"30"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Shield, Leather Jerkin, 25% of either Flail or Two Handed Sword (equal chance of either)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"3"</Page>
+</Career>
+<Career id="CLR1-WORK_BARKEEPER">
+<Description language="ENGLISH">"Barkeeper"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ROGUE"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Brewing, Charm, Consume Alcohol, Street Fighter, Strike to Stun, Wit"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_BREWING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dirty Cloth Apron, Wooden Club, 3D6 Silver Shillings"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dirty Cloth Apron">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_WOODEN_CLUB">"1"</Item>
+<Item name="3D6 Silver Shillings">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"3"</Page>
+</Career>
+<Career id="CLR1-WORK_COOK">
+<Description language="ENGLISH">"Cook (CLR1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cook, Herb Lore, 35% Identify Plants"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"35"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"White Apron, Cooking Utensils, Cleaver, Assorted Knives, Pots and Pans, Basic Ingredients (15% chance of Rare Spices)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="White Apron">"1"</Item>
+<Item name="Cooking Utensils">"1"</Item>
+<Item name="Cleaver">"1"</Item>
+<Item name="Assorted Knives">"1"</Item>
+<Item name="Pots and Pans">"1"</Item>
+<Item name="Basic Ingredients (15% chance of Rare Spices)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"5"</Page>
+</Career>
+<Career id="CLR1-WORK_COURIER">
+<Description language="ENGLISH">"Courier"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Dodge Blow, Orientation, Ride - Horse, Trick Riding"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_TRICK_RIDING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Horse Saddle and Harness, Saddle Bags, Mail Shirt, Water Skin, Hand Weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Horse Saddle and Harness">"1"</Item>
+<Item name="RULES-EQUIP_MISC_CARRYING_SADDLEBAG_HOLDS_150">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_MISC_CARRYING_WATER_SKIN_GALLON">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"6"</Page>
+</Career>
+<Career id="CLR1-WORK_DISPATCH_RIDER">
+<Description language="ENGLISH">"Dispatch Rider"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Follow Trail, Orientation, Ride - Horse, Spot Trap"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Riding Horse with Sponsor's Livery, Livery Surcoat Bearing Sponsors Heraldry, Mail Shirt, 50% Chance of Shield, Weatherproof Coat, Weatherproof Dispatch Bag, Document Of Commission Bearing Sponsor's Seal"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_TRANSPORT_RIDING_RIDING_HORSE">"1"</Item>
+<Item name="Livery Surcoat Bearing Sponsors Heraldry">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Weatherproof Coat">"1"</Item>
+<Item name="Weatherproof Dispatch Bag">"1"</Item>
+<Item name="Document Of Commission Bearing Sponsor's Seal">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"6"</Page>
+</Career>
+<Career id="CLR1-WORK_DIVER">
+<Description language="ENGLISH">"Diver"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Diving, Sixth Sense, Swim, Very Resilient"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="FIC1-COMP_DIVE">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Spear, 2 x Knives / Daggers"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"6"</Page>
+</Career>
+<Career id="CLR1-WORK_FREEMAN_FREEWOMAN">
+<Description language="ENGLISH">"Freeman / Freewoman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Etiquette, Heraldry, Read/Write, Ride - Horse, Specialist Weapon - Fencing Sword"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FENCING_SWORD">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Good Clothes, Sword (Preferably Fencing Rapier), 2D6 Gold Crowns, 50% Chance Of Riding Horse With Saddle And Harness"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Good Clothes">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER/RULES-EQUIP_WEAPON_MELEE_SWORD">"1"</Item>
+<Item name="2D6 Gold Crowns">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"12"</Page>
+</Career>
+<Career id="CLR1-WORK_RIVERWARDEN">
+<Description language="ENGLISH">"Riverwarden"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Orientation, River Lore, Row, Street Fighting, Swim, 50% Sail, 25% Speak Additional Language, 30% Sure Shot, 25% Very Resilient"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIVER_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"50"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"25"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"30"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Bow or Crossbow, 2D6 Arrows/Crossbow Bolts in quiver, Row Boat, Leather Jacket, Rope - 10 yards, Shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_NORMAL_BOW/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_ARROWS_5/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="RULES-EQUIP_TRANSPORT_VEHICLE_ROWING_BOAT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JACKET">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_ROPE_YARD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"22"</Page>
+</Career>
+<Career id="CLR1-WORK_VIGILANTE">
+<Description language="ENGLISH">"Vigilante"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Ambidextrous, Disarm, Dodge Blow, Silent Move - Urban, Specialist Weapon - Throwing Knives, Strike to Stun, Strike Mighty Blow, 50% Sure Shot, 25% Rapid Fire - Thrown"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_AMBIDEXTROUS">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__THROWING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"50"</Skill>
+<Skill name="CLR1-COMP_RAPID_FIRE__THROWN">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Leather Jerkin, Net, 4 Throwing Knives"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_NET">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_THROWING_KNIFE">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"32"</Page>
+</Career>
+<Career id="CLR1-WORK_WARRIOR_DWARVEN">
+<Description language="ENGLISH">"Warrior (Dwarven)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Secret Language - Dwarven Battle Tongue, Special Weapon - Two Handed, Special Weapon - Thrown, Street Fighting, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__THROWING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Axe, Crossbow, 2D6 Crossbow Bolts in quiver, Helmet, Sleeved Mail Coat, Throwing Axe, Two-Hand Axe"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HAND_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_POT_HELMET">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_COAT">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_THROWING_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_TWO_HANDED_AXE">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"32"</Page>
+</Career>
+<Career id="CLR1-WORK_WATERCOACHMAN">
+<Description language="ENGLISH">"Watercoachman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Haggle, Linguistics, Orientation, River Lore, Row, Street Fighting, Swim, Choose one of Comedian, Poetry or Sing, 50% Boat Building, 50% Numismatics, 50% Sail, 25% Consume Alcohol, 25% Speak Additional Language, 25% Very Resilient"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="RULES-COMP_LINGUISTICS">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIVER_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_COMEDIAN/CLR1-COMP_POETRY/RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_BOAT_BUILDING">"50"</Skill>
+<Skill name="RULES-COMP_NUMISMATICS">"50"</Skill>
+<Skill name="RULES-COMP_SAILING">"50"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"25"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"25"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Leather Jack, Boat (moored on nearest water) with Pole or Oars, 2 Lanterns, Flask of Alcohol or Warm Tea"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JACKET">"1"</Item>
+<Item name="Boat (moored on nearest water) with Pole or Oars">"1"</Item>
+<Item name="RULES-EQUIP_MISC_ILLUMINATION_LANTERN">"1"</Item>
+<Item name="Flask of Alcohol or Warm Tea">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"33"</Page>
+</Career>
+<Career id="CLR1-WORK_ARCHER_SERGEANT">
+<Description language="ENGLISH">"Archer Sergeant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Fletching, Gamble, Rapid Fire - Bows or Crossbows, Secret Language - Battle Tongue, Specialist Weapon - Longbow, Street Fighter, Strike to Stun, Sure Shot"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="CLR1-COMP_FLETCHING">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="CLR1-COMP_RAPID_FIRE__BOWS/CLR1-COMP_RAPID_FIRE__CROSSBOWS">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__LONGBOW">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"trappings as for unit"</Trappings>
+<Page>"2"</Page>
+</Career>
+<Career id="CLR1-WORK_ARCHER_CAPTAIN">
+<Description language="ENGLISH">"Archer Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"40"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Fletching, Heraldry, Rapid Fire - Bows or Crossbows, Specialist Weapon - Parrying Weapon, Specialist Weapon - Two-Handed Weapon, Strike to Injure, Sure Shot"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="CLR1-COMP_FLETCHING">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="CLR1-COMP_RAPID_FIRE__BOWS/CLR1-COMP_RAPID_FIRE__CROSSBOWS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full Helm, Sleeved Mail Shirt, Shield, Mail Coif and Leggings, Livery (uniform of good quality, with army or detachment's colors and symbol, worn over mail), Crossbow, Longbow or Normal Bow (dependent on primary weapon of their unit), 2D6 Arrows/Bolts in Quiver"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full Helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="Livery (uniform of good quality, with army or detachment's colors and symbol, worn over mail)">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW/RULES-EQUIP_WEAPON_MISSILE_LONG_BOW/RULES-EQUIP_WEAPON_MISSILE_NORMAL_BOW">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_ARROWS_5/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"2"</Page>
+</Career>
+<Career id="CLR1-WORK_CAVALIER">
+<Description language="ENGLISH">"Cavalier"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Art, Charm, Disarm, Dodge Blow, Read/Write, Scale Sheer Surface, Seduction, Specialist Weapon - Fencing Sword, Specialist Weapon - Parrying Weapon"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ART">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FENCING_SWORD">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Rapier, D2 Lovers, Expensive Clothes, D10 Gold Crowns, D6 Love Letters, D6 Romantic Novels"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_RAPIER">"1"</Item>
+<Item name="D2 Lovers">"1"</Item>
+<Item name="Expensive Clothes">"1"</Item>
+<Item name="D10 Gold Crowns">"1"</Item>
+<Item name="D6 Love Letters">"1"</Item>
+<Item name="D6 Romantic Novels">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"9"</Page>
+</Career>
+<Career id="CLR1-WORK_CHEF">
+<Description language="ENGLISH">"Chef"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cook, Detect Poison, Etiquette, Herb Lore, Identify Plants, Secret Language - Thieves Tongue"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_COOK">"100"</Skill>
+<Skill name="CLR1-COMP_DETECT_POISON">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__THIEVES">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"White Chef's Hat, White Apron, Cooking Utensils, Set of 6 Sharp Cooking Knives (Never Used For Other Than Cooking!), Pots and Pans, 1D6 Cookery Books"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="White Chef's Hat">"1"</Item>
+<Item name="White Apron">"1"</Item>
+<Item name="Cooking Utensils">"1"</Item>
+<Item name="Set of 6 Sharp Cooking Knives (Never Used For Other Than Cooking!)">"1"</Item>
+<Item name="Pots and Pans">"1"</Item>
+<Item name="1D6 Cookery Books">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"10"</Page>
+</Career>
+<Career id="CLR1-WORK_COURTESAN_PROTECTRESS">
+<Description language="ENGLISH">"Courtesan / Protectress"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"40"</Advance>
+</AdvanceScheme>
+<Skills>"Acting, Acute Hearing, Blather, Charm, Consume Alcohol, Dance, Dynastic Knowledge, Etiquette, Evaluate, Haggle, Influence, Lightning Reflexes, Lip Reading, Musicianship, Read/Write, Ride, Seduction, Sing, Story Telling, Wit, 50% Art, 50% Heraldry, 50% History, 50% Public Speaking, 50% Speak Additional Language, 25% Specialist Weapon - Fencing Sword"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACTING">"100"</Skill>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHARM">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DANCE">"100"</Skill>
+<Skill name="APOCN-COMP_DYNASTIC_KNOWLEDGE">"100"</Skill>
+<Skill name="RULES-COMP_ETIQUETTE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_HAGGLE">"100"</Skill>
+<Skill name="APOCN-COMP_INFLUENCE">"100"</Skill>
+<Skill name="RULES-COMP_LIGHTNING_REFLEXES">"100"</Skill>
+<Skill name="RULES-COMP_LIP_READING">"100"</Skill>
+<Skill name="RULES-COMP_MUSICIANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SEDUCTION">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+<Skill name="RULES-COMP_ART">"50"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"50"</Skill>
+<Skill name="RULES-COMP_HISTORY">"50"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"50"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"50"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FENCING_SWORD">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"A broad selection of excellent quality clothes for a variety of occasions, Expensive Jewelry, Town House or Room at Luxury Inn, 2D6 Bodyguards and Servants, High quality lace lingerie, Some musical instruments, 12D6 Gold Crowns, Patron, Concealed Dagger or Stiletto"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="A broad selection of excellent quality clothes for a variety of occasions">"1"</Item>
+<Item name="Expensive Jewelry">"1"</Item>
+<Item name="Town House or Room at Luxury Inn">"1"</Item>
+<Item name="2D6 Bodyguards and Servants">"1"</Item>
+<Item name="High quality lace lingerie">"1"</Item>
+<Item name="Some musical instruments">"1"</Item>
+<Item name="12D6 Gold Crowns">"1"</Item>
+<Item name="Patron">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"17"</Page>
+</Career>
+<Career id="CLR1-WORK_JAEGER">
+<Description language="ENGLISH">"Jaeger"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Concealment - Rural, Follow Trail, Marksmanship, Orientation, Secret Language - Ranger, Secret Signs - Scout, Silent Move - Rural, Specialist Weapon - Hochland Long Rifle, Spot Trap"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_MARKSMANSHIP">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__RANGER">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_SIGNS__SCOUT">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="CLR1-COMP_SPECIALIST_WEAPON__HOCHLAND_LONG_RIFLE">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Axe, Bag of Shot, Bedroll, Durable Woodland Clothing, Hand Weapon, Hochland Long Rifle, Hunting Knife, Pack, Powder Horn, Waterskin"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_HAND_AXE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_FIREARM_BALLS">"1"</Item>
+<Item name="Bedroll">"1"</Item>
+<Item name="Durable Woodland Clothing">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Hochland Long Rifle">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_DAGGER_KNIFE">"1"</Item>
+<Item name="RULES-EQUIP_MISC_CARRYING_BACKPACK_HOLDS_250">"1"</Item>
+<Item name="Powder Horn">"1"</Item>
+<Item name="RULES-EQUIP_MISC_CARRYING_WATER_SKIN_GALLON">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"14"</Page>
+</Career>
+<Career id="CLR1-WORK_MARINE_SERGEANT">
+<Description language="ENGLISH">"Marine Sergeant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Consume Alcohol, Gamble, Secret Language - Battle Tongue, Street Fighter, Strike Mighty Blow, Strike To Stun, Swim"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_GAMBLE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"17"</Page>
+</Career>
+<Career id="CLR1-WORK_MARINE_CAPTAIN">
+<Description language="ENGLISH">"Marine Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Boat Building, Disarm, Dodge Blow, River Lore, Sailing, Specialist Weapon - Flail Weapons, Specialist Weapon - Parrying Weapon, Specialist Weapon - Two-Handed Weapon, Strike To Injure, Swim"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BOAT_BUILDING">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_RIVER_LORE">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full Helm, Mail Shirt, Mail Coif and Leggings, Shield, Grappling Hook and 10 yards of Rope"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full Helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_COIF">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_LEGGINGS">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_ROPE_YARD">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"17"</Page>
+</Career>
+<Career id="CLR1-WORK_MERCENARY_VETERAN">
+<Description language="ENGLISH">"Mercenary Veteran"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Bribery, Concealment Rural, Consume Alcohol, Disarm, Dodge Blow, Drive Cart, Follow Trail, Ride, Secret Language - Battle, Silent Move Rural, Specialist Weapon - Two Handed Weapons, Specialist Weapon - Flail, Specialist Weapon - Parrying, Specialist Weapon - Fist Weapons, Street Fighter, Strike Mighty Blow, Strike To Injure, Wrestling, Sixth Sense"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Full Helm, Mail Shirt, Shield, Hand Weapon, Bow or Crossbow, 2D6 Arrows/Crossbow Bolts, Specialist Weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Full Helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_NORMAL_BOW/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_ARROWS_5/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="Specialist Weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"20"</Page>
+</Career>
+<Career id="CLR1-WORK_MOUNTAINEER_OFFICER">
+<Description language="ENGLISH">"Mountaineer Officer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Specialist Weapon - Flail Weapons, Specialist Weapon - Two-Handed Weapon, Street Fighter, Strike To Injure, Strike To Stun"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Blunderbuss or Crossbow, 2D6 Shots in pouch or 2D6 Crossbow Bolts in quiver, Mail Shirt, D6 Iron Spikes, Grappling Hook and 10 yards of Rope, Shield, Skis, Two-Hand Weapon (Officers only)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_BLUNDERBUSS/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_FIREARM_BALLS/RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_IRON_SPIKE_C_12INS">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_GRAPPLING_HOOK">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_ROPE_YARD">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Skis">"1"</Item>
+<Item name="Two-Hand Weapon (Officers only)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"21"</Page>
+</Career>
+<Career id="CLR1-WORK_PIT_FIGHTER_CHAMPION">
+<Description language="ENGLISH">"Pit Fighter Champion"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Specialist Weapon - Two Handed Weapons, Specialist Weapon - Flail, Specialist Weapon - Parrying Weapons, Specialist Weapon - Net, Specialist Weapon - Fist Weapons, Street Fighter, Strike Mighty Blow, Strike To Injure, Strike To Stun, Wrestling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__NET">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Mail Shirt, Full Helm, Shield, Specialist Weapon"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Full Helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Specialist Weapon">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"23"</Page>
+</Career>
+<Career id="CLR1-WORK_RIVERWARDEN_SERGEANT">
+<Description language="ENGLISH">"Riverwarden Sergeant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Follow Trail, Sail, Specialist Weapon - Firearms, Strike Mighty Blow, Sure Shot"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Pistol, 2D6 Shots of Ammunition and Powder, Mail Shirt, Boat or Barge, Hand Weapon, 2D6 Riverwardens"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_PISTOL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_FIREARM_BALLS">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_GUNPOWDER">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Boat or Barge">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="2D6 Riverwardens">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"24"</Page>
+</Career>
+<Career id="CLR1-WORK_ROADWARDEN_SERGEANT">
+<Description language="ENGLISH">"Roadwarden Sergeant"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Drive Cart, Ride, Follow Trail, Street Fighter, Strike Mighty Blow, Specialist Weapon - Firearms, Sure Shot"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIREARMS">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Pistol, 2D6 Shots of Ammunition and Powder, Mail Shirt, Horse, Saddle, Harness, Hand Weapon, 2D10 Roadwardens"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_PISTOL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_FIREARM_BALLS">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_GUNPOWDER">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Horse">"1"</Item>
+<Item name="Saddle">"1"</Item>
+<Item name="Harness">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="2D10 Roadwardens">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"24"</Page>
+</Career>
+<Career id="CLR1-WORK_SABOTEUR">
+<Description language="ENGLISH">"Saboteur"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Chemistry, Concealment Urban, Disguise, Engineering, Manufacture Bombs, Scale Sheer Surface, Silent Move Urban, Specialist Weapon - Bombs, Specialist Weapon - Incendiaries"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CHEMISTRY">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_ENGINEER">"100"</Skill>
+<Skill name="CLR1-COMP_MANUFACTURE_BOMBS">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__BOMB">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__INCENDIARIES">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Black Clothing, Black Hood, D3 Bombs, Gun Powder, Bomb Making Equipment"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Black Clothing">"1"</Item>
+<Item name="Black Hood">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_BOMB">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_FIREARM_GUNPOWDER">"1"</Item>
+<Item name="Bomb Making Equipment">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"25"</Page>
+</Career>
+<Career id="CLR1-WORK_WATCH_INSPECTOR">
+<Description language="ENGLISH">"Watch Inspector"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Acute Hearing, Bribery, Concealment Urban, Disarm, Disguise, Dodge Blow, Drive Cart, Excellent Vision, Fleet, Follow Trail, Heraldry, Law, Read/Write, Ride - Horse, Shadowing, Silent Move Urban, Specialist Weapon - Crossbow Pistol, Specialist Weapon - Two-Handed Weapon, Spot Trap, Strike Mighty Blow, Strike to Stun, Sure Shot"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ACUTE_HEARING">"100"</Skill>
+<Skill name="RULES-COMP_BRIBERY">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DISGUISE">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"100"</Skill>
+<Skill name="RULES-COMP_EXCELLENT_VISION">"100"</Skill>
+<Skill name="RULES-COMP_FLEET_FOOTED">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SHADOWING">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_URBAN">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__CROSSBOW_PISTOL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="CLR1-COMP_SURE_SHOT">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Leather Jacket, Crossbow Pistol, 2D6 Crossbow Bolts in quiver, Plain Clothing, Badge of Office (For Appropriate City/Town Watch)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JACKET">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_PISTOL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="Plain Clothing">"1"</Item>
+<Item name="Badge of Office (For Appropriate City/Town Watch)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"30"</Page>
+</Career>
+<Career id="CLR1-WORK_WATCH_CAPTAIN">
+<Description language="ENGLISH">"Watch Captain"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Heraldry, Law, Read/Write, Ride - Horse, Specialist Weapon - Flail Weapons, Specialist Weapon - Parrying Weapon, Specialist Weapon - Two-Handed Weapon, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_HERALDRY">"100"</Skill>
+<Skill name="RULES-COMP_LAW">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__PARRYING_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Full Helm, Sleeved Mail Coat, Shield, Crossbow Pistol, 2D6 Crossbow Bolts in quiver, D4 Sets Of Manacles, Watch Uniform With Rank Displayed"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SWORD/RULES-EQUIP_WEAPON_MELEE_HAND_AXE/RULES-EQUIP_WEAPON_MELEE_MACE">"1"</Item>
+<Item name="Full Helm">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SLEEVED_MAIL_COAT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_PISTOL">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MISSILE_CROSSBOW_BOLTS_5">"1"</Item>
+<Item name="RULES-EQUIP_MISC_TOOLS_MANACLES_PAIR">"1"</Item>
+<Item name="Watch Uniform With Rank Displayed">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"30"</Page>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_AGITATOR">"CLR1-WORK_ARBITER"</Link>
+<Link name="RULES-WORK_LAWYER">"CLR1-WORK_ARBITER"</Link>
+<Link name="RULES-WORK_SCRIBE">"CLR1-WORK_ARBITER"</Link>
+<Link name="RULES-WORK_SEER">"CLR1-WORK_ARBITER"</Link>
+<Link name="RULES-WORK_STUDENT">"CLR1-WORK_ARBITER"</Link>
+<Link name="CLR1-WORK_ARBITER">"RULES-WORK_EXCISEMAN"</Link>
+<Link name="CLR1-WORK_ARBITER">"RULES-WORK_LAWYER"</Link>
+<Link name="CLR1-WORK_ARBITER">"RULES-WORK_SCRIBE"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_BODYGUARD"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_FOOTPAD"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_LABOURER"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"CLR1-WORK_PIT_FIGHTER_CHAMPION"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_SEAMAN"</Link>
+<Link name="CLR1-WORK_BARBARIAN_BERSERKER">"RULES-WORK_SLAVER"</Link>
+<Link name="RULES-WORK_RACONTEUR">"CLR1-WORK_BARKEEPER"</Link>
+<Link name="RULES-WORK_SCRIBE">"CLR1-WORK_BARKEEPER"</Link>
+<Link name="RULES-WORK_SERVANT">"CLR1-WORK_BARKEEPER"</Link>
+<Link name="CLR1-WORK_BARKEEPER">"RULES-WORK_ARTISAN"</Link>
+<Link name="CLR1-WORK_BARKEEPER">"FCW1-WORK_INNKEEPER"</Link>
+<Link name="CLR1-WORK_BARKEEPER">"RULES-WORK_RACONTEUR"</Link>
+<Link name="RULES-WORK_SERVANT">"CLR1-WORK_COOK"</Link>
+<Link name="CLR1-WORK_COOK">"CLR1-WORK_CHEF"</Link>
+<Link name="CLR1-WORK_COOK">"RULES-WORK_HERBALIST"</Link>
+<Link name="CLR1-WORK_COOK">"FCW1-WORK_INNKEEPER"</Link>
+<Link name="RULES-WORK_COACHMAN">"CLR1-WORK_COURIER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"CLR1-WORK_COURIER"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"CLR1-WORK_COURIER"</Link>
+<Link name="CLR1-WORK_COURIER">"CLR1-WORK_DISPATCH_RIDER"</Link>
+<Link name="CLR1-WORK_COURIER">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="CLR1-WORK_COURIER">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_COACHMAN">"CLR1-WORK_DISPATCH_RIDER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"CLR1-WORK_DISPATCH_RIDER"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"CLR1-WORK_DISPATCH_RIDER"</Link>
+<Link name="CLR1-WORK_DISPATCH_RIDER">"RULES-WORK_OUTRIDER"</Link>
+<Link name="CLR1-WORK_DISPATCH_RIDER">"RULES-WORK_ROADWARDEN"</Link>
+<Link name="CLR1-WORK_DISPATCH_RIDER">"RULES-WORK_SCOUT"</Link>
+<Link name="CLR1-WORK_DISPATCH_RIDER">"RULES-WORK_SOLDIER"</Link>
+<Link name="RULES-WORK_BOATMAN">"CLR1-WORK_DIVER"</Link>
+<Link name="RULES-WORK_MARINE">"CLR1-WORK_DIVER"</Link>
+<Link name="RULES-WORK_SEAMAN">"CLR1-WORK_DIVER"</Link>
+<Link name="CLR1-WORK_DIVER">"RULES-WORK_MERCHANT"</Link>
+<Link name="CLR1-WORK_DIVER">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="CLR1-WORK_DIVER">"RULES-WORK_PILOT"</Link>
+<Link name="CLR1-WORK_DIVER">"RULES-WORK_MATE"</Link>
+<Link name="CLR1-WORK_DIVER">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="FCW1-WORK_BAILIFF">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_DUELLIST">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_ENGINEER">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_EXCISEMAN">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="FIC1-WORK_LUXURY_PROSTITUTE">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_OUTRIDER">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_SCRIBE">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_SOLDIER">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_SQUIRE">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="RULES-WORK_TRADER">"CLR1-WORK_FREEMAN_FREEWOMAN"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_AGITATOR"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_BAWD"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"WPS1-WORK_CAT_BURGLAR"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"CLR1-WORK_CAVALIER"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_DUELLIST"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_FREELANCE"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_GAMBLER"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_LAWYER"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="CLR1-WORK_FREEMAN_FREEWOMAN">"RULES-WORK_STUDENT"</Link>
+<Link name="RULES-WORK_BOATMAN">"CLR1-WORK_RIVERWARDEN"</Link>
+<Link name="RULES-WORK_EXCISEMAN">"CLR1-WORK_RIVERWARDEN"</Link>
+<Link name="RULES-WORK_MARINE">"CLR1-WORK_RIVERWARDEN"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"CLR1-WORK_RIVERWARDEN"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_BOATMAN"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_MARINE"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"APOCN-WORK_NOBLE_1"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"CLR1-WORK_RIVERWARDEN_SERGEANT"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_ROADWARDEN"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_SEAMAN"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_SMUGGLER"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN">"RULES-WORK_TOLL_KEEPER"</Link>
+<Link name="RULES-WORK_BODYGUARD">"CLR1-WORK_VIGILANTE"</Link>
+<Link name="RULES-WORK_MERCHANT">"CLR1-WORK_VIGILANTE"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"CLR1-WORK_VIGILANTE"</Link>
+<Link name="RULES-WORK_NOBLE">"CLR1-WORK_VIGILANTE"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_BODYGUARD"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_MARINE"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_MILITIAMAN"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_OUTLAW"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_SEAMAN"</Link>
+<Link name="CLR1-WORK_VIGILANTE">"RULES-WORK_SOLDIER"</Link>
+<Link name="DSS-WORK_FARMER">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="RULES-WORK_MILITIAMAN">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="DSS-WORK_MOUNTAINEER">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="RULES-WORK_RUNNER">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="RULES-WORK_TUNNEL_FIGHTER">"CLR1-WORK_WARRIOR_DWARVEN"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"RULES-WORK_ENGINEER"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="CLR1-WORK_WARRIOR_DWARVEN">"DSS-WORK_VETERAN_WARRIOR"</Link>
+<Link name="RULES-WORK_BOATMAN">"CLR1-WORK_WATERCOACHMAN"</Link>
+<Link name="RULES-WORK_FISHERMAN">"CLR1-WORK_WATERCOACHMAN"</Link>
+<Link name="RULES-WORK_SEAMAN">"CLR1-WORK_WATERCOACHMAN"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"RULES-WORK_BOATMAN"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"RULES-WORK_FISHERMAN"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"FCW1-WORK_INTERPRETER"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"RULES-WORK_OUTLAW"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"RULES-WORK_SEAMAN"</Link>
+<Link name="CLR1-WORK_WATERCOACHMAN">"RULES-WORK_SMUGGLER"</Link>
+<Link name="FCW1-WORK_ARCHER">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_GUNNER">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CLR1-WORK_JAEGER">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_MERCENARY">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_OUTLAW_CHIEF">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_SCOUT">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_SOLDIER">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_TARGETEER">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="RULES-WORK_WATCHMAN">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CCW1-WORK_WATCH_SERGEANT">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"CLR1-WORK_ARCHER_SERGEANT"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_GUNNER"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"APOCN-WORK_NOBLE_4"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="CLR1-WORK_ARCHER_SERGEANT">"RULES-WORK_TARGETEER"</Link>
+<Link name="RULES-WORK_EXPLORER">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_GUNNER"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"APOCN-WORK_NOBLE_4"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="CLR1-WORK_ARCHER_CAPTAIN">"RULES-WORK_TARGETEER"</Link>
+<Link name="RULES-WORK_DUELLIST">"CLR1-WORK_CAVALIER"</Link>
+<Link name="RULES-WORK_HIGHWAYMAN">"CLR1-WORK_CAVALIER"</Link>
+<Link name="RULES-WORK_NOBLE">"CLR1-WORK_CAVALIER"</Link>
+<Link name="FIC1-WORK_PISTOLIER">"CLR1-WORK_CAVALIER"</Link>
+<Link name="RULES-WORK_RACONTEUR">"CLR1-WORK_CAVALIER"</Link>
+<Link name="RULES-WORK_STUDENT">"CLR1-WORK_CAVALIER"</Link>
+<Link name="CLR1-WORK_CAVALIER">"RULES-WORK_BEGGAR"</Link>
+<Link name="CLR1-WORK_CAVALIER">"RULES-WORK_DUELLIST"</Link>
+<Link name="CLR1-WORK_CAVALIER">"RULES-WORK_FREELANCE"</Link>
+<Link name="CLR1-WORK_CAVALIER">"FIC1-WORK_PISTOLIER"</Link>
+<Link name="CLR1-WORK_CHEF">"FCW1-WORK_INNKEEPER"</Link>
+<Link name="RULES-WORK_ASSASSIN">"CLR1-WORK_COURTESAN_PROTECTRESS"</Link>
+<Link name="RULES-WORK_ENTERTAINER">"CLR1-WORK_COURTESAN_PROTECTRESS"</Link>
+<Link name="FIC1-WORK_PROSTITUTE">"CLR1-WORK_COURTESAN_PROTECTRESS"</Link>
+<Link name="RULES-WORK_SERVANT">"CLR1-WORK_COURTESAN_PROTECTRESS"</Link>
+<Link name="RULES-WORK_SPY">"CLR1-WORK_COURTESAN_PROTECTRESS"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_ASSASSIN"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_INITIATE"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_MERCHANT"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"APOCN-WORK_NOBLE_1"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_OUTLAW"</Link>
+<Link name="CLR1-WORK_COURTESAN_PROTECTRESS">"RULES-WORK_SPY"</Link>
+<Link name="RULES-WORK_COACHMAN">"CLR1-WORK_JAEGER"</Link>
+<Link name="DSS-WORK_FARMER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_GAMEKEEPER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_HERDSMAN">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_HUNTER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_MULESKINNER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_OUTLAW_CHIEF">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_OUTRIDER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_TRAPPER">"CLR1-WORK_JAEGER"</Link>
+<Link name="RULES-WORK_WOODSMAN">"CLR1-WORK_JAEGER"</Link>
+<Link name="CLR1-WORK_JAEGER">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_EXPLORER"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_JAEGER">"RULES-WORK_SCOUT"</Link>
+<Link name="RULES-WORK_ARTILLERIST">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_DUELLIST">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_GUNNER">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_HIGHWAYMAN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_JUDICIAL_CHAMPION">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="FIC1-WORK_KNIGHT">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_MARINE">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_MERCENARY">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_MERCENARY_CAPTAIN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_NAVIGATOR">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_OUTLAW_CHIEF">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_PILOT">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="UTS1-WORK_PIRATE_CAPTAIN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_SEAMAN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_MATE">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_SEA_CAPTAIN">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_SLAVER">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="RULES-WORK_SOLDIER">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="DSS-WORK_VETERAN_WARRIOR">"CLR1-WORK_MARINE_SERGEANT"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_EXPLORER"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_GAMBLER"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_GUNNER"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"APOCN-WORK_NOBLE_4"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_PILOT"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_MATE"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_SERGEANT">"DSS-WORK_VETERAN_WARRIOR"</Link>
+<Link name="RULES-WORK_EXPLORER">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="RULES-WORK_FREELANCE">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="RULES-WORK_SQUIRE">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="RULES-WORK_TEMPLAR">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_EXPLORER"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_GAMBLER"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_GUNNER"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"APOCN-WORK_NOBLE_4"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_PILOT"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"UTS1-WORK_PIRATE_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_PROTAGONIST"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_MATE"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"RULES-WORK_SEA_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MARINE_CAPTAIN">"DSS-WORK_VETERAN_WARRIOR"</Link>
+<Link name="RULES-WORK_MARINE">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="RULES-WORK_MERCENARY">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="RULES-WORK_MERCENARY_SERGEANT">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="RULES-WORK_MERCENARY_CAPTAIN">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="DSS-WORK_VETERAN_WARRIOR">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"CLR1-WORK_MERCENARY_VETERAN"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_ARTILLERIST"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_BOUNTY_HUNTER"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"CLR1-WORK_MARINE_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_MERCENARY_VETERAN">"RULES-WORK_OUTLAW"</Link>
+<Link name="DSS-WORK_MOUNTAINEER">"CLR1-WORK_MOUNTAINEER_OFFICER"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"RULES-WORK_EXPLORER"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"RULES-WORK_SCOUT"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"RULES-WORK_SOLDIER"</Link>
+<Link name="CLR1-WORK_MOUNTAINEER_OFFICER">"DSS-WORK_VETERAN_WARRIOR"</Link>
+<Link name="RULES-WORK_PIT_FIGHTER">"CLR1-WORK_PIT_FIGHTER_CHAMPION"</Link>
+<Link name="CLR1-WORK_PIT_FIGHTER_CHAMPION">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="CLR1-WORK_PIT_FIGHTER_CHAMPION">"RULES-WORK_MERCENARY"</Link>
+<Link name="CLR1-WORK_PIT_FIGHTER_CHAMPION">"APOCN-WORK_WARDANCER"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN_SERGEANT">"RULES-WORK_MARINE"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN_SERGEANT">"UTS1-WORK_PIRATE"</Link>
+<Link name="CLR1-WORK_RIVERWARDEN_SERGEANT">"RULES-WORK_SEAMAN"</Link>
+<Link name="RULES-WORK_ROADWARDEN">"CLR1-WORK_ROADWARDEN_SERGEANT"</Link>
+<Link name="CLR1-WORK_ROADWARDEN_SERGEANT">"RULES-WORK_HIGHWAYMAN"</Link>
+<Link name="CLR1-WORK_ROADWARDEN_SERGEANT">"RULES-WORK_MILITIAMAN"</Link>
+<Link name="CLR1-WORK_ROADWARDEN_SERGEANT">"RULES-WORK_OUTLAW"</Link>
+<Link name="RULES-WORK_SAPPER">"CLR1-WORK_SABOTEUR"</Link>
+<Link name="RULES-WORK_SPY">"CLR1-WORK_SABOTEUR"</Link>
+<Link name="CLR1-WORK_SABOTEUR">"RULES-WORK_ASSASSIN"</Link>
+<Link name="CLR1-WORK_SABOTEUR">"RULES-WORK_DEMAGOGUE"</Link>
+<Link name="CLR1-WORK_SABOTEUR">"RULES-WORK_SAPPER"</Link>
+<Link name="CLR1-WORK_SABOTEUR">"RULES-WORK_SPY"</Link>
+<Link name="CCW1-WORK_WATCH_SERGEANT">"CLR1-WORK_WATCH_INSPECTOR"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"RULES-WORK_OUTLAW_CHIEF"</Link>
+<Link name="CLR1-WORK_WATCH_INSPECTOR">"CLR1-WORK_WATCH_CAPTAIN"</Link>
+<Link name="CCW1-WORK_WATCH_SERGEANT">"CLR1-WORK_WATCH_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"CLR1-WORK_ARCHER_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="CLR1-WORK_WATCH_CAPTAIN">"RULES-WORK_OUTLAW_CHIEF"</Link>
+</DATA_CAREER_LINK_V1>
+</DATA_BOOK>

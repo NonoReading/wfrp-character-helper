@@ -1,0 +1,2473 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"NOR1"</CODE_BOOK>
+<BOOK>"BOOK FAN NORSCA CAREERS"</BOOK>
+<BOOKNAME>"FAN NORSCA CAREERS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made Norse careers, tribes and Norse Dwarf for Warhammer Fantasy Roleplay 1st Edition, from Norsca: WFRP 1st Edition Rules by Jackdays (2011). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SKILL_V1>
+<Skill id="NOR1-COMP_BEASTMASTER">
+<Description language="ENGLISH">"Beastmaster"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NOR1-COMP_CHOSEN_OF_CHAOS">
+<Description language="ENGLISH">"Chosen of Chaos"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+<Skill id="NOR1-COMP_WHALING">
+<Description language="ENGLISH">"Whaling"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+</Skill>
+</DATA_SKILL_V1>
+<DATA_SKILL_SPECIALIZATION>
+<Skill id="NOR1-COMP_SPEAK_LANGUAGE__NORSE">
+<Description language="ENGLISH">"Norse"</Description>
+<Generique>"RULES-COMP_SPEAK_LANGUAGE__*"</Generique>
+<Page>"24"</Page>
+</Skill>
+</DATA_SKILL_SPECIALIZATION>
+<DATA_CAREER_V1>
+<Career id="NOR1-WORK_BONDSMAN">
+<Description language="ENGLISH">"Bondsman"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Disarm, Specialist Weapon - Two-handed, Strike Mighty Blow"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon and Shield or Great Weapon, Mail Shirt, Skin of Ale, three Gifts (each worth 1d10/2 sceattas)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hand Weapon and Shield or Great Weapon">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Skin of Ale">"1"</Item>
+<Item name="three Gifts (each worth 1d10/2 sceattas)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"31"</Page>
+</Career>
+<Career id="NOR1-WORK_CHAOS_WARRIOR">
+<Description language="ENGLISH">"Chaos Warrior"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"5"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Follow Trail, Orientation, Ride - Horse, Spot Traps, Speak Additional Language (Norse, Kurgan or Hung), Specialist Weapon - Two-handed, Specialist Weapon - Flail, Street Fighter, Strike Mighty Blow, Strike to Injure"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPOT_TRAPS">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Heavy Armour (Full Plate), Flail, Great Weapon or Hand Weapon and Shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Heavy Armour (Full Plate)">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="Great Weapon or Hand Weapon and Shield">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"36"</Page>
+</Career>
+<Career id="NOR1-WORK_CHAOS_KNIGHT">
+<Description language="ENGLISH">"Chaos Knight (Chosen)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"30"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"6"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Chosen of Chaos, Demon Lore, Orientation, Secret Language - Battle, Specialist Weapon Group - Fist Weapon, Wrestling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="NOR1-COMP_CHOSEN_OF_CHAOS">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SECRET_LANGUAGE__BATTLE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FIST_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Heavy Armour (Full Plate), Flail, Great Weapon or Hand Weapon and Shield, Magic Item, 2D10 Followers"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Heavy Armour (Full Plate)">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_FLAIL">"1"</Item>
+<Item name="Great Weapon or Hand Weapon and Shield">"1"</Item>
+<Item name="Magic Item">"1"</Item>
+<Item name="2D10 Followers">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"36"</Page>
+</Career>
+<Career id="NOR1-WORK_ASPIRING_CHAMPION">
+<Description language="ENGLISH">"Aspiring Champion (Champion of Chaos)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"2"</Advance>
+<Advance name="RULES-ATTR_T">"2"</Advance>
+<Advance name="RULES-ATTR_W">"8"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Arcane Language - Daemonic, Immunity to Disease, Immunity to Poison, Public Speaking, Speak Additional Language (any two), Torture"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ARCANE_LANGUAGE__DEMONIC">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_IMMUNITY_TO_POISON">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_TORTURE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Chaos Armour (Full Plate), Magic Weapon, Magic Item, Warband"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Chaos Armour (Full Plate)">"1"</Item>
+<Item name="Magic Weapon">"1"</Item>
+<Item name="Magic Item">"1"</Item>
+<Item name="Warband">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"37"</Page>
+</Career>
+<Career id="NOR1-WORK_EXALTED_CHAMPION">
+<Description language="ENGLISH">"Exalted Champion of Chaos (Chaos Lord)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_M">"1"</Advance>
+<Advance name="RULES-ATTR_WS">"40"</Advance>
+<Advance name="RULES-ATTR_BS">"30"</Advance>
+<Advance name="RULES-ATTR_S">"3"</Advance>
+<Advance name="RULES-ATTR_T">"3"</Advance>
+<Advance name="RULES-ATTR_W">"10"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_A">"3"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"40"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"40"</Advance>
+<Advance name="RULES-ATTR_WP">"40"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Magical Sense, Read/Write, Sixth Sense"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+<Skill name="RULES-COMP_SIXTH_SENSE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Chaos Armour (Full Plate), Magic Weapon, Two Magic Items, Army"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Chaos Armour (Full Plate)">"1"</Item>
+<Item name="Magic Weapon">"1"</Item>
+<Item name="Two Magic Items">"1"</Item>
+<Item name="Army">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"37"</Page>
+</Career>
+<Career id="NOR1-WORK_FREEHOLDER">
+<Description language="ENGLISH">"Freeholder"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Agriculture, Animal Care, Game Hunting, Speak Additional Language (any one), 75% chance of Carpentry, 50% chance of Drive Cart, 50% chance of Evaluate"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="DSS-COMP_AGRICULTURE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_GAME_HUNTING">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_CARPENTRY">"75"</Skill>
+<Skill name="RULES-COMP_DRIVE_CART">"50"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Longhouse and at least 1 Acre of Land, 1d10 Thralls, Livestock"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Longhouse and at least 1 Acre of Land">"1"</Item>
+<Item name="1d10 Thralls">"1"</Item>
+<Item name="Livestock">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"40"</Page>
+</Career>
+<Career id="NOR1-WORK_MARAUDER">
+<Description language="ENGLISH">"Marauder"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Consume Alcohol, Follow Trail, Orientation, Sailing or Ride - Horse, Specialist Weapon - Two-handed, Specialist Weapon - Flail or Specialist Weapon - Lance, Strike Mighty Blow, Strike to Injure, 50% chance of Very Resilient"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_FOLLOW_TRAIL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SAILING/RULES-COMP_RIDE">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS/RULES-COMP_SPECIALIST_WEAPON__LANCE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_VERY_RESILIENT">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger or 2 Javelins, Great Weapon, Flail or Demilance, Hand Weapon, Mail Shirt, Shield, Tattoos"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger or 2 Javelins">"1"</Item>
+<Item name="Great Weapon">"1"</Item>
+<Item name="Flail or Demilance">"1"</Item>
+<Item name="Hand Weapon">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Tattoos">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"40"</Page>
+</Career>
+<Career id="NOR1-WORK_NORSE_BEASTMASTER">
+<Description language="ENGLISH">"Norse Beastmaster"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Animal Care, Animal Training, Charm Animal, Beastmaster, Concealment Rural, Orientation, Set Trap, Silent Move Rural, Specialist Weapon - Flail"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_ANIMAL_CARE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_TRAINING">"100"</Skill>
+<Skill name="RULES-COMP_CHARM_ANIMAL">"100"</Skill>
+<Skill name="NOR1-COMP_BEASTMASTER">"100"</Skill>
+<Skill name="RULES-COMP_CONCEALMENT_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_SET_TRAP">"100"</Skill>
+<Skill name="RULES-COMP_SILENT_MOVE_RURAL">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Collar with 10 yard Rope or Chain, Leather Jerkin, Whip, D4 Animal Traps"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hand Weapon">"1"</Item>
+<Item name="Collar with 10 yard Rope or Chain">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_LEATHER_JERKIN">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_WHIP">"1"</Item>
+<Item name="D4 Animal Traps">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"41"</Page>
+</Career>
+<Career id="NOR1-WORK_NORSE_BERSERKER">
+<Description language="ENGLISH">"Norse Berserker"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Dodge Blow, Frenzied Attack, Specialist Weapon - Two-handed, Street Fighting, Strike to Injure, 50% chance of Strike Mighty Blow, 50% chance of Wrestling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_FRENZIED_ATTACK">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"50"</Skill>
+<Skill name="RULES-COMP_WRESTLING">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Bottle of Spirits, Great Weapon, Shield"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Bottle of Spirits">"1"</Item>
+<Item name="Great Weapon">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"41"</Page>
+</Career>
+<Career id="NOR1-WORK_NORSE_SEER">
+<Description language="ENGLISH">"Norse Seer"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"1"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Petty Magic, Cure Disease, Divining, Heal Wounds, Story Telling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_CURE_DISEASE">"100"</Skill>
+<Skill name="RULES-COMP_DIVINING">"100"</Skill>
+<Skill name="RULES-COMP_HEAL_WOUNDS">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Instruments of Divination (dice, cards, a chicken...etc.)"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Instruments of Divination (dice, cards, a chicken...etc.)">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"42"</Page>
+</Career>
+<Career id="NOR1-WORK_NORSE_THRALL">
+<Description language="ENGLISH">"Norse Thrall"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Dodge Blow, Speak Additional Language (any one - but usually in this case Norse), 50% chance of Animal Care, 50% chance of Cook, 25% chance of Consume Alcohol, 25% chance of Mining, 25% chance of Boat Building, 10% chance of Brewing"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_ANIMAL_CARE">"50"</Skill>
+<Skill name="RULES-COMP_COOK">"50"</Skill>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"25"</Skill>
+<Skill name="RULES-COMP_MINING">"25"</Skill>
+<Skill name="RULES-COMP_BOAT_BUILDING">"25"</Skill>
+<Skill name="RULES-COMP_BREWING">"10"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"None"</Trappings>
+<Page>"43"</Page>
+</Career>
+<Career id="NOR1-WORK_REAVER">
+<Description language="ENGLISH">"Reaver"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_WARRIOR"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Dodge Blow, Row, Sailing, Scale Sheer Surfaces, Speak Additional Language (any one), Street Fighter, Strike Mighty Blow, Swim, 50% chance of Very Strong"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SCALE_SHEER_SURFACE">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"50"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Mail Shirt, Helmet, Shield, Tattoos"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hand Weapon">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Helmet">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Tattoos">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"43"</Page>
+</Career>
+<Career id="NOR1-WORK_SKALD">
+<Description language="ENGLISH">"Skald"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_ACADEMIC"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, History, Public Speaking, Sing, Speak Additional Language (any one), Story Telling, Wit, 25% chance of Ventriloquism, 25% chance of Read/Write (Futhark)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_HISTORY">"100"</Skill>
+<Skill name="RULES-COMP_PUBLIC_SPEAKING">"100"</Skill>
+<Skill name="RULES-COMP_SING">"100"</Skill>
+<Skill name="RULES-COMP_SPEAK_ADDITIONAL_LANGUAGE">"100"</Skill>
+<Skill name="RULES-COMP_STORY_TELLING">"100"</Skill>
+<Skill name="RULES-COMP_WIT">"100"</Skill>
+<Skill name="RULES-COMP_VENTRILOQUISM">"25"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon, Shield, Light Armour (Leather Jack and Leather Skullcap), Banner, Several Scrolls Recounting the Histories of the Character's Tribe"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hand Weapon">"1"</Item>
+<Item name="RULES-EQUIP_ARMOUR_SHIELD">"1"</Item>
+<Item name="Light Armour (Leather Jack and Leather Skullcap)">"1"</Item>
+<Item name="Banner">"1"</Item>
+<Item name="Several Scrolls Recounting the Histories of the Character's Tribe">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"44"</Page>
+</Career>
+<Career id="NOR1-WORK_VIKING">
+<Description language="ENGLISH">"Viking"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Disarm, Dodge Blow, Specialist Weapon - Two-handed, Strike Mighty Blow, Strike to Stun, Swim, 50% chance of Sailing, 25% chance of Row"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"50"</Skill>
+<Skill name="RULES-COMP_ROW">"25"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Mail Shirt, Great Weapon, Hand Weapon &amp; Shield, Bow &amp; Ammunition"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="RULES-EQUIP_ARMOUR_MAIL_SHIRT">"1"</Item>
+<Item name="Great Weapon">"1"</Item>
+<Item name="Hand Weapon &amp; Shield">"1"</Item>
+<Item name="Bow &amp; Ammunition">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"44"</Page>
+</Career>
+<Career id="NOR1-WORK_VITKI_1">
+<Description language="ENGLISH">"Vitki, Level 1"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"1"</Level>
+<MagicSchool>"Vitki"</MagicSchool>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Blather, Cast Spells - Any Level 1, Herb Lore, Hypnotism, Identify Plant, Magic Sense, Meditation"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_BLATHER">"100"</Skill>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_HERB_LORE">"100"</Skill>
+<Skill name="RULES-COMP_HYPNOTISE">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_PLANT">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_SENSE">"100"</Skill>
+<Skill name="RULES-COMP_MEDITATION">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger, Filthy Hides, A Bag of Entrails"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger">"1"</Item>
+<Item name="Filthy Hides">"1"</Item>
+<Item name="A Bag of Entrails">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"45"</Page>
+</Career>
+<Career id="NOR1-WORK_VITKI_2">
+<Description language="ENGLISH">"Vitki, Level 2"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"2"</Level>
+<MagicSchool>"Vitki"</MagicSchool>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"3"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Any Level 2, Daemon Lore, Evaluate, Magical Awareness, Read/Write (Futhark)"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_DEMON_LORE">"100"</Skill>
+<Skill name="RULES-COMP_EVALUATE">"100"</Skill>
+<Skill name="RULES-COMP_MAGICAL_AWARENESS">"100"</Skill>
+<Skill name="RULES-COMP_READ_WRITE">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger, Filthy Hides, A Bag of Entrails"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger">"1"</Item>
+<Item name="Filthy Hides">"1"</Item>
+<Item name="A Bag of Entrails">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"45"</Page>
+</Career>
+<Career id="NOR1-WORK_VITKI_3">
+<Description language="ENGLISH">"Vitki, Level 3"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"3"</Level>
+<MagicSchool>"Vitki"</MagicSchool>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"30"</Advance>
+<Advance name="RULES-ATTR_Dex">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"20"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"20"</Advance>
+<Advance name="RULES-ATTR_Fel">"20"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Any Level 3, Manufacture Potions, Prepare Poisons"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_MANUFACTURE_POTIONS">"100"</Skill>
+<Skill name="RULES-COMP_PREPARE_POISONS">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger, Filthy Hides, A Bag of Entrails"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger">"1"</Item>
+<Item name="Filthy Hides">"1"</Item>
+<Item name="A Bag of Entrails">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"45"</Page>
+</Career>
+<Career id="NOR1-WORK_VITKI_4">
+<Description language="ENGLISH">"Vitki, Level 4"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<Level>"4"</Level>
+<MagicSchool>"Vitki"</MagicSchool>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"10"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"40"</Advance>
+<Advance name="RULES-ATTR_Dex">"30"</Advance>
+<Advance name="RULES-ATTR_Int">"30"</Advance>
+<Advance name="RULES-ATTR_Cl">"30"</Advance>
+<Advance name="RULES-ATTR_WP">"30"</Advance>
+<Advance name="RULES-ATTR_Fel">"30"</Advance>
+</AdvanceScheme>
+<Skills>"Cast Spells - Any Level 4, Identify Magical Artefact, Surgery"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CAST_SPELLS">"100"</Skill>
+<Skill name="RULES-COMP_IDENTIFY_MAGICAL_ARTIFACT">"100"</Skill>
+<Skill name="RULES-COMP_SURGERY">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger, Filthy Hides, A Bag of Entrails"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger">"1"</Item>
+<Item name="Filthy Hides">"1"</Item>
+<Item name="A Bag of Entrails">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"45"</Page>
+</Career>
+<Career id="NOR1-WORK_WARLEADER">
+<Description language="ENGLISH">"Warleader"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Basic>"0"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_WS">"20"</Advance>
+<Advance name="RULES-ATTR_BS">"10"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_T">"1"</Advance>
+<Advance name="RULES-ATTR_W">"4"</Advance>
+<Advance name="RULES-ATTR_I">"20"</Advance>
+<Advance name="RULES-ATTR_A">"1"</Advance>
+<Advance name="RULES-ATTR_Dex">"10"</Advance>
+<Advance name="RULES-ATTR_Ld">"20"</Advance>
+<Advance name="RULES-ATTR_Int">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"20"</Advance>
+<Advance name="RULES-ATTR_WP">"10"</Advance>
+<Advance name="RULES-ATTR_Fel">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Disarm, Dodge Blow, Street Fighter, Specialist Weapon - Two-handed, Specialist Weapon - Flail, Strike Mighty Blow, Strike to Injure, Strike to Stun, Very Strong"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_DISARM">"100"</Skill>
+<Skill name="RULES-COMP_DODGE_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STREET_FIGHTER">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__DOUBLE_HANDED_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_SPECIALIST_WEAPON__FLAIL_WEAPONS">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_MIGHTY_BLOW">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_INJURE">"100"</Skill>
+<Skill name="RULES-COMP_STRIKE_TO_STUN">"100"</Skill>
+<Skill name="RULES-COMP_VERY_STRONG">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Hand Weapon and Shield or Great Weapon, Full Mail Armour, Warband of 2d10 Marauders"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Hand Weapon and Shield or Great Weapon">"1"</Item>
+<Item name="Full Mail Armour">"1"</Item>
+<Item name="Warband of 2d10 Marauders">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"46"</Page>
+</Career>
+<Career id="NOR1-WORK_WHALER">
+<Description language="ENGLISH">"Whaler"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Class>"RULES-CLASS_RANGER"</Class>
+<Basic>"1"</Basic>
+<AdvanceScheme>
+<Advance name="RULES-ATTR_BS">"20"</Advance>
+<Advance name="RULES-ATTR_S">"1"</Advance>
+<Advance name="RULES-ATTR_W">"2"</Advance>
+<Advance name="RULES-ATTR_I">"10"</Advance>
+<Advance name="RULES-ATTR_Cl">"10"</Advance>
+</AdvanceScheme>
+<Skills>"Consume Alcohol, Orientation, Row, Sailing, Swim, Whaling"</Skills>
+<SUBCHAPTER_SKILL>
+<Skill name="RULES-COMP_CONSUME_ALCOHOL">"100"</Skill>
+<Skill name="RULES-COMP_ORIENTATION">"100"</Skill>
+<Skill name="RULES-COMP_ROW">"100"</Skill>
+<Skill name="RULES-COMP_SAILING">"100"</Skill>
+<Skill name="RULES-COMP_SWIM">"100"</Skill>
+<Skill name="NOR1-COMP_WHALING">"100"</Skill>
+</SUBCHAPTER_SKILL>
+<Trappings>"Dagger, Lantern with four pints of Whale Oil, Leather Jack, Pipe, Spear, Bottle of Good Spirits, Lucky Charm"</Trappings>
+<SUBCHAPTER_ITEM>
+<Item name="Dagger">"1"</Item>
+<Item name="Lantern with four pints of Whale Oil">"1"</Item>
+<Item name="Leather Jack">"1"</Item>
+<Item name="Pipe">"1"</Item>
+<Item name="RULES-EQUIP_WEAPON_MELEE_SPEAR">"1"</Item>
+<Item name="Bottle of Good Spirits">"1"</Item>
+<Item name="Lucky Charm">"1"</Item>
+</SUBCHAPTER_ITEM>
+<Page>"46"</Page>
+</Career>
+</DATA_CAREER_V1>
+<DATA_CAREER_LINK_V1>
+<Link name="RULES-WORK_MERCENARY">"NOR1-WORK_BONDSMAN"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"NOR1-WORK_BONDSMAN"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"NOR1-WORK_BONDSMAN"</Link>
+<Link name="NOR1-WORK_NORSE_THRALL">"NOR1-WORK_BONDSMAN"</Link>
+<Link name="RULES-WORK_PIT_FIGHTER">"NOR1-WORK_BONDSMAN"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"RULES-WORK_BODYGUARD"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"RULES-WORK_MERCENARY"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_NORSE_BERSERKER"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_SKALD"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_VIKING"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_WARLEADER"</Link>
+<Link name="NOR1-WORK_CHAOS_WARRIOR">"NOR1-WORK_CHAOS_KNIGHT"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_MARAUDER">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_REAVER">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_VIKING">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_WARLEADER">"NOR1-WORK_CHAOS_WARRIOR"</Link>
+<Link name="NOR1-WORK_CHAOS_KNIGHT">"NOR1-WORK_ASPIRING_CHAMPION"</Link>
+<Link name="NOR1-WORK_ASPIRING_CHAMPION">"NOR1-WORK_EXALTED_CHAMPION"</Link>
+<Link name="RULES-WORK_ARTISANS_APPRENTICE">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="RULES-WORK_FISHERMAN">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="RULES-WORK_LABOURER">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="NOR1-WORK_SKALD">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="NOR1-WORK_WHALER">"NOR1-WORK_FREEHOLDER"</Link>
+<Link name="NOR1-WORK_FREEHOLDER">"RULES-WORK_ARTISAN"</Link>
+<Link name="NOR1-WORK_FREEHOLDER">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_FREEHOLDER">"RULES-WORK_MERCHANT"</Link>
+<Link name="NOR1-WORK_FREEHOLDER">"RULES-WORK_SLAVER"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_REAVER">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_SKALD">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_WHALER">"NOR1-WORK_MARAUDER"</Link>
+<Link name="NOR1-WORK_MARAUDER">"RULES-WORK_MERCENARY"</Link>
+<Link name="NOR1-WORK_MARAUDER">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_MARAUDER">"RULES-WORK_SLAVER"</Link>
+<Link name="NOR1-WORK_MARAUDER">"NOR1-WORK_VIKING"</Link>
+<Link name="NOR1-WORK_MARAUDER">"NOR1-WORK_WARLEADER"</Link>
+<Link name="NOR1-WORK_BONDSMAN">"NOR1-WORK_NORSE_BEASTMASTER"</Link>
+<Link name="RULES-WORK_HUNTER">"NOR1-WORK_NORSE_BEASTMASTER"</Link>
+<Link name="RULES-WORK_TRAPPER">"NOR1-WORK_NORSE_BEASTMASTER"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"RULES-WORK_HUNTER"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"RULES-WORK_SCOUT"</Link>
+<Link name="NOR1-WORK_NORSE_BEASTMASTER">"RULES-WORK_TRAPPER"</Link>
+<Link name="NOR1-WORK_SKALD">"NOR1-WORK_NORSE_BERSERKER"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"RULES-WORK_MERCENARY"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"RULES-WORK_PIT_FIGHTER"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"RULES-WORK_SEAMAN"</Link>
+<Link name="NOR1-WORK_NORSE_BERSERKER">"NOR1-WORK_VIKING"</Link>
+<Link name="WROS-WORK_HEDGE_WIZARDS_APPRENTICE">"NOR1-WORK_NORSE_SEER"</Link>
+<Link name="RULES-WORK_HERBALIST">"NOR1-WORK_NORSE_SEER"</Link>
+<Link name="RULES-WORK_SEER">"NOR1-WORK_NORSE_SEER"</Link>
+<Link name="NOR1-WORK_SKALD">"NOR1-WORK_NORSE_SEER"</Link>
+<Link name="NOR1-WORK_NORSE_SEER">"RULES-WORK_AGITATOR"</Link>
+<Link name="NOR1-WORK_NORSE_SEER">"RULES-WORK_CHARLATAN"</Link>
+<Link name="NOR1-WORK_NORSE_SEER">"RULES-WORK_HERBALIST"</Link>
+<Link name="NOR1-WORK_NORSE_SEER">"NOR1-WORK_VITKI_1"</Link>
+<Link name="NOR1-WORK_NORSE_THRALL">"DSS-WORK_FARMER"</Link>
+<Link name="NOR1-WORK_NORSE_THRALL">"RULES-WORK_PIT_FIGHTER"</Link>
+<Link name="NOR1-WORK_NORSE_THRALL">"RULES-WORK_SERVANT"</Link>
+<Link name="RULES-WORK_SEAMAN">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_SKALD">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_VIKING">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_WARLEADER">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_WHALER">"NOR1-WORK_REAVER"</Link>
+<Link name="NOR1-WORK_REAVER">"RULES-WORK_MARINE"</Link>
+<Link name="NOR1-WORK_REAVER">"RULES-WORK_MATE"</Link>
+<Link name="NOR1-WORK_REAVER">"RULES-WORK_MERCENARY"</Link>
+<Link name="NOR1-WORK_REAVER">"RULES-WORK_NAVIGATOR"</Link>
+<Link name="NOR1-WORK_REAVER">"RULES-WORK_SLAVER"</Link>
+<Link name="NOR1-WORK_REAVER">"NOR1-WORK_VIKING"</Link>
+<Link name="NOR1-WORK_REAVER">"NOR1-WORK_WARLEADER"</Link>
+<Link name="NOR1-WORK_REAVER">"NOR1-WORK_WHALER"</Link>
+<Link name="RULES-WORK_ENTERTAINER">"NOR1-WORK_SKALD"</Link>
+<Link name="NOR1-WORK_SKALD">"RULES-WORK_AGITATOR"</Link>
+<Link name="NOR1-WORK_SKALD">"RULES-WORK_MERCENARY"</Link>
+<Link name="NOR1-WORK_WHALER">"NOR1-WORK_VIKING"</Link>
+<Link name="NOR1-WORK_VIKING">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="NOR1-WORK_VIKING">"RULES-WORK_MATE"</Link>
+<Link name="NOR1-WORK_VIKING">"RULES-WORK_MERCENARY_SERGEANT"</Link>
+<Link name="NOR1-WORK_VIKING">"RULES-WORK_SLAVER"</Link>
+<Link name="NOR1-WORK_VIKING">"NOR1-WORK_WARLEADER"</Link>
+<Link name="NOR1-WORK_VITKI_1">"NOR1-WORK_VITKI_2"</Link>
+<Link name="NOR1-WORK_VITKI_1">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="NOR1-WORK_VITKI_2">"NOR1-WORK_VITKI_3"</Link>
+<Link name="NOR1-WORK_VITKI_2">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="NOR1-WORK_VITKI_3">"NOR1-WORK_VITKI_4"</Link>
+<Link name="NOR1-WORK_VITKI_3">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="NOR1-WORK_VITKI_4">"RULES-WORK_WIZARDS_APPRENTICE"</Link>
+<Link name="NOR1-WORK_WARLEADER">"RULES-WORK_MERCENARY_CAPTAIN"</Link>
+<Link name="NOR1-WORK_WARLEADER">"RULES-WORK_JUDICIAL_CHAMPION"</Link>
+<Link name="NOR1-WORK_WARLEADER">"RULES-WORK_MATE"</Link>
+<Link name="RULES-WORK_FISHERMAN">"NOR1-WORK_WHALER"</Link>
+<Link name="RULES-WORK_SEAMAN">"NOR1-WORK_WHALER"</Link>
+<Link name="NOR1-WORK_WHALER">"RULES-WORK_NAVIGATOR"</Link>
+</DATA_CAREER_LINK_V1>
+<DATA_SPECIE>
+<Specie id="NOR1-RACE_BAERSONLING">
+<Description language="ENGLISH">"Human (Baersonling)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"24"</Page>
+</Specie>
+<Specie id="NOR1-RACE_BJORNLING">
+<Description language="ENGLISH">"Human (Bjornling)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING/RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"24"</Page>
+</Specie>
+<Specie id="NOR1-RACE_SARL">
+<Description language="ENGLISH">"Human (Sarl)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING/RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"24"</Page>
+</Specie>
+<Specie id="NOR1-RACE_SKAELING">
+<Description language="ENGLISH">"Human (Skaeling)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING/RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"24"</Page>
+</Specie>
+<Specie id="NOR1-RACE_AESLING">
+<Description language="ENGLISH">"Human (Aesling)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING/RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_DODGE_BLOW/RULES-COMP_STRIKE_MIGHTY_BLOW/RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"26"</Page>
+</Specie>
+<Specie id="NOR1-RACE_GRAELING">
+<Description language="ENGLISH">"Human (Graeling)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING/RULES-COMP_SCALE_SHEER_SURFACE"</Skill>
+<Skill>"RULES-COMP_VERY_RESILIENT"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"26"</Page>
+</Specie>
+<Specie id="NOR1-RACE_VARG">
+<Description language="ENGLISH">"Human (Varg)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_ANIMAL_CARE/RULES-COMP_DRIVE_CART"</Skill>
+<Skill>"RULES-COMP_RIDE/RULES-COMP_VERY_RESILIENT/RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"26"</Page>
+</Specie>
+<Specie id="NOR1-RACE_BYTTIGEN">
+<Description language="ENGLISH">"Human (Byttigen)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_CONCEALMENT_RURAL"</Skill>
+<Skill>"RULES-COMP_SCALE_SHEER_SURFACE/RULES-COMP_FOLLOW_TRAIL/RULES-COMP_ORIENTATION"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"28"</Page>
+</Specie>
+<Specie id="NOR1-RACE_KULDEVIND">
+<Description language="ENGLISH">"Human (Kuldevind)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING"</Skill>
+<Skill>"RULES-COMP_ORIENTATION/RULES-COMP_ASTRONOMY/RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"28"</Page>
+</Specie>
+<Specie id="NOR1-RACE_SKEGGI">
+<Description language="ENGLISH">"Human (Skeggi)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_HUMAN"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+4"</Wounds>
+<FatePoints>"1d3+1"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+4"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+20"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_SAILING"</Skill>
+<Skill>"RULES-COMP_SCALE_SHEER_SURFACE/RULES-COMP_IMMUNITY_TO_DISEASE/RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"28"</Page>
+</Specie>
+<Specie id="NOR1-RACE_DWARF_NORSCA">
+<Description language="ENGLISH">"Dwarf (Norse) (NOR1)"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<Ethnic>"RULES-SPECIE_DWARF"</Ethnic>
+<Rule>""</Rule>
+<Wounds>"1d3+5"</Wounds>
+<FatePoints>"1d3"</FatePoints>
+<SUBCHAPTER_ATTR>
+<Attribut name="RULES-ATTR_M">"1d2+2"</Attribut>
+<Attribut name="RULES-ATTR_WS">"2d10+30"</Attribut>
+<Attribut name="RULES-ATTR_BS">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_S">"1d3+1"</Attribut>
+<Attribut name="RULES-ATTR_T">"1d3+2"</Attribut>
+<Attribut name="RULES-ATTR_W">"1d3+5"</Attribut>
+<Attribut name="RULES-ATTR_I">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_A">"1"</Attribut>
+<Attribut name="RULES-ATTR_Dex">"2d10+10"</Attribut>
+<Attribut name="RULES-ATTR_Ld">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_Int">"2d10+20"</Attribut>
+<Attribut name="RULES-ATTR_Cl">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_WP">"2d10+40"</Attribut>
+<Attribut name="RULES-ATTR_Fel">"2d10+10"</Attribut>
+</SUBCHAPTER_ATTR>
+<SUBCHAPTER_SKILL>
+<Skill>"RULES-COMP_SPEAK_LANGUAGE__KHAZALID"</Skill>
+<Skill>"NOR1-COMP_SPEAK_LANGUAGE__NORSE"</Skill>
+<Skill>"RULES-COMP_MINING"</Skill>
+<Skill>"RULES-COMP_SMITHING/RULES-COMP_METALLURGY/RULES-COMP_CONSUME_ALCOHOL"</Skill>
+</SUBCHAPTER_SKILL>
+<Page>"29"</Page>
+</Specie>
+</DATA_SPECIE>
+<DATA_RACE>
+<Race id="NOR1-RACE_BAERSONLING">
+<Description language="ENGLISH">"Human (Baersonling)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"24"</Page>
+</Race>
+<Race id="NOR1-RACE_BJORNLING">
+<Description language="ENGLISH">"Human (Bjornling)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"24"</Page>
+</Race>
+<Race id="NOR1-RACE_SARL">
+<Description language="ENGLISH">"Human (Sarl)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"24"</Page>
+</Race>
+<Race id="NOR1-RACE_SKAELING">
+<Description language="ENGLISH">"Human (Skaeling)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"24"</Page>
+</Race>
+<Race id="NOR1-RACE_AESLING">
+<Description language="ENGLISH">"Human (Aesling)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"26"</Page>
+</Race>
+<Race id="NOR1-RACE_GRAELING">
+<Description language="ENGLISH">"Human (Graeling)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"26"</Page>
+</Race>
+<Race id="NOR1-RACE_VARG">
+<Description language="ENGLISH">"Human (Varg)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"26"</Page>
+</Race>
+<Race id="NOR1-RACE_BYTTIGEN">
+<Description language="ENGLISH">"Human (Byttigen)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"28"</Page>
+</Race>
+<Race id="NOR1-RACE_KULDEVIND">
+<Description language="ENGLISH">"Human (Kuldevind)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"28"</Page>
+</Race>
+<Race id="NOR1-RACE_SKEGGI">
+<Description language="ENGLISH">"Human (Skeggi)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 6d6 years, mature 6d10 years. If the result is less than 16, roll again and add the new score to the original (16 to 75 years)."</Age>
+<HeightFemale>"64+1d10"</HeightFemale>
+<HeightMale>"67+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"28"</Page>
+</Race>
+<Race id="NOR1-RACE_DWARF_NORSCA">
+<Description language="ENGLISH">"Dwarf (Norse) (NOR1)"</Description>
+<SUBCHAPTER_PHYSICAL>
+<Age>"Young 9d12 years, mature 9d20 years. If the result is less than 16, roll again and add the new score to the old (16 to 195 years)."</Age>
+<HeightFemale>"49+1d10"</HeightFemale>
+<HeightMale>"52+1d10"</HeightMale>
+</SUBCHAPTER_PHYSICAL>
+<Page>"29"</Page>
+</Race>
+</DATA_RACE>
+<DATA_CAREER_ROLL>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"17"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"20"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_MERCENARY">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_REAVER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_LABOURER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_MERCENARY">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_REAVER">"7"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_SEAMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"11"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_LABOURER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"9"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_MERCENARY">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_REAVER">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_SEAMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_LABOURER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_MERCENARY">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_REAVER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_SEAMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"13"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"25"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_MERCENARY">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_REAVER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_SEAMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"11"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_LABOURER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_MERCENARY">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_REAVER">"7"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_SEAMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"12"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"20"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_MERCENARY">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_REAVER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"16"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"20"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_SERVANT">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"6"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_LABOURER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_MERCENARY">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_REAVER">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_SEAMAN">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_SERVANT">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"9"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_LABOURER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"22"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_MERCENARY">"15"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_REAVER">"7"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_SEAMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_BODYGUARD">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_LABOURER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_MERCENARY">"12"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_MILITIAMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_OUTLAW">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_PIT_FIGHTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="NOR1-WORK_REAVER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_SEAMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_SERVANT">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_TUNNEL_FIGHTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_SOLDIER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_WARRIOR"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_TROLL_SLAYER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_HUNTER">"13"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_WHALER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_HUNTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_WHALER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_HUNTER">"8"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_WHALER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"9"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_HUNTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_WHALER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"7"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_HUNTER">"7"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_WHALER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_HUNTER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_WHALER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"6"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"6"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_HUNTER">"16"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="DSS-WORK_MINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="DSS-WORK_FARMER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_WHALER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_HUNTER">"20"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="DSS-WORK_FARMER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"16"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="DSS-WORK_FARMER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_WHALER">"9"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_FISHERMAN">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_HUNTER">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="DSS-WORK_FARMER">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_WHALER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_WOODSMAN">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_HUNTER">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_RANGER"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="DSS-WORK_MINER">"10"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ROGUE"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_ENTERTAINER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="NOR1-WORK_SKALD">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BAERSONLING"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="NOR1-WORK_SKALD">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BJORNLING"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="NOR1-WORK_SKALD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SARL"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="NOR1-WORK_SKALD">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKAELING"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="NOR1-WORK_SKALD">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_AESLING"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="NOR1-WORK_SKALD">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_GRAELING"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="NOR1-WORK_SKALD">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_VARG"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"4"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="NOR1-WORK_SKALD">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_BYTTIGEN"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"9"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="NOR1-WORK_SKALD">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_KULDEVIND"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="NOR1-WORK_SKALD">"2"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_SKEGGI"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"5"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="WROS-WORK_RUNESMITHS_APPRENTICE">"1"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="NOR1-WORK_SKALD">"3"</Career>
+</Entry>
+<Entry>
+<Rule>"RULES-RULE_CAREER_CHART_ACADEMIC"</Rule>
+<Specie>"NOR1-RACE_DWARF_NORSCA"</Specie>
+<Career name="RULES-WORK_ARTISANS_APPRENTICE">"10"</Career>
+</Entry>
+</DATA_CAREER_ROLL>
+<DATA_CAREER_SPECIE>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_BONDSMAN">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_CHAOS_WARRIOR">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_CHAOS_KNIGHT">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_ASPIRING_CHAMPION">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_EXALTED_CHAMPION">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_FREEHOLDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_MARAUDER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_NORSE_BEASTMASTER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_NORSE_BERSERKER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_NORSE_SEER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_REAVER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_SKALD">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_VIKING">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_VITKI_1">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_VITKI_2">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_VITKI_3">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_VITKI_4">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_WARLEADER">"X"</Career>
+</Entry>
+<Entry>
+<Specie>"RULES-SPECIE_HUMAN"</Specie>
+<Career name="NOR1-WORK_WHALER">"X"</Career>
+</Entry>
+</DATA_CAREER_SPECIE>
+<DATA_MAGIC_POINT_GAIN_V1>
+<Gain>
+<Race>"RULES-SPECIE_HUMAN"</Race>
+<Career>"NOR1-WORK_NORSE_SEER"</Career>
+<Dice>"2D4"</Dice>
+</Gain>
+<Gain>
+<Race>"RULES-SPECIE_HUMAN"</Race>
+<Career>"NOR1-WORK_VITKI"</Career>
+<Level>"1-4"</Level>
+<Dice>"4D4"</Dice>
+</Gain>
+</DATA_MAGIC_POINT_GAIN_V1>
+<DATA_SPELL_V1>
+<SpellV1 id="NOR1-SPELL_MASTERRUNE_WARDING">
+<Description language="ENGLISH">"Master Rune of Warding"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Master Rune"</SpellList>
+<SpellLevel>"RULES-V1LEVEL_MASTER"</SpellLevel>
+<MagicPoints>"25"</MagicPoints>
+<Range>"Warded area"</Range>
+<Duration>"Permanent"</Duration>
+<Ingredients>"An ounce of gromril and a fist-sized piece of adamant"</Ingredients>
+<Page>"21"</Page>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>

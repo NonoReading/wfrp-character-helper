@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"MMI1"</CODE_BOOK>
+<BOOK>"BOOK FAN MINOR MAGICAL ITEMS"</BOOK>
+<BOOKNAME>"FAN MINOR MAGICAL ITEMS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Fan-made items for Warhammer Fantasy Roleplay 1st Edition, from (VERY) Minor magical items and objects of Mystic Significance (fan document). Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_EQUIPMENT_V1>
+<EquipmentV1 id="MMI1-EQUIP_MISC_BAUBLE_OF_THE_NORTH">
+<Description language="ENGLISH">"Bauble of the North"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"1/-"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_MISC_BOOTS_OF_COMFORT">
+<Description language="ENGLISH">"Boots of Comfort"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"2GC"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_WEAPON_NAMELESS_SWORD">
+<Description language="ENGLISH">"Nameless Sword"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_WEAPON_SWORD_OF_THE_SALTY_DEPTHS">
+<Description language="ENGLISH">"Sword of the Salty Depths"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Cost>"25GC"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_WEAPON_HAMMER_OF_THE_BLASTED_FURNACE">
+<Description language="ENGLISH">"Hammer of the Blasted Furnace"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_MISC_CROWN_OF_THE_WASTING_PRINCE">
+<Description language="ENGLISH">"Crown of the Wasting Prince"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_WEAPON_SHERINTHEN_KA">
+<Description language="ENGLISH">"SHerinthen Ka"</Description>
+<Category>"RULES-V1CAT_WEAPON"</Category>
+<SubCategory>"RULES-V1SUBCAT_MELEE"</SubCategory>
+<Cost>"7GC"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_MISC_LAREK_KAMAK">
+<Description language="ENGLISH">"Larek Kamak"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"6GC"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+<EquipmentV1 id="MMI1-EQUIP_MISC_VEIL_OF_TEARS">
+<Description language="ENGLISH">"Veil of Tears"</Description>
+<Category>"RULES-V1CAT_MISC"</Category>
+<Cost>"3GC"</Cost>
+<Note>""</Note>
+</EquipmentV1>
+</DATA_EQUIPMENT_V1>
+</DATA_BOOK>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DATA_BOOK>
+<CODE_BOOK>"EVS1"</CODE_BOOK>
+<BOOK>"BOOK FAN EVIL SPELLS"</BOOK>
+<BOOKNAME>"FAN EVIL SPELLS"</BOOKNAME>
+<language>"ENGLISH"</language>
+<VERSION>"WFRP1"</VERSION>
+<OFFICIAL>"2"</OFFICIAL>
+<COMPLETE>"0"</COMPLETE>
+<DISCLAIMER>"Evil Spells, fan-made Warhammer Fantasy Roleplay 1st Edition spells by Garett Lepper, edited by Lord Bain. Warhammer Fantasy Roleplay (c) Copyright Games Workshop Limited. Not an official product. Private use."</DISCLAIMER>
+<DATA_SPELL_V1>
+<SpellV1 id="EVS1-SPELL_BIND_GUARDIAN_DAEMON">
+<Description language="ENGLISH">"Bind Guardian Daemon"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"Permanent or until exorcised, defeated in combat, or dispelled by binding spellcaster"</Duration>
+<Ingredients>"See Shadows over Bogenhafen"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_INVITE_DAEMONIC_POSSESSION">
+<Description language="ENGLISH">"Invite Daemonic Possession"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"Personal"</Range>
+<Duration>"Arranged or until next sunrise"</Duration>
+<Ingredients>"Pint of daemon blood poured over human brain"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_POSSESS_OTHER">
+<Description language="ENGLISH">"Possess Other"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Demonic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"20"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"Until Daemon is expelled or exorcised"</Duration>
+<Ingredients>"Pint of daemon blood poured over personal effect of intended victim"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_BEDAMN_THY_OWN_SOUL">
+<Description language="ENGLISH">"Bedamn Thy Own Soul"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"7"</MagicPoints>
+<Range>"Not applicable"</Range>
+<Duration>"Until next sunrise"</Duration>
+<Ingredients>"Withered heart of a dead convicted murderer"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_AWAKEN_WIGHT_WRAITH">
+<Description language="ENGLISH">"Awaken Wight/Wraith"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"12 yards"</Range>
+<Duration>"Permanent or until dispelled"</Duration>
+<Ingredients>"Body of the dead, and grave dust from outside the grave"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_ROUSE_POLTERGEIST">
+<Description language="ENGLISH">"Rouse Poltergeist"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"2"</SpellLevel>
+<MagicPoints>"5"</MagicPoints>
+<Range>"10 yards"</Range>
+<Duration>"Permanent or until poltergeist is exorcised, dispelled, or destroyed"</Duration>
+<Ingredients>"Part of the brain of a madman"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_MALEFIC_MANNIKIN">
+<Description language="ENGLISH">"Malefic Mannikin"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"3"</SpellLevel>
+<MagicPoints>"10"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"24 hours or until dispelled or mannikin destroyed"</Duration>
+<Ingredients>"A wax figure with imbedded hair, and a single pin made of gold"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_CONDEMN_LIVING_TO_UNDEATH">
+<Description language="ENGLISH">"Condemn Living to Undeath"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"24 yards"</Range>
+<Duration>"24 hours"</Duration>
+<Ingredients>"Grave dirt and hair, fingernail, etc. of victim"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_POSSESS_MIND_OF_OTHER">
+<Description language="ENGLISH">"Possess Mind Of Other"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"24"</MagicPoints>
+<Range>"Touch"</Range>
+<Duration>"Until spell is dispelled or the victim wins in Spirit Combat"</Duration>
+<Ingredients>"Pieces of brains and hearts from conjoined twins"</Ingredients>
+</SpellV1>
+<SpellV1 id="EVS1-SPELL_ROT_SANCTUM_OF_FLESH">
+<Description language="ENGLISH">"Rot Sanctum of Flesh"</Description>
+<Explanation language="ENGLISH">""</Explanation>
+<SpellList>"Necromantic"</SpellList>
+<SpellLevel>"4"</SpellLevel>
+<MagicPoints>"15"</MagicPoints>
+<Range>"96 yards"</Range>
+<Duration>"Three days"</Duration>
+<Ingredients>"A figure of wax mixed with the victim's blood, and imbedded with the victim's hair"</Ingredients>
+</SpellV1>
+</DATA_SPELL_V1>
+</DATA_BOOK>
